@@ -5,7 +5,8 @@
        dec = new TextDecoder(),
        $ = s => document.querySelector(s);
 
- const from64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+ const from64 = s =>
+  Uint8Array.from(atob(s), c => c.charCodeAt(0));
 
  function to64(bytes) {
   let result = '';
@@ -34,8 +35,9 @@
      queue = Promise.resolve(),
      saveFailed = false;
 
- // Manual workout day switching
+ // Allow manual workout switching.
  function applyDaySwitch(code) {
+
   const oldNotice = "'<div class=\"notice\">Your rotation stays on '+esc(DAYS[S.day])+'. Viewing this day does not change it.</div>'";
 
   const newNotice = "'<div class=\"notice\">Your next workout is '+esc(DAYS[S.day])+'. You can start this day instead.</div><button class=\"wide primary\" data-action=\"startday\" data-i=\"'+viewed+'\">Start '+esc(DAYS[viewed])+' →</button>'";
@@ -45,22 +47,22 @@
   const newAction = oldAction + "case'startday':{if(!Number.isInteger(i)||i<0||i>=DAYS.length||i===S.day)break;if(S.draft?.some(e=>e.sets?.some(x=>x.done))&&!confirm('Switching will discard the unfinished workout and its recorded sets. Continue?'))break;S.day=i;S.draft=null;S.mode='normal';S.timer=0;previewDay=null;save();render();toast(DAYS[i]+' is your next workout');break}";
 
   if (
-   !code.includes("case'startday':") &&
-   code.includes(oldNotice) &&
-   code.includes(oldAction)
-  ) {
-   return code
-    .replace(oldNotice, newNotice)
-    .replace(oldAction, newAction);
-  }
+   code.includes("case'startday':") ||
+   !code.includes(oldNotice) ||
+   !code.includes(oldAction)
+  ) return code;
 
-  return code;
+  return code
+   .replace(oldNotice, newNotice)
+   .replace(oldAction, newAction);
  }
 
  async function unlock(passwordText) {
 
   if (!globalThis.crypto?.subtle)
-   throw Error('Open your GitHub Pages HTTPS address in a modern browser.');
+   throw Error(
+    'Open your GitHub Pages HTTPS address in a modern browser.'
+   );
 
   const r = await fetch('./vault.json', {
    cache: 'no-store'
@@ -75,9 +77,7 @@
    v.version !== 1 ||
    v.iterations !== 600000 ||
    typeof v.id !== 'string'
-  ) {
-   throw Error('Invalid vault file.');
-  }
+  ) throw Error('Invalid vault file.');
 
   const base = await crypto.subtle.importKey(
    'raw',
@@ -106,15 +106,19 @@
   let plain;
 
   try {
+
    plain = await crypto.subtle.decrypt(
     {
      name: 'AES-GCM',
      iv: from64(v.iv),
-     additionalData: enc.encode('GymWork/Vault/1/' + v.id)
+     additionalData: enc.encode(
+      'GymWork/Vault/1/' + v.id
+     )
     },
     derived,
     from64(v.body)
    );
+
   } catch (e) {
    throw Error('Incorrect passphrase or damaged vault.');
   }
@@ -123,19 +127,24 @@
 
   let saved = null;
 
-  const storageKey = 'gymwork-encrypted-state-v1:' + v.id;
+  const storageKey =
+   'gymwork-encrypted-state-v1:' + v.id;
 
   try {
+
    const raw = localStorage.getItem(storageKey);
 
    if (raw) {
+
     const encrypted = JSON.parse(raw);
 
     const bytes = await crypto.subtle.decrypt(
      {
       name: 'AES-GCM',
       iv: from64(encrypted.iv),
-      additionalData: enc.encode('GymWork/State/1/' + v.id)
+      additionalData: enc.encode(
+       'GymWork/State/1/' + v.id
+      )
      },
      derived,
      from64(encrypted.body)
@@ -143,17 +152,68 @@
 
     saved = JSON.parse(dec.decode(bytes));
    }
+
   } catch (e) {
+
    throw Error(
     'Saved workout data could not be unlocked. Do not clear your browser data; restore a backup if necessary.'
    );
+
+  }
+
+  // ==========================================
+  // ROTATION UPDATE: START WITH ARMS + ABS
+  //
+  // 0 = Chest
+  // 1 = Back
+  // 2 = Legs
+  // 3 = Arms + Abs
+  // 4 = Shoulders
+  //
+  // Applied only once per device.
+  // ==========================================
+
+  let rotationChanged = false;
+
+  if (!saved?.armsStart20261225) {
+
+   const completedSets = saved?.draft?.some(
+    e => e.sets?.some(x => x.done)
+   );
+
+   if (
+    saved?.day === 3 ||
+    !completedSets ||
+    confirm(
+     'Switch to Arms + Abs and discard the unfinished workout?'
+    )
+   ) {
+
+    saved = {
+     ...(saved || {}),
+     armsStart20261225: true
+    };
+
+    if (saved.day !== 3) {
+
+     saved.day = 3;
+     saved.draft = null;
+     saved.mode = 'normal';
+     saved.timer = 0;
+
+    }
+
+    rotationChanged = true;
+   }
   }
 
   key = derived;
   vault = v;
 
   function status(text, error = false) {
-   const node = document.getElementById('vault-save-status');
+
+   const node =
+    document.getElementById('vault-save-status');
 
    if (node) {
     node.textContent = text;
@@ -174,7 +234,10 @@
     queue = queue.then(async () => {
 
      try {
-      const iv = crypto.getRandomValues(new Uint8Array(12));
+
+      const iv = crypto.getRandomValues(
+       new Uint8Array(12)
+      );
 
       const body = await crypto.subtle.encrypt(
        {
@@ -197,11 +260,13 @@
       );
 
       saveFailed = false;
+
       status('Saved privately');
 
      } catch (e) {
 
       saveFailed = true;
+
       status('Save failed — export backup', true);
 
      }
@@ -226,10 +291,15 @@
    }
   };
 
-  // Load the encrypted private application.
+  // Permanently save the one-time rotation update.
+  if (rotationChanged)
+   window.GymVault.save(saved);
+
+  // Load the private application.
   document.body.innerHTML = payload.html;
 
-  const header = document.querySelector('.shell header');
+  const header =
+   document.querySelector('.shell header');
 
   const box = document.createElement('div');
 
@@ -243,9 +313,11 @@
 
   document
    .getElementById('vault-lock')
-   .addEventListener('click', () => window.GymVault.lock());
+   .addEventListener(
+    'click',
+    () => window.GymVault.lock()
+   );
 
-  // Apply workout day switching before launching GymWork.
   for (const code of payload.scripts) {
 
    const script = document.createElement('script');
@@ -280,7 +352,9 @@
 
   } catch (e) {
 
-   msg.textContent = e.message || 'Could not unlock GymWork.';
+   msg.textContent =
+    e.message || 'Could not unlock GymWork.';
+
    password.focus();
 
   } finally {
