@@ -1,1 +1,23 @@
-{"name":"GymWork","short_name":"GymWork","start_url":"./","scope":"./","display":"standalone","background_color":"#11100f","theme_color":"#151210"}
+{
+  "name": "GymWork",
+  "short_name": "GymWork",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#11100f",
+  "theme_color": "#151210",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
