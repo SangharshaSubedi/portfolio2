@@ -1,15 +1,78 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T16:27:56+00:00",
+  "updatedAt": "2026-12-26T20:18:24+00:00",
   "articles": [
     {
-      "id": "458577b4eab5d0f276e06c8a",
-      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "id": "ca00577a794f4e3398455d56",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "section": "World",
       "language": "en",
-      "publishedAt": "2026-12-26T16:14:23+00:00"
+      "publishedAt": "2026-12-26T19:03:59+00:00"
+    },
+    {
+      "id": "71a67b355a98c127cda945c7",
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-26T18:27:47+00:00"
+    },
+    {
+      "id": "a0c3d31fea72fdaaeff8912f",
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-26T18:18:43+00:00"
+    },
+    {
+      "id": "fd50458b1af2b29ffe8d66b1",
+      "title": "Boxing Day sales footfall down 11% year on year",
+      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "section": "Business",
+      "language": "en",
+      "publishedAt": "2026-12-26T18:08:04+00:00"
+    },
+    {
+      "id": "898bbb4544b9be5be75e9249",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-26T17:10:46+00:00"
+    },
+    {
+      "id": "41a07f670976962d3c5243a5",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-26T16:48:08+00:00"
+    },
+    {
+      "id": "14c547bd1305feedc7ad5dc1",
+      "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+      "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "section": "Business",
+      "language": "en",
+      "publishedAt": "2026-12-26T16:45:35+00:00"
+    },
+    {
+      "id": "b6e0773ef46d59035f305f5f",
+      "title": "एनएफएल अक्सन : चितवनको खर्च बढी, सुर्खेतको रणनीति फरक",
+      "url": "https://www.onlinekhabar.com/2026/12/2085071/nfl-auction-chitwans-spending-is-high-surkhets-strategy-is-different",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-26T16:44:09+00:00"
     },
     {
       "id": "3125777c755a28008fcf94b3",
@@ -18,7 +81,25 @@
       "source": "Onlinekhabar",
       "section": "Nepal",
       "language": "ne",
-      "publishedAt": "2026-12-26T16:05:35+00:00"
+      "publishedAt": "2026-12-26T16:40:35+00:00"
+    },
+    {
+      "id": "b3cd92f6c99a2a49c6240f2f",
+      "title": "एनएफएल अक्सनपछि यस्तो बने १० टोली (पूरा विवरण)",
+      "url": "https://www.onlinekhabar.com/2026/12/2085063/these-are-the-10-teams-formed-after-the-nfl-auction",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-26T16:39:24+00:00"
+    },
+    {
+      "id": "458577b4eab5d0f276e06c8a",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-26T16:14:23+00:00"
     },
     {
       "id": "fbfa0207a767a3bac3320b82",
@@ -201,24 +282,6 @@
       "publishedAt": "2026-12-26T13:56:54+00:00"
     },
     {
-      "id": "41a07f670976962d3c5243a5",
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-26T13:50:26+00:00"
-    },
-    {
-      "id": "fd50458b1af2b29ffe8d66b1",
-      "title": "Boxing Day sales off to steady start, early data suggests",
-      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "section": "Business",
-      "language": "en",
-      "publishedAt": "2026-12-26T13:45:48+00:00"
-    },
-    {
       "id": "87288b31609c4579378fb4bc",
       "title": "धुलिखेलमा ८० किलोभन्दा बढी गाँजासहित तीन जना पक्राउ",
       "url": "https://www.onlinekhabar.com/2026/12/2085011/three-arrested-with-over-80-kg-of-marijuana-in-dhulikhel",
@@ -265,7 +328,7 @@
     },
     {
       "id": "1a50a51f4c0107d9313bfe04",
-      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "section": "World",
@@ -1416,15 +1479,6 @@
       "publishedAt": "2026-12-25T16:03:11+00:00"
     },
     {
-      "id": "898bbb4544b9be5be75e9249",
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-25T14:55:53+00:00"
-    },
-    {
       "id": "6e48c1f1e40fa63475ff4bfc",
       "title": "China warns of global economic chaos over US chip law",
       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
@@ -1432,24 +1486,6 @@
       "section": "World",
       "language": "en",
       "publishedAt": "2026-12-25T14:01:20+00:00"
-    },
-    {
-      "id": "0823e6cea524109647bc58d9",
-      "title": "Home Minister Sudan Gurung visits Pokhara for Tamu Lhosar",
-      "url": "https://english.onlinekhabar.com/home-minister-sudan-gurung-visits-pokhara-for-tamu-lhosar.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-25T12:36:43+00:00"
-    },
-    {
-      "id": "49f98450c39f4d6c9c6a3494",
-      "title": "Nepalis to be able to make QR payments in India from January 1",
-      "url": "https://english.onlinekhabar.com/nepalis-to-be-able-to-make-qr-payments-in-india-from-january-1.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-25T12:32:53+00:00"
     },
     {
       "id": "09107c4ce0b9a923aa8b2217",
@@ -2478,15 +2514,6 @@
       "publishedAt": "2026-12-19T06:39:30+00:00"
     },
     {
-      "id": "e9749aee04ee96ff3726b818",
-      "title": "Christmas joy for Poundland workers after jobs are saved",
-      "url": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "section": "Business",
-      "language": "en",
-      "publishedAt": "2026-12-17T18:35:47+00:00"
-    },
-    {
       "id": "9b3f5107501d4776cd668bd7",
       "title": "Will the Nvidia scandal help rival chip makers?",
       "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
@@ -2630,7 +2657,7 @@
       "name": "BBC World",
       "section": "World",
       "status": "ok",
-      "count": 27
+      "count": 30
     },
     {
       "name": "BBC Business",
@@ -2646,9 +2673,9 @@
     }
   ],
   "calendar": {
-    "nepalDay": "2026-12-26",
-    "calculatedAt": "2026-12-26T16:27:56+00:00",
-    "bs": "२०८३ पुस ११ गते",
-    "tithi": "कृष्ण तृतीया"
+    "nepalDay": "2026-12-27",
+    "calculatedAt": "2026-12-26T20:18:24+00:00",
+    "bs": "२०८३ पुस १२ गते",
+    "tithi": "कृष्ण चतुर्थी"
   }
 }
