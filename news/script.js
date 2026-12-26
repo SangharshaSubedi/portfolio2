@@ -41,12 +41,46 @@ function clocks() {
   const valid = cal?.calculatedAt && Date.now() - Date.parse(cal.calculatedAt) < 3600000;
   $('tithi').textContent = valid && cal.tithi ? 'तिथि: ' + cal.tithi + ' · अनुमानित' : 'तिथि —';
 }
+
+
+
+
 function fmtPublished(a) {
   if (!a.publishedAt) return 'Date unavailable';
+
   const d = new Date(a.publishedAt);
   if (isNaN(d)) return 'Date unavailable';
-  return timeIn('Asia/Tokyo',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'},d)+' JST';
+
+  const minutes = Math.max(
+    0, Math.floor((Date.now() - d.getTime()) / 60000)
+  );
+
+  let ago;
+
+  if (minutes < 1) {
+    ago = 'Just now';
+  } else if (minutes < 60) {
+    ago = minutes + (minutes === 1 ? ' minute ago' : ' minutes ago');
+  } else if (minutes < 1440) {
+    const hours = Math.floor(minutes / 60);
+    ago = hours + (hours === 1 ? ' hour ago' : ' hours ago');
+  } else {
+    const days = Math.floor(minutes / 1440);
+    ago = days + (days === 1 ? ' day ago' : ' days ago');
+  }
+
+  const exactTime = timeIn('Asia/Tokyo', {
+    day: 'numeric',
+    month: 'short',
+    hour: '2-digit',
+    minute: '2-digit',
+    hourCycle: 'h23'
+  }, d);
+
+  return exactTime + ' JST · ' + ago;
 }
+
+
 function saveButton(a) {
   const button = node('button','save',saved[a.id] ? '♥' : '♡');
   button.type='button';
