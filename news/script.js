@@ -32,14 +32,14 @@ function localDay(zone, date = new Date()) {
 }
 function clocks() {
   for (const [prefix,zone] of [['tokyo','Asia/Tokyo'],['kathmandu','Asia/Kathmandu']]) {
-    $(prefix+'-time').textContent = timeIn(zone,{hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
+    $(prefix+'-time').textContent = timeIn(zone,{hour:'2-digit',minute:'2-digit',hour12: true});
     $(prefix+'-date').textContent = timeIn(zone,{weekday:'short',day:'numeric',month:'short'});
   }
   $('edition-date').textContent = timeIn('Asia/Tokyo',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
   const cal = data.calendar;
   $('nepali-date').textContent = cal?.nepalDay === localDay('Asia/Kathmandu') && cal.bs ? cal.bs : 'नेपाली पात्रो —';
-  const valid = cal?.calculatedAt && Date.now() - Date.parse(cal.calculatedAt) < 3600000;
-  $('tithi').textContent = valid && cal.tithi ? 'तिथि: ' + cal.tithi + ' · अनुमानित' : 'तिथि —';
+  const valid = cal?.nepalDay === localDay('Asia/Kathmandu');
+  $('tithi').textContent = valid && cal.tithi ? cal.tithi : 'तिथि —';
 }
 
 
@@ -74,7 +74,7 @@ function fmtPublished(a) {
     month: 'short',
     hour: '2-digit',
     minute: '2-digit',
-    hourCycle: 'h23'
+    hour12: true
   }, d);
 
   return exactTime + ' JST · ' + ago;
@@ -186,7 +186,7 @@ async function load(manual=false) {
     else if(Date.now()-Date.parse(data.updatedAt)>3600000)setNotice('The latest feed snapshot is over an hour old. It may be delayed.');
     else if(data.sources.some(s=>s.status!=='ok'))setNotice('Some sources could not be refreshed. Available stories are still shown.');
     else setNotice('');
-    $('updated').textContent=data.updatedAt?'Updated '+timeIn('Asia/Tokyo',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'},new Date(data.updatedAt))+' JST':'Awaiting first update';
+    $('updated').textContent=data.updatedAt?'Updated '+timeIn('Asia/Tokyo',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hour12: true},new Date(data.updatedAt))+' JST':'Awaiting first update';
   } catch(err) {
     setNotice(data.articles.length?'Refresh failed. Showing the last available edition.':'News data is unavailable. Check the workflow and repository name, then refresh.');
     $('updated').textContent=data.updatedAt?'Last available edition':'Not connected';

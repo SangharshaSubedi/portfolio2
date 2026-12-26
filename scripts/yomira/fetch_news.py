@@ -137,7 +137,11 @@ def calendar(now):
         print(f"Nepali calendar unavailable: {exc}",file=sys.stderr)
     try:
         import astronomy
-        phase=astronomy.MoonPhase(astronomy.Time.Parse(now.strftime("%Y-%m-%dT%H:%M:%SZ")))
+        midnight = dt.datetime.combine(nepal_day, dt.time.min, tzinfo=ZoneInfo("Asia/Kathmandu")).astimezone(UTC)
+        observer = astronomy.Observer(27.7172, 85.3240, 1400)
+        start = astronomy.Time.Parse(midnight.strftime("%Y-%m-%dT%H:%M:%SZ"))
+        sunrise = astronomy.SearchRiseSet(astronomy.Body.Sun, observer, astronomy.Direction.Rise, start, 1.0)
+        phase = astronomy.MoonPhase(sunrise)
         i=int((phase%360)//12)
         names=["प्रतिपदा","द्वितीया","तृतीया","चतुर्थी","पञ्चमी","षष्ठी","सप्तमी","अष्टमी","नवमी","दशमी","एकादशी","द्वादशी","त्रयोदशी","चतुर्दशी"]
         result["tithi"]=("शुक्ल " if i<15 else "कृष्ण ")+(names[i%15] if i%15<14 else ("पूर्णिमा" if i<15 else "औंसी"))
