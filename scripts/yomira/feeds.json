@@ -1,11 +1,50 @@
 [
-  {"name":"Onlinekhabar","section":"Nepal","language":"ne","url":"https://www.onlinekhabar.com/feed"},
-  {"name":"Onlinekhabar English","section":"Nepal","language":"en","url":"https://english.onlinekhabar.com/feed"},
-  {"name":"Nepali Times","section":"Nepal","language":"en","url":"https://www.nepalitimes.com/feed/"},
-  {"name":"NHK","section":"Japan","language":"ja","url":"https://news.web.nhk/n-data/conf/na/rss/cat0.xml"},
-  {"name":"The Japan Times","section":"Japan","language":"en","url":"https://www.japantimes.co.jp/feed"},
-  {"name":"Japan Today","section":"Japan","language":"en","url":"https://japantoday.com/feed"},
-  {"name":"BBC World","section":"World","language":"en","url":"https://feeds.bbci.co.uk/news/world/rss.xml"},
-  {"name":"BBC Business","section":"Business","language":"en","url":"https://feeds.bbci.co.uk/news/business/rss.xml"},
-  {"name":"Onlinekhabar अर्थ","section":"Business","language":"ne","url":"https://www.onlinekhabar.com/content/business/feed"}
+  {
+    "name": "Onlinekhabar",
+    "section": "Nepal",
+    "language": "ne",
+    "url": "https://www.onlinekhabar.com/feed"
+  },
+  {
+    "name": "Onlinekhabar English",
+    "section": "Nepal",
+    "language": "en",
+    "url": "https://english.onlinekhabar.com/feed"
+  },
+  {
+    "name": "Nepali Times",
+    "section": "Nepal",
+    "language": "en",
+    "url": "https://www.nepalitimes.com/feed/"
+  },
+  {
+    "name": "The Japan Times",
+    "section": "Japan",
+    "language": "en",
+    "url": "https://www.japantimes.co.jp/feed"
+  },
+  {
+    "name": "Japan Today",
+    "section": "Japan",
+    "language": "en",
+    "url": "https://japantoday.com/feed"
+  },
+  {
+    "name": "BBC World",
+    "section": "World",
+    "language": "en",
+    "url": "https://feeds.bbci.co.uk/news/world/rss.xml"
+  },
+  {
+    "name": "BBC Business",
+    "section": "Business",
+    "language": "en",
+    "url": "https://feeds.bbci.co.uk/news/business/rss.xml"
+  },
+  {
+    "name": "Onlinekhabar अर्थ",
+    "section": "Business",
+    "language": "ne",
+    "url": "https://www.onlinekhabar.com/content/business/feed"
+  }
 ]
