@@ -1,24 +1,141 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T20:18:24+00:00",
+  "updatedAt": "2026-12-26T23:43:56+00:00",
   "articles": [
     {
-      "id": "ca00577a794f4e3398455d56",
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "id": "ef276dec9498ed96bc695c6f",
+      "title": "2026 was marked by new adventures for Tokyo’s top chefs",
+      "url": "https://www.japantimes.co.jp/life/2026/12/27/food-drink/tokyo-dining-wrap-up-2026/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T23:30:00+00:00"
+    },
+    {
+      "id": "e986c20bd5d1efc5df580050",
+      "title": "Pro-Netanyahu protesters clash with Israeli police leaving 13 officers injured",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "section": "World",
       "language": "en",
-      "publishedAt": "2026-12-26T19:03:59+00:00"
+      "publishedAt": "2026-12-26T23:19:31+00:00"
+    },
+    {
+      "id": "b3d67657f7b896302f8df1e3",
+      "title": "यस्तो छ आजका लागि विदेशी मुद्राको विनिमयदर",
+      "url": "https://www.onlinekhabar.com/2026/12/2085074/this-is-the-foreign-currency-exchange-rate-for-today-36",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-26T23:17:22+00:00"
+    },
+    {
+      "id": "2c898ea1195ebdc607537850",
+      "title": "What sparkling wines to buy for the year-end party",
+      "url": "https://www.japantimes.co.jp/life/2026/12/27/food-drink/sparkling-wine-new-year-party/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T23:15:00+00:00"
+    },
+    {
+      "id": "68f3f6ba023a8b18a78b9b4e",
+      "title": "Zelenskyy warns of Russia strikes before New Year as thousands without heating in Kyiv",
+      "url": "https://www.japantimes.co.jp/news/2026/12/27/world/zelenskyy-warns-russia-strikes/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T23:12:00+00:00"
+    },
+    {
+      "id": "0893733163d2873a7605a924",
+      "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+      "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-26T23:06:43+00:00"
+    },
+    {
+      "id": "8201378f02f68fa476fad284",
+      "title": "Korean food is having a global moment - but is struggling at home",
+      "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-26T23:05:52+00:00"
     },
     {
       "id": "71a67b355a98c127cda945c7",
-      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
       "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "section": "World",
       "language": "en",
-      "publishedAt": "2026-12-26T18:27:47+00:00"
+      "publishedAt": "2026-12-26T23:03:13+00:00"
+    },
+    {
+      "id": "6ed71810993138a7852f16ec",
+      "title": "Strike gold with Japanese sweet potatoes this New Year’s",
+      "url": "https://www.japantimes.co.jp/life/2026/12/27/food-drink/sweet-potatoes-apple-kinton-recipe/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T23:00:00+00:00"
+    },
+    {
+      "id": "27abb6c831467ffc449c70e6",
+      "title": "Popular Japan TV personality Tamori leaves 'Music Station' after 40 years",
+      "url": "https://japantoday.com/category/entertainment/update1-popular-japan-tv-personality-tamori-leaves-music-station-after-40-years",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T22:43:44+00:00"
+    },
+    {
+      "id": "53d7237b3a12281116a96461",
+      "title": "What to stream: 'Spider-Man: Brand New Day,' New Year's Eve specials, 'Forgotten Island'",
+      "url": "https://japantoday.com/category/entertainment/what-to-stream-%27spider-man-brand-new-day-%27-new-year%27s-eve-specials-%27forgotten-island%27",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T22:43:24+00:00"
+    },
+    {
+      "id": "274fb656220a96d54886090f",
+      "title": "Brighton thrashes Fulham and Liverpool unhappy after draw at Hull",
+      "url": "https://japantoday.com/category/sports/comical-own-goal-helps-aston-villa-beat-leeds-in-premier-league",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T22:42:23+00:00"
+    },
+    {
+      "id": "c6caf96f59b1a3418f4ad4ec",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-26T21:38:10+00:00"
+    },
+    {
+      "id": "056f0b41c4ce0e32d182c713",
+      "title": "Brighton routs struggling Fulham to move into second place in Premier League",
+      "url": "https://www.japantimes.co.jp/sports/2026/12/27/soccer/brighton-premier-league-second/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T21:35:00+00:00"
+    },
+    {
+      "id": "51510a216455f7219b3d5a63",
+      "title": "3-year-old boy found dead in ditch during kindergarten trip in Niigata",
+      "url": "https://japantoday.com/category/national/update1-3-year-old-boy-found-dead-in-ditch-during-kindergarten-trip-in-japan",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T20:46:02+00:00"
     },
     {
       "id": "a0c3d31fea72fdaaeff8912f",
@@ -27,7 +144,178 @@
       "source": "BBC World",
       "section": "World",
       "language": "en",
-      "publishedAt": "2026-12-26T18:18:43+00:00"
+      "publishedAt": "2026-12-26T20:45:16+00:00"
+    },
+    {
+      "id": "521cbedfb6561547910d37dc",
+      "title": "Japan lawmakers visit execution chamber amid little debate on death penalty",
+      "url": "https://japantoday.com/category/crime/japan-lawmakers-visit-execution-chamber-amid-little-debate-on-death-penalty",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T20:44:34+00:00"
+    },
+    {
+      "id": "d222aca0dc4943234c6ad330",
+      "title": "Man arrested for allegedly assaulting passenger in front of him on overnight bus",
+      "url": "https://japantoday.com/category/crime/Man-arrested-for-allegedly-assaulting-passenger-in-front-of-him-on-overnight-bus",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T20:44:17+00:00"
+    },
+    {
+      "id": "5df5e4c3025947cf61c80672",
+      "title": "Russia hits Kyiv with missiles one hour after Christmas truce ends",
+      "url": "https://japantoday.com/category/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1-and-wounding-13",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T20:43:06+00:00"
+    },
+    {
+      "id": "7fd10fbaaafb3325fe839b7e",
+      "title": "Girl under 6 declared brain dead in Japan; organs transplanted",
+      "url": "https://japantoday.com/category/national/update1-girl-under-6-declared-brain-dead-in-japan-organs-transplanted",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T20:42:24+00:00"
+    },
+    {
+      "id": "e0aa2bcd742d492b266ca415",
+      "title": "Snow disrupts Japan air travel; over 200 flights canceled",
+      "url": "https://japantoday.com/category/national/snow-disrupts-japan-air-travel-over-200-flights-scrapped",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T20:42:10+00:00"
+    },
+    {
+      "id": "710164f61630d6cd55259357",
+      "title": "Fed minutes dominate holiday-shortened week, providing insight into inflation fight in U.S.",
+      "url": "https://japantoday.com/category/business/federal-reserve-minutes-dominate-a-holiday-shortened-week-providing-insight-into-inflation-fight",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T20:41:46+00:00"
+    },
+    {
+      "id": "24e07f38bab9c678c3edf159",
+      "title": "NFL delivers Christmas Day drama with three tight games that reshape the playoff picture",
+      "url": "https://japantoday.com/category/sports/nfl-delivers-christmas-day-drama-with-three-tight-games-that-reshape-the-playoff-picture",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T20:40:42+00:00"
+    },
+    {
+      "id": "9b660990381187158e02a9ad",
+      "title": "South Africa gets bowled out for 247 against England in Boxing Day test",
+      "url": "https://japantoday.com/category/sports/south-africa-wins-the-toss-and-elects-to-bat-against-england-in-the-second-cricket-test",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T20:39:35+00:00"
+    },
+    {
+      "id": "7feb95a37621de0213ad6b16",
+      "title": "Australia is 81-3 after rain-affected opening day of the 3rd cricket test against New Zealand",
+      "url": "https://japantoday.com/category/sports/new-zealand-wins-the-toss-and-bowls-against-australia-in-the-3rd-cricket-test-at-the-mcg",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T20:39:29+00:00"
+    },
+    {
+      "id": "c2ab6f927e50b1552b922d1c",
+      "title": "20 women killed in second Nigeria stampede during Christmas food distribution, officials say",
+      "url": "https://japantoday.com/category/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T20:39:00+00:00"
+    },
+    {
+      "id": "b8787caa8f3810600255973e",
+      "title": "Three children are among 4 killed in a stabbing at an apartment in Florida",
+      "url": "https://japantoday.com/category/world/four-killed-including-three-children-in-stabbing-in-florida-apartment",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T20:38:50+00:00"
+    },
+    {
+      "id": "ec27aee6d9a100d1d5d3dff2",
+      "title": "South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved",
+      "url": "https://japantoday.com/category/world/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-us-fuel-deal-unresolved",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T20:38:38+00:00"
+    },
+    {
+      "id": "8cea029cd150d6f8ced04497",
+      "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+      "url": "https://japantoday.com/category/world/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T20:38:27+00:00"
+    },
+    {
+      "id": "ea5e9ae087851431afd7fcaf",
+      "title": "Iraq puts security forces on highest alert after militia threat",
+      "url": "https://japantoday.com/category/world/iraq-puts-security-forces-on-highest-alert-after-militia-threat1",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T20:38:17+00:00"
+    },
+    {
+      "id": "52246b832236d9869ff3a0b2",
+      "title": "U.S. military repositions key aircraft near Cuba",
+      "url": "https://japantoday.com/category/world/us-military-repositions-key-aircraft-near-cuba-afp-analysis",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T20:38:06+00:00"
+    },
+    {
+      "id": "62ace4cba383f8e48e69a54f",
+      "title": "Fox hunts are a contentious post-Christmas tradition in Britain",
+      "url": "https://japantoday.com/category/world/fox-hunts-are-a-contentious-post-christmas-tradition-in-britain",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T20:37:54+00:00"
+    },
+    {
+      "id": "590e90ad8da9c4ce0a43828d",
+      "title": "Israeli strikes in Gaza kill nine, including child; Hamas says official killed",
+      "url": "https://japantoday.com/category/world/israeli-strikes-in-gaza-kill-nine-including-child-hamas-says-official-killed",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-26T20:37:39+00:00"
+    },
+    {
+      "id": "173c2179f3844891ccfb1b33",
+      "title": "Watch: Landslide captured on CCTV in Indonesia",
+      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-26T20:33:37+00:00"
+    },
+    {
+      "id": "ca00577a794f4e3398455d56",
+      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-26T19:03:59+00:00"
     },
     {
       "id": "fd50458b1af2b29ffe8d66b1",
@@ -831,15 +1119,6 @@
       "publishedAt": "2026-12-26T06:47:09+00:00"
     },
     {
-      "id": "521cbedfb6561547910d37dc",
-      "title": "Japan lawmakers visit execution chamber amid little debate on death penalty",
-      "url": "https://japantoday.com/category/crime/japan-lawmakers-visit-execution-chamber-amid-little-debate-on-death-penalty",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T06:46:32+00:00"
-    },
-    {
       "id": "cc96dce480625c86e94d53a0",
       "title": "Year-end rush of hometown, vacation travelers in full swing in Japan",
       "url": "https://japantoday.com/category/national/year-end-rush-of-hometown-vacation-travelers-in-full-swing-in-japan",
@@ -1470,15 +1749,6 @@
       "publishedAt": "2026-12-25T16:05:16+00:00"
     },
     {
-      "id": "d00e53bad81514967119d3e1",
-      "title": "भारतमा लाखौं नेपाली श्रमिक : उपचार गर्न ऋण, शव ल्याउन चन्दा",
-      "url": "https://www.onlinekhabar.com/2026/12/2084559/millions-of-nepali-workers-in-india-loans-for-treatment-donations-to-bring-bodies",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-25T16:03:11+00:00"
-    },
-    {
       "id": "6e48c1f1e40fa63475ff4bfc",
       "title": "China warns of global economic chaos over US chip law",
       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
@@ -1878,8 +2148,8 @@
       "id": "e27dca1367a77838f7d167c4",
       "title": "Sale of Meta smart glasses banned in Netherlands",
       "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
+      "source": "BBC Business",
+      "section": "Business",
       "language": "en",
       "publishedAt": "2026-12-24T16:40:54+00:00"
     },
@@ -2089,15 +2359,6 @@
       "section": "Business",
       "language": "en",
       "publishedAt": "2026-12-24T03:20:17+00:00"
-    },
-    {
-      "id": "3ead73366c77e38386edbb13",
-      "title": "The doctor taking on India's healthcare giants to save children",
-      "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-23T22:54:43+00:00"
     },
     {
       "id": "ebadffdcacfda42347e32dad",
@@ -2611,15 +2872,6 @@
       "section": "Business",
       "language": "en",
       "publishedAt": "2026-09-27T23:05:53+00:00"
-    },
-    {
-      "id": "046866fdb067a13d0b9dbd40",
-      "title": "Europe's car makers are in crisis. Will the threat of war rescue them?",
-      "url": "https://www.bbc.co.uk/news/articles/c6vgyq598k9po?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "section": "Business",
-      "language": "en",
-      "publishedAt": "2026-09-25T08:31:56+00:00"
     }
   ],
   "sources": [
@@ -2657,7 +2909,7 @@
       "name": "BBC World",
       "section": "World",
       "status": "ok",
-      "count": 30
+      "count": 31
     },
     {
       "name": "BBC Business",
@@ -2674,7 +2926,7 @@
   ],
   "calendar": {
     "nepalDay": "2026-12-27",
-    "calculatedAt": "2026-12-26T20:18:24+00:00",
+    "calculatedAt": "2026-12-26T23:43:56+00:00",
     "bs": "२०८३ पुस १२ गते",
     "tithi": "कृष्ण चतुर्थी"
   }
