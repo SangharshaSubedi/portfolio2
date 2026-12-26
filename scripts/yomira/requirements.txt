@@ -1,0 +1,2 @@
+nepali-datetime>=1.0.8,<2
+astronomy-engine>=2.1,<3

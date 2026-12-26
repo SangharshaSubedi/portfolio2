@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f6f2e9">
+<meta name="description" content="Yomira — your personal newspaper connecting Nepal, Japan and the world.">
+<title>Yomira. — Read the world differently.</title>
+<link rel="icon" href="logo.png" type="image/png">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="stylesheet" href="style.css">
+<script src="config.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+<div class="paper">
+<header class="masthead">
+<a href="./" class="brand" aria-label="Yomira home">YOMIRA<span>.</span></a>
+<nav aria-label="Sections" id="sections">
+<button data-section="Today" aria-pressed="true">Today</button>
+<button data-section="Nepal" aria-pressed="false">Nepal</button>
+<button data-section="Japan" aria-pressed="false">Japan</button>
+<button data-section="World" aria-pressed="false">World</button>
+<button data-section="Business" aria-pressed="false">Business</button>
+</nav>
+<button id="saved-button" class="utility" aria-pressed="false" title="Saved articles">♡ <span>Saved</span> <span id="saved-count"></span></button>
+</header>
+<section class="edition">
+<div class="edition-title">
+<p id="edition-date" class="eyebrow"></p>
+<h1>The world, today<span>.</span></h1>
+<p class="tagline">Read the world differently.</p>
+</div>
+<div class="calendar">
+<div class="clocks">
+<div><span class="eyebrow">TOKYO · JST</span><strong id="tokyo-time">—</strong><small id="tokyo-date"></small></div>
+<div><span class="eyebrow">KATHMANDU · NPT</span><strong id="kathmandu-time">—</strong><small id="kathmandu-date"></small></div>
+</div>
+<p id="nepali-date" lang="ne">नेपाली पात्रो —</p>
+<p id="tithi" class="tithi" lang="ne">तिथि —</p>
+</div>
+<img class="portrait" src="logo.png" alt="Yomira illustration of Sangharsha reading a newspaper with coffee">
+</section>
+<section class="toolbar" aria-label="News filters">
+<div class="filter"><label for="language">Language</label><select id="language"><option value="all">All languages</option><option value="ne">नेपाली</option><option value="en">English</option><option value="ja">日本語</option></select></div>
+<div class="filter search"><label for="search">Search</label><input type="search" id="search" placeholder="Find a story…"></div>
+<button id="refresh" class="utility" type="button">↻ Refresh</button>
+</section>
+<main id="main">
+<div class="section-heading"><h2 id="section-title">Today's briefing</h2><span id="updated" role="status" aria-live="polite">Loading news…</span></div>
+<div id="feed-notice" class="notice" hidden></div>
+<div id="news"></div>
+</main>
+<footer><strong>YOMIRA<span>.</span></strong><span>Independent personal news reader · Articles link to their original publishers.</span><button id="sources-button" class="utility" aria-expanded="false">Sources</button></footer>
+<div id="sources" class="sources" hidden></div>
+</div>
+</body>
+</html>
