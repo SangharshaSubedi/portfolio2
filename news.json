@@ -1,7 +1,322 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T16:53:03+00:00",
+  "updatedAt": "2026-12-27T21:20:34+00:00",
   "articles": [
+    {
+      "id": "e6870a066405520be5d689dc",
+      "title": "Two men arrested for allegedly sexually assaulting woman",
+      "url": "https://japantoday.com/category/crime/Two-men-arrested-for-allegedly-sexually-assaulting-woman",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-27T21:18:51+00:00"
+    },
+    {
+      "id": "adc76282ad9546c2f2bc52c9",
+      "title": "Over 630 million personal data records may have been leaked in Japan in 2026",
+      "url": "https://japantoday.com/category/business/update2-over-630-million-personal-data-records-may-have-leaked-in-japan-in-2026",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-27T21:16:51+00:00"
+    },
+    {
+      "id": "7a9aaf19163337d70e94173c",
+      "title": "‘Avengers: Doomsday’ fights off newcomers ‘Jumanji’ and ‘Werwulf’ at the box office",
+      "url": "https://japantoday.com/category/entertainment/%E2%80%98avengers-doomsday%E2%80%99-fights-off-newcomers-%E2%80%98jumanji%E2%80%99-and-%E2%80%98werwulf%E2%80%99-at-the-box-office",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-27T21:13:51+00:00"
+    },
+    {
+      "id": "8575b8801e791209e58fcf4b",
+      "title": "Jump manga platform awards serialization to generative AI-art 'indie' series, prompting backlash",
+      "url": "https://japantoday.com/category/tech/jump-manga-platform-awards-serialization-to-generative-ai-art-%27indie%27-series-prompting-backlash",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-27T21:11:18+00:00"
+    },
+    {
+      "id": "be39e7d817eab73db0090aa9",
+      "title": "India wins high-scoring 3rd T20 to sweep cricket series against Sri Lanka",
+      "url": "https://japantoday.com/category/sports/india-wins-high-scoring-3rd-t20-to-sweep-cricket-series-against-sri-lanka",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-27T21:11:05+00:00"
+    },
+    {
+      "id": "d4e72268e5a5205ad0965182",
+      "title": "Australia strikes late as New Zealand reaches 109-3 at stumps on Day 2 of Boxing Day test",
+      "url": "https://japantoday.com/category/sports/Australia-strikes-late-as-New-Zealand-reaches-109-3-at-stumps-on-Day-2-of-Boxing-Day-test",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-27T21:11:00+00:00"
+    },
+    {
+      "id": "e8b3a5a700721f78ada050c9",
+      "title": "South Africa leads by 63 after Atkinson half-century pulled England from brink on Day 2 of 2nd test",
+      "url": "https://japantoday.com/category/sports/south-africa-claims-four-wickets-to-leave-england-still-trailing-by-141-runs-in-boxing-day-test",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-27T21:10:54+00:00"
+    },
+    {
+      "id": "52eed50188c51a03fd005cec",
+      "title": "The fun part of Bowl Week: Duke's Mayo, Pop-Tarts, Snoop Dogg, The Onion and more steal the show",
+      "url": "https://japantoday.com/category/sports/the-fun-part-of-bowl-week-duke%27s-mayo-pop-tarts-snoop-dogg-the-onion-and-more-steal-the-show",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-27T21:10:49+00:00"
+    },
+    {
+      "id": "da548f6e25c34d900c3da62c",
+      "title": "Man United off the bottom after beating Forest; Joao Pedro scores 3 in Chelsea win",
+      "url": "https://japantoday.com/category/sports/premier-league-joao-pedro-goes-from-joy-of-hat-trick-to-pain-of-injury-in-chelsea%27s-win-at-coventry",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-27T21:10:42+00:00"
+    },
+    {
+      "id": "0e8f32f4fec5bb686e5f3e00",
+      "title": "Stampede ahead of French rapper Tiakola's concert in Cameroon kills at least 21 people",
+      "url": "https://japantoday.com/category/world/several-killed-in-stampede-ahead-of-french-rapper-tiakola%27s-concert-in-cameroon",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-27T21:10:29+00:00"
+    },
+    {
+      "id": "a91fbb99eca926818a581245",
+      "title": "Trump targets Somali remittances in new national security move",
+      "url": "https://japantoday.com/category/world/trump-targets-somali-remittances-in-new-national-security-move",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-27T21:10:23+00:00"
+    },
+    {
+      "id": "350515800693ae5d9f72ef9c",
+      "title": "Serbia's Saicic set to win presidential vote, pollster says",
+      "url": "https://japantoday.com/category/world/serbia%27s-saicic-set-to-win-presidential-vote-pollster-says",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-27T21:10:17+00:00"
+    },
+    {
+      "id": "87ff9038415bfd3babcec7dd",
+      "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+      "url": "https://japantoday.com/category/world/israel-launches-wave-of-strikes-on-eastern-lebanon-after-killing-hezbollah-military-commander3",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-27T21:10:12+00:00"
+    },
+    {
+      "id": "84b6b12374c3f385af08d10c",
+      "title": "Democrats, some Republicans warn against Trump attack on Cuba",
+      "url": "https://japantoday.com/category/world/us-democrats-some-republicans-warn-against-trump-attack-on-cuba",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-27T21:10:00+00:00"
+    },
+    {
+      "id": "a27c2ecbefa93c9d49cde52f",
+      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+      "url": "https://japantoday.com/category/world/drone-that-crashed-in-southeastern-poland-was-likely-russian-polish-minister-says",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-27T21:08:59+00:00"
+    },
+    {
+      "id": "3f73da3aab01ebd2a4c3a2f8",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-27T21:08:48+00:00"
+    },
+    {
+      "id": "dbc03385c05e1f04016ace48",
+      "title": "Year-end market",
+      "url": "https://japantoday.com/category/picture-of-the-day/year-end-market",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-27T20:57:44+00:00"
+    },
+    {
+      "id": "1441508cfd9e656fa631725e",
+      "title": "4 bodies found after Hokkaido fire, others unaccounted for",
+      "url": "https://japantoday.com/category/national/2-bodies-found-after-hokkaido-fire-others-unaccounted-for",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-27T20:43:33+00:00"
+    },
+    {
+      "id": "100d83b27df883002f98a8b5",
+      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "section": "Business",
+      "language": "en",
+      "publishedAt": "2026-12-27T19:16:26+00:00"
+    },
+    {
+      "id": "9fe92311189ab962d853b669",
+      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-27T19:07:14+00:00"
+    },
+    {
+      "id": "f47567dab1f9744c4ebe58a0",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-27T18:18:37+00:00"
+    },
+    {
+      "id": "c6caf96f59b1a3418f4ad4ec",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-27T17:51:10+00:00"
+    },
+    {
+      "id": "8436cb7b2b29870a74deb1fc",
+      "title": "हेटौंडाबाट ओलीको हुंकार- लोकतन्त्र रक्षा गर्न सडकमा उत्रन्छौं",
+      "url": "https://www.onlinekhabar.com/2026/12/2085714/olis-shout-from-hetauda-warning-to-take-to-the-streets-to-protect-democracy",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-27T17:10:28+00:00"
+    },
+    {
+      "id": "58aa963183439fa55911e2f4",
+      "title": "४० वर्षदेखि टाउकोमा बोकेको ट्युमरको भारी बिसाएर फर्किए ८३ वर्षीय चमारे",
+      "url": "https://www.onlinekhabar.com/2026/12/2085353/83-year-old-chamare-returns-home-after-shedding-the-burden-of-a-tumor-he-had-carried-on-his-head-for-40-years",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-27T17:10:15+00:00"
+    },
+    {
+      "id": "c8e5a65f98c626d29baaa146",
+      "title": "रवि–बालेनको एक वर्ष : देशले कोल्टे फेर्दै छ कि सम्बन्धले ?",
+      "url": "https://www.onlinekhabar.com/2026/12/2085701/one-year-of-consent-how-far-is-the-distance-between-ravi-and-balen-how-far-is-the-rift",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-27T17:10:03+00:00"
+    },
+    {
+      "id": "ee250958c8b14615a53442cc",
+      "title": "नेपालमा किन बारम्बार हुन्छ हेलिकप्टर दुर्घटना ?",
+      "url": "https://www.onlinekhabar.com/2026/12/2085629/why-do-helicopter-accidents-occur-frequently-in-nepal",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-27T17:08:11+00:00"
+    },
+    {
+      "id": "55af5de3fea1af808996b842",
+      "title": "‘हजार सपनाहरूको माया…’ भन्दै भिडियो राखेका थिए, ४८ घण्टा नबित्दै अस्ताए विवेक",
+      "url": "https://www.onlinekhabar.com/2026/12/2085658/he-posted-a-video-saying-the-love-of-a-thousand-dreams-but-vivek-died-within-48-hours",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-27T17:08:05+00:00"
+    },
+    {
+      "id": "c39f7e603eb0477aa8a6f322",
+      "title": "भिटेनको कन्सर्टपछि बेलबारीमा युवकको हत्या, कारण पुरानो रिसइबी",
+      "url": "https://www.onlinekhabar.com/2026/12/2085538/young-man-murdered-in-belbari-after-vteen-concert-motive-being-old-rishi",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-27T17:06:55+00:00"
+    },
+    {
+      "id": "fcb16f511c59f02ab513e1f6",
+      "title": "गुप्तचरको निगरानीविरुद्ध गगन बोले, सत्तापक्षीय नेताहरू बोल्न बाँकी छ",
+      "url": "https://www.onlinekhabar.com/2026/12/2085685/gagan-speaks-out-against-intelligence-surveillance-ruling-party-leaders-have-yet-to-speak",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-27T17:06:30+00:00"
+    },
+    {
+      "id": "d1991452bb81cc000a22572f",
+      "title": "पाता कस्छु भन्ने गौरीकुमारीको पद जान्छ, झुन्ड्याउँछु भन्ने सुनिलको शक्ति चुलिन्छ",
+      "url": "https://www.onlinekhabar.com/2026/12/2084954/the-power-of-gauri-kumari-who-says-she-will-tie-the-knot-is-gone-and-the-power-of-sunil-who-says-she-will-hang-the-knot-is-growing",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-27T17:04:58+00:00"
+    },
+    {
+      "id": "cd78cb35b181b6a74e1097f7",
+      "title": "बन्द सडकमा ‘ओभरटेक’ गर्दै कृषिमन्त्रीको गाडी पुगेपछि…",
+      "url": "https://www.onlinekhabar.com/2026/12/2085724/after-the-agriculture-ministers-vehicle-overtook-on-a-closed-road",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-27T17:04:14+00:00"
+    },
+    {
+      "id": "7f86b56abc1efb7ecd2bf221",
+      "title": "शंकरनाथ रिमाल : राष्ट्रिय झण्डालाई आकार दिने शिल्पी",
+      "url": "https://www.onlinekhabar.com/2026/12/2085498/shankarnath-rimal-the-sculptor-who-shaped-the-national-flag",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-27T17:04:13+00:00"
+    },
+    {
+      "id": "1b3eeacdc92c082ccf361f87",
+      "title": "रास्वपाको कडाइ : टिकटको लोभमा प्रवेश गर्नेलाई स्थानीय चुनावमा छैन अवसर",
+      "url": "https://www.onlinekhabar.com/2026/12/2085610/rsps-strictness-those-who-enter-with-the-greed-of-tickets-have-no-chance-in-local-elections",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-27T17:02:21+00:00"
+    },
+    {
+      "id": "b1fc555ab36b4fec3dfb8d47",
+      "title": "सर्वोच्चको भवन निर्माण अनियमिततामा तपाईंको संलग्नता के हो ?",
+      "url": "https://www.onlinekhabar.com/2026/12/2085687/what-is-your-involvement-in-the-supreme-court-building-construction-irregularities",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-27T17:00:15+00:00"
+    },
+    {
+      "id": "e08c883490e1ad0cc7cb03c6",
+      "title": "फेकू पीएचडी अभियान : प्रश्न उठाउने शैलीमाथि प्रश्नैप्रश्न",
+      "url": "https://www.onlinekhabar.com/2026/12/2085621/feku-phd-campaign-questions-on-the-style-of-questioning",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-27T16:58:24+00:00"
+    },
     {
       "id": "536f4fa411ffa1fdb4035574",
       "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
@@ -21,24 +336,6 @@
       "publishedAt": "2026-12-27T16:34:00+00:00"
     },
     {
-      "id": "c6caf96f59b1a3418f4ad4ec",
-      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-27T16:28:24+00:00"
-    },
-    {
-      "id": "58aa963183439fa55911e2f4",
-      "title": "४० वर्षदेखि टाउकोमा बोकेको ट्युमरको भारी बिसाएर फर्किए ८३ वर्षीय चमारे",
-      "url": "https://www.onlinekhabar.com/2026/12/2085353/83-year-old-chamare-returns-home-after-shedding-the-burden-of-a-tumor-he-had-carried-on-his-head-for-40-years",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T16:28:15+00:00"
-    },
-    {
       "id": "cdf6ba4b041358be76047b8f",
       "title": "सन् २०२६ फर्केर हेर्दा : टी-२० विश्वकपदेखि ओडीआई विश्वकप छनोटसम्म नेपालको यात्रा",
       "url": "https://www.onlinekhabar.com/2026/12/2085287/looking-back-at-2026-nepals-journey-from-t20-world-cup-to-odi-world-cup-qualifiers",
@@ -48,24 +345,6 @@
       "publishedAt": "2026-12-27T16:27:32+00:00"
     },
     {
-      "id": "c8e5a65f98c626d29baaa146",
-      "title": "रवि–बालेनको एक वर्ष : देशले कोल्टे फेर्दै छ कि सम्बन्धले ?",
-      "url": "https://www.onlinekhabar.com/2026/12/2085701/one-year-of-consent-how-far-is-the-distance-between-ravi-and-balen-how-far-is-the-rift",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T16:27:03+00:00"
-    },
-    {
-      "id": "55af5de3fea1af808996b842",
-      "title": "‘हजार सपनाहरूको माया…’ भन्दै भिडियो राखेका थिए, ४८ घण्टा नबित्दै अस्ताए विवेक",
-      "url": "https://www.onlinekhabar.com/2026/12/2085658/he-posted-a-video-saying-the-love-of-a-thousand-dreams-but-vivek-died-within-48-hours",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T16:26:05+00:00"
-    },
-    {
       "id": "8a31889b420496ef8f9bd910",
       "title": "एनएफएल अक्सनको उत्साह : ११ घण्टाको अक्सनमा २१७ खेलाडी अनुबन्ध, आशासँगै चुनौती",
       "url": "https://www.onlinekhabar.com/2026/12/2085298/nfl-auction-excitement-217-players-signed-in-11-hour-auction-challenges-along-with-hope",
@@ -73,87 +352,6 @@
       "section": "Nepal",
       "language": "ne",
       "publishedAt": "2026-12-27T16:25:27+00:00"
-    },
-    {
-      "id": "ee250958c8b14615a53442cc",
-      "title": "नेपालमा किन बारम्बार हुन्छ हेलिकप्टर दुर्घटना ?",
-      "url": "https://www.onlinekhabar.com/2026/12/2085629/why-do-helicopter-accidents-occur-frequently-in-nepal",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T16:25:11+00:00"
-    },
-    {
-      "id": "c39f7e603eb0477aa8a6f322",
-      "title": "भिटेनको कन्सर्टपछि बेलबारीमा युवकको हत्या, कारण पुरानो रिसइबी",
-      "url": "https://www.onlinekhabar.com/2026/12/2085538/young-man-murdered-in-belbari-after-vteen-concert-motive-being-old-rishi",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T16:24:55+00:00"
-    },
-    {
-      "id": "8436cb7b2b29870a74deb1fc",
-      "title": "हेटौंडाबाट ओलीको हुंकार : लोकतन्त्र रक्षा गर्न सडकमा उत्रने चेतावनी",
-      "url": "https://www.onlinekhabar.com/2026/12/2085714/olis-shout-from-hetauda-warning-to-take-to-the-streets-to-protect-democracy",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T16:24:28+00:00"
-    },
-    {
-      "id": "fcb16f511c59f02ab513e1f6",
-      "title": "गुप्तचरको निगरानीविरुद्ध गगन बोले, सत्तापक्षीय नेताहरू बोल्न बाँकी छ",
-      "url": "https://www.onlinekhabar.com/2026/12/2085685/gagan-speaks-out-against-intelligence-surveillance-ruling-party-leaders-have-yet-to-speak",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T16:23:30+00:00"
-    },
-    {
-      "id": "7f86b56abc1efb7ecd2bf221",
-      "title": "शंकरनाथ रिमाल : राष्ट्रिय झण्डालाई आकार दिने शिल्पी",
-      "url": "https://www.onlinekhabar.com/2026/12/2085498/shankarnath-rimal-the-sculptor-who-shaped-the-national-flag",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T16:22:13+00:00"
-    },
-    {
-      "id": "d1991452bb81cc000a22572f",
-      "title": "पाता कस्छु भन्ने गौरीकुमारीको पद जान्छ, झुन्ड्याउँछु भन्ने सुनिलको शक्ति चुलिन्छ",
-      "url": "https://www.onlinekhabar.com/2026/12/2084954/the-power-of-gauri-kumari-who-says-she-will-tie-the-knot-is-gone-and-the-power-of-sunil-who-says-she-will-hang-the-knot-is-growing",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T16:21:58+00:00"
-    },
-    {
-      "id": "1b3eeacdc92c082ccf361f87",
-      "title": "रास्वपाको कडाइ : टिकटको लोभमा प्रवेश गर्नेलाई स्थानीय चुनावमा छैन अवसर",
-      "url": "https://www.onlinekhabar.com/2026/12/2085610/rsps-strictness-those-who-enter-with-the-greed-of-tickets-have-no-chance-in-local-elections",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T16:19:21+00:00"
-    },
-    {
-      "id": "b1fc555ab36b4fec3dfb8d47",
-      "title": "सर्वोच्चको भवन निर्माण अनियमिततामा तपाईंको संलग्नता के हो ?",
-      "url": "https://www.onlinekhabar.com/2026/12/2085687/what-is-your-involvement-in-the-supreme-court-building-construction-irregularities",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T16:17:15+00:00"
-    },
-    {
-      "id": "e08c883490e1ad0cc7cb03c6",
-      "title": "फेकू पीएचडी अभियान : प्रश्न उठाउने शैलीमाथि प्रश्नैप्रश्न",
-      "url": "https://www.onlinekhabar.com/2026/12/2085621/feku-phd-campaign-questions-on-the-style-of-questioning",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T16:15:24+00:00"
     },
     {
       "id": "245e87e8791db1cfdf47c467",
@@ -181,15 +379,6 @@
       "section": "Nepal",
       "language": "ne",
       "publishedAt": "2026-12-27T16:02:09+00:00"
-    },
-    {
-      "id": "f47567dab1f9744c4ebe58a0",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-27T16:00:48+00:00"
     },
     {
       "id": "f364f29f06d6fa86836fd522",
@@ -253,15 +442,6 @@
       "section": "Nepal",
       "language": "ne",
       "publishedAt": "2026-12-27T14:09:00+00:00"
-    },
-    {
-      "id": "100d83b27df883002f98a8b5",
-      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "section": "Business",
-      "language": "en",
-      "publishedAt": "2026-12-27T14:00:47+00:00"
     },
     {
       "id": "5d500f15475ffa15d2b5d79c",
@@ -487,15 +667,6 @@
       "section": "Nepal",
       "language": "ne",
       "publishedAt": "2026-12-27T11:54:14+00:00"
-    },
-    {
-      "id": "1441508cfd9e656fa631725e",
-      "title": "3 bodies found after Hokkaido fire, others unaccounted for",
-      "url": "https://japantoday.com/category/national/2-bodies-found-after-hokkaido-fire-others-unaccounted-for",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-27T11:49:03+00:00"
     },
     {
       "id": "52246b832236d9869ff3a0b2",
@@ -948,6 +1119,15 @@
       "publishedAt": "2026-12-27T08:18:54+00:00"
     },
     {
+      "id": "5d0251d6d6cade9323e7c47a",
+      "title": "Record rush to court before no-fault evictions ended",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "section": "Business",
+      "language": "en",
+      "publishedAt": "2026-12-27T08:03:38+00:00"
+    },
+    {
       "id": "f267efe89532485e8e89494c",
       "title": "Organ donations from brain-dead donors hit record high in Japan",
       "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/science-health/japan-organ-donations-record-high/",
@@ -1117,15 +1297,6 @@
       "section": "Nepal",
       "language": "ne",
       "publishedAt": "2026-12-27T07:13:05+00:00"
-    },
-    {
-      "id": "e34cfe8cd1f8b02ea4d9c140",
-      "title": "नाइजेरियामा क्रिसमस उपहार किन्न भेला भएका भिडमा भागदौड हुँदा २१ जनाको मृत्यु",
-      "url": "https://www.onlinekhabar.com/2026/12/2085337/21-killed-in-stampede-in-nigeria-as-christmas-shopping-crowd-gathers",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T07:13:00+00:00"
     },
     {
       "id": "8956bf2e2d9ce1a452edf196",
@@ -2019,24 +2190,6 @@
       "publishedAt": "2026-12-25T23:38:00+00:00"
     },
     {
-      "id": "7d1beb5b9d2a24da5c3bffaa",
-      "title": "Health ministry orders Mounjaro package insert update",
-      "url": "https://www.japantimes.co.jp/news/2026/12/26/japan/science-health/health-ministry-mounjaro-insert-update/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-25T23:37:00+00:00"
-    },
-    {
-      "id": "05dac8e51bf67d8be63de488",
-      "title": "Step-by-step rural revival on Ibaraki’s new ‘Long Trail’",
-      "url": "https://www.japantimes.co.jp/life/2026/12/26/travel/mcelhinney-hitachi-no-kuni-long-trail-hiking-ibaraki-route-rural-life/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-25T23:00:00+00:00"
-    },
-    {
       "id": "274d21c865fa8953e5ab2007",
       "title": "Bruce Willis' wife calls for US dementia registry",
       "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
@@ -2044,123 +2197,6 @@
       "section": "World",
       "language": "en",
       "publishedAt": "2026-12-25T21:01:04+00:00"
-    },
-    {
-      "id": "61f33aeb1b743f764901b500",
-      "title": "Russia bars 15 Japanese from entry indefinitely over Japan sanctions",
-      "url": "https://japantoday.com/category/politics/corrected-update1-russia-bars-15-japanese-from-entry-indefinitely-over-japan-sanctions",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-25T20:44:12+00:00"
-    },
-    {
-      "id": "88ccaf41b1ff23320c8dcdad",
-      "title": "Cinema revival: 2026 was U.S. box office's best year of the decade",
-      "url": "https://japantoday.com/category/entertainment/cinema-revival-2026-was-box-office%27s-best-year-of-the-decade",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-25T20:43:42+00:00"
-    },
-    {
-      "id": "2a27c83ba024884a1b092b0e",
-      "title": "U.S. Marine arrested for alleged assault in Okinawa, possible curfew breach",
-      "url": "https://japantoday.com/category/crime/u.s.-marine-arrested-for-alleged-assault-in-okinawa-possible-curfew-breach",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-25T20:42:17+00:00"
-    },
-    {
-      "id": "fc5ac18aec43e9b1056346df",
-      "title": "City in Kagawa Prefecture bans talking on mobile phones while using ATMs",
-      "url": "https://japantoday.com/category/national/city-in-kagawa-prefecture-bans-talking-on-mobile-phones-while-using-atms",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-25T20:41:29+00:00"
-    },
-    {
-      "id": "361fa80dfe062135cb04a242",
-      "title": "Japan panel urges keeping growth of foreign population manageable",
-      "url": "https://japantoday.com/category/national/japan-panel-urges-keeping-growth-of-foreign-population-manageable",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-25T20:41:08+00:00"
-    },
-    {
-      "id": "d285a1a36a74e900a01a208e",
-      "title": "Shares fall in Japan and China after U.S. stocks finish a second straight winning week",
-      "url": "https://japantoday.com/category/business/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-25T20:39:49+00:00"
-    },
-    {
-      "id": "b280d490746f8b0eefa97b35",
-      "title": "Wembanyama has 41 points and 13 rebounds to lead Spurs past Knicks in Christmas NBA Finals rematch",
-      "url": "https://japantoday.com/category/sports/wembanyama-has-41-points-and-13-rebounds-to-lead-spurs-past-knicks-in-christmas-nba-finals-rematch",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-25T20:37:50+00:00"
-    },
-    {
-      "id": "82e3970a3c51965ec77afc29",
-      "title": "Stampede at Christmas charity event in southern Nigeria leaves at least 19 dead",
-      "url": "https://japantoday.com/category/world/a-crush-at-a-christmas-charity-event-in-southern-nigeria-leaves-at-least-19-dead",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-25T20:37:36+00:00"
-    },
-    {
-      "id": "cab5832442f2bc0a40f0f388",
-      "title": "Storms continue to disrupt travel in U.S.",
-      "url": "https://japantoday.com/category/world/storms-continue-interrupting-travel-as-the-holidays-provide-no-break-from-winter%27s-grasp",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-25T20:37:25+00:00"
-    },
-    {
-      "id": "ce9e277ac7ec8a9a65ee2276",
-      "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-      "url": "https://japantoday.com/category/world/pope-leo-xiv-highlights-challenges-of-ai-in-christmas-appeal-for-human-dignity",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-25T20:36:56+00:00"
-    },
-    {
-      "id": "fc8119919d47a21b41c70e31",
-      "title": "China vows to retaliate against U.S. chip export controls",
-      "url": "https://japantoday.com/category/world/china-vows-to-retaliate-against-us-chip-export-controls",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-25T20:36:30+00:00"
-    },
-    {
-      "id": "de433f1e6defc9ded2f307a5",
-      "title": "Finnish president says downed object was likely a Russian cruise missile",
-      "url": "https://japantoday.com/category/world/finnish-president-says-object-shot-down-by-finnish-air-force-was-%27highly-likely%27-a-russian-cruise-missile",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-25T20:36:09+00:00"
-    },
-    {
-      "id": "8df05f1de0eea1c61a797ab6",
-      "title": "King Charles warns AI must not eclipse humanity in Christmas message",
-      "url": "https://japantoday.com/category/world/king-charles-warns-ai-must-not-eclipse-humanity-in-christmas-message",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-25T20:35:48+00:00"
     },
     {
       "id": "75e52bf72b46c7325e568764",
@@ -2206,15 +2242,6 @@
       "section": "Business",
       "language": "en",
       "publishedAt": "2026-12-25T14:01:20+00:00"
-    },
-    {
-      "id": "09107c4ce0b9a923aa8b2217",
-      "title": "Gov't approves record ¥151.66 tril budget; tax cut funding unclear",
-      "url": "https://japantoday.com/category/politics/Gov%27t-approves-record-%C2%A5151.66-tril-budget-tax-cut-funding-unclear",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-25T12:32:41+00:00"
     },
     {
       "id": "8e7bc45fa90d7451e8b28d6f",
@@ -2379,24 +2406,6 @@
       "publishedAt": "2026-12-24T22:55:49+00:00"
     },
     {
-      "id": "b95846e706c2f61ad0f4fbd4",
-      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-24T20:54:43+00:00"
-    },
-    {
-      "id": "93bbc32f5d40645ebdeb457c",
-      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
-      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-24T19:53:56+00:00"
-    },
-    {
       "id": "927b54d824e30828076b6e19",
       "title": "Demand for cash jumps in Canada after cyber-attack warning",
       "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
@@ -2404,15 +2413,6 @@
       "section": "Business",
       "language": "en",
       "publishedAt": "2026-12-24T19:16:27+00:00"
-    },
-    {
-      "id": "1e16c98ee57fbfa101b9919d",
-      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-      "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-24T17:33:06+00:00"
     },
     {
       "id": "3e760003060aa20ecb46eafe",
@@ -2892,15 +2892,6 @@
       "publishedAt": "2026-12-22T00:01:13+00:00"
     },
     {
-      "id": "6907129f9106a04347ad1560",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "section": "Business",
-      "language": "en",
-      "publishedAt": "2026-12-21T22:46:57+00:00"
-    },
-    {
       "id": "c8068779d253e3f5c591677c",
       "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
       "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
@@ -2917,15 +2908,6 @@
       "section": "Business",
       "language": "en",
       "publishedAt": "2026-12-21T00:27:51+00:00"
-    },
-    {
-      "id": "60a6b06ae00b2a9f6706136b",
-      "title": "'Dunesday' helps smash US box office record with $465m weekend",
-      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "section": "Business",
-      "language": "en",
-      "publishedAt": "2026-12-20T20:05:13+00:00"
     },
     {
       "id": "cc38bf95f3a7e882b08ec374",
@@ -3107,7 +3089,7 @@
       "name": "BBC World",
       "section": "World",
       "status": "ok",
-      "count": 26
+      "count": 24
     },
     {
       "name": "BBC Business",
@@ -3123,9 +3105,9 @@
     }
   ],
   "calendar": {
-    "nepalDay": "2026-12-27",
-    "calculatedAt": "2026-12-27T16:53:03+00:00",
-    "bs": "२०८३ पुस १२ गते",
-    "tithi": "कृष्ण चतुर्थी"
+    "nepalDay": "2026-12-28",
+    "calculatedAt": "2026-12-27T21:20:34+00:00",
+    "bs": "२०८३ पुस १३ गते",
+    "tithi": "कृष्ण पञ्चमी"
   }
 }
