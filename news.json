@@ -1,7 +1,1060 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T01:21:55+00:00",
+  "updatedAt": "2026-12-28T08:21:15+00:00",
   "articles": [
+    {
+      "id": "3c1ae89092da06fc275ce0c0",
+      "title": "Cigarettes worth Rs 2.6 million seized at Tribhuvan International Airport",
+      "url": "https://english.onlinekhabar.com/cigarettes-worth-rs-2-6-million-seized-at-tribhuvan-international-airport.html",
+      "source": "Onlinekhabar English",
+      "section": "Nepal",
+      "language": "en",
+      "publishedAt": "2026-12-28T08:19:57+00:00"
+    },
+    {
+      "id": "feac312ca6764489b1669a10",
+      "title": "क्युबामाथि सैन्य हमला गरेको ट्रम्पको घोषणा वक्तव्यमा के छ ? (पूर्णपाठ)",
+      "url": "https://www.onlinekhabar.com/2026/12/2086100/what-does-trumps-statement-announcing-a-military-attack-on-cuba-contain-full-text",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T08:14:48+00:00"
+    },
+    {
+      "id": "1c648d7b81cc2049db37d165",
+      "title": "राप्रपाको माग– बाढी पीडितलाई तत्काल १० लाख उपलब्ध गराइयोस्",
+      "url": "https://www.onlinekhabar.com/2026/12/2086097/rpp-demands-immediate-provision-of-rs-1-million-to-flood-victims",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T08:12:05+00:00"
+    },
+    {
+      "id": "5c41ba0fc7229fbf3e249122",
+      "title": "Home Minister Gurung reviews Gandaki security and Phewa Lake rescue readiness",
+      "url": "https://english.onlinekhabar.com/gurung-reviews-gandaki-security.html",
+      "source": "Onlinekhabar English",
+      "section": "Nepal",
+      "language": "en",
+      "publishedAt": "2026-12-28T08:11:47+00:00"
+    },
+    {
+      "id": "2d219d71601c965ed204d7df",
+      "title": "Trump says U.S. launched airstrike on military sites in Cuba",
+      "url": "https://www.japantimes.co.jp/news/2026/12/28/world/trump-cuba-drone-missile/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T08:08:00+00:00"
+    },
+    {
+      "id": "e049f467f2d13f930a72e15e",
+      "title": "The El Nino that shook the British Raj — vs. this one",
+      "url": "https://www.japantimes.co.jp/commentary/2026/12/28/el-nino-british-raj/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T08:08:00+00:00"
+    },
+    {
+      "id": "940c5db00f28a6fffcd2a9e3",
+      "title": "SoftBank, Huarong 2.0 and Asia’s junk bond revival: here’s to 2027",
+      "url": "https://www.japantimes.co.jp/commentary/2026/12/28/japan/softbank-huarong-asia-junk-bonds/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T08:06:00+00:00"
+    },
+    {
+      "id": "51000e09275de7165de2d6f8",
+      "title": "बक्स अफिस : मेगास्टार अनमोलको फिल्मले भुवनको नाक जोगाइदियो ?",
+      "url": "https://www.onlinekhabar.com/2026/12/2086089/box-office-did-megastar-anmols-film-save-bhuvans-nose",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T08:04:38+00:00"
+    },
+    {
+      "id": "71167644d5f90a2ec6bd716a",
+      "title": "बंगलादेशमा रहेका आफ्ना नागरिकलाई भारतले भन्यो- सुरक्षा सतर्कता अपनाउनू",
+      "url": "https://www.onlinekhabar.com/2026/12/2086086/india-tells-its-citizens-in-bangladesh-to-take-security-precautions",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T08:03:13+00:00"
+    },
+    {
+      "id": "335fc513d660a10a02cc6b8c",
+      "title": "संसद्‌मा श्रम संस्कृति पार्टीले भन्यो– एमसीसीका प्रावधानमाथि पुनर्विचार हुनुपर्छ",
+      "url": "https://www.onlinekhabar.com/2026/12/2086085/labor-culture-party-says-in-parliament-mcc-provisions-should-be-reconsidered",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T08:01:35+00:00"
+    },
+    {
+      "id": "9affeae6c751b5e1907281fb",
+      "title": "Sheikh Hasina turns back at border, says she will keep trying to return home",
+      "url": "https://english.onlinekhabar.com/sheikh-hasina-turns-back-at-border-says-she-will-keep-trying-to-return-home.html",
+      "source": "Onlinekhabar English",
+      "section": "Nepal",
+      "language": "en",
+      "publishedAt": "2026-12-28T08:00:22+00:00"
+    },
+    {
+      "id": "18e982420758bc49aab74336",
+      "title": "यो सरकारले जनमतको अपमान गर्‍यो : आरेन राई",
+      "url": "https://www.onlinekhabar.com/2026/12/2086079/this-government-insulted-public-opinion-aren-rai",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T07:57:23+00:00"
+    },
+    {
+      "id": "b8de7b3acc758c48317ab778",
+      "title": "Student union demands Education Minister Pokharel’s resignation over bribery allegation",
+      "url": "https://english.onlinekhabar.com/student-union-pokharels-resign.html",
+      "source": "Onlinekhabar English",
+      "section": "Nepal",
+      "language": "en",
+      "publishedAt": "2026-12-28T07:56:51+00:00"
+    },
+    {
+      "id": "d4214fe643871774a403da3b",
+      "title": "पूर्वउपकुलपति सिंहले नाम लिएका प्रणय सिंह र लम्साल को हुन् ?",
+      "url": "https://www.onlinekhabar.com/2026/12/2086077/who-are-pranay-singh-and-lamsal-whom-former-vice-chancellor-singh-named",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T07:55:04+00:00"
+    },
+    {
+      "id": "fc7256e9d492ccd627761b22",
+      "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/singapore-megaspeed-financial-crime-charge/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T07:54:00+00:00"
+    },
+    {
+      "id": "99081049c1f1086a8432ecc5",
+      "title": "‘मलाई बदनाम गर्न सक्नुहुन्छ, गुमनाम बनाउन सक्नुहुन्न’",
+      "url": "https://www.onlinekhabar.com/2026/12/2086073/you-can-defame-me-you-cant-make-me-anonymous",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T07:50:17+00:00"
+    },
+    {
+      "id": "85f3f0b44cdc09ee396fcd08",
+      "title": "Stamped meat sales to begin in 6 municipalities of Kavrepalanchok from January",
+      "url": "https://english.onlinekhabar.com/stamped-meat-sales-to-begin-in-6-municipalities-of-kavrepalanchok-from-january.html",
+      "source": "Onlinekhabar English",
+      "section": "Nepal",
+      "language": "en",
+      "publishedAt": "2026-12-28T07:49:00+00:00"
+    },
+    {
+      "id": "1b349930ca61a7df17ee232b",
+      "title": "Shangri-La Literature Festival 2026 concludes, bringing literature and contemporary issues into dialogue",
+      "url": "https://english.onlinekhabar.com/shangri-la-literature-festival-2.html",
+      "source": "Onlinekhabar English",
+      "section": "Nepal",
+      "language": "en",
+      "publishedAt": "2026-12-28T07:48:11+00:00"
+    },
+    {
+      "id": "58f5fc4c8faebe9a0ef9f827",
+      "title": "मृत्युदण्डको सजायका बाबजुद शेख हसिना किन बङ्गलादेश फर्किन चाहन्छिन् ?",
+      "url": "https://www.onlinekhabar.com/2026/12/2086067/why-does-sheikh-hasina-want-to-return-to-bangladesh-despite-the-death-penalty",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T07:44:48+00:00"
+    },
+    {
+      "id": "2456addc503a9bbeb288bbef",
+      "title": "Street food festival to be held in Bandipur to welcome New Year",
+      "url": "https://english.onlinekhabar.com/street-food-festival-to-be-held-in-bandipur-to-welcome-new-year.html",
+      "source": "Onlinekhabar English",
+      "section": "Nepal",
+      "language": "en",
+      "publishedAt": "2026-12-28T07:44:33+00:00"
+    },
+    {
+      "id": "441d3065b20520afa36c9e90",
+      "title": "एमालेको आरोप– सरकारले लोकतन्त्र, अर्थतन्त्र र राष्ट्रिय स्वाभिमान कमजोर बनायो",
+      "url": "https://www.onlinekhabar.com/2026/12/2086069/uml-alleges-that-the-government-has-weakened-democracy-economy-and-national-pride",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T07:44:27+00:00"
+    },
+    {
+      "id": "9d7c3e9aed46459da387859c",
+      "title": "वित्तीय प्रणालीको ११ खर्ब २९ अर्ब केन्द्रीय बैंकमा, थप ४० अर्ब खिच्दै",
+      "url": "https://www.onlinekhabar.com/2026/12/2086065/1-1-trillion-29-billion-of-the-financial-system-in-the-central-bank-another-40-billion-being-withdrawn",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T07:43:52+00:00"
+    },
+    {
+      "id": "84b6b12374c3f385af08d10c",
+      "title": "Democrats, some Republicans warn against Trump attack on Cuba",
+      "url": "https://japantoday.com/category/world/us-democrats-some-republicans-warn-against-trump-attack-on-cuba",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T07:42:29+00:00"
+    },
+    {
+      "id": "eca6cb8c571b4c1fb643c70f",
+      "title": "U.S. has hit military targets in Cuba, says Trump",
+      "url": "https://japantoday.com/category/world/us-hit-military-targets-in-cuba-says-trump",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T07:42:13+00:00"
+    },
+    {
+      "id": "e1ef2a8e5aeff76f7b2c681c",
+      "title": "Prachanda questions PM’s secretariat’s influence, says government failed squatters and disaster victims",
+      "url": "https://english.onlinekhabar.com/prachanda-questions-pms-secretariat.html",
+      "source": "Onlinekhabar English",
+      "section": "Nepal",
+      "language": "en",
+      "publishedAt": "2026-12-28T07:41:52+00:00"
+    },
+    {
+      "id": "81efb36e445b807f0e0dcc9e",
+      "title": "अमेरिकाले गर्‍यो क्युबामाथि सैन्य आक्रमण, क्युवाली सेना कति तयार छ ?",
+      "url": "https://www.onlinekhabar.com/2026/12/2086057/the-us-launched-a-military-attack-on-cuba-how-prepared-is-the-cuban-military",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T07:39:47+00:00"
+    },
+    {
+      "id": "8b9c620bfbff725e1aa503c8",
+      "title": "Good films are not enough to win at the Oscars, say Nepali filmmakers",
+      "url": "https://english.onlinekhabar.com/good-films-win-at-the-oscars.html",
+      "source": "Onlinekhabar English",
+      "section": "Nepal",
+      "language": "en",
+      "publishedAt": "2026-12-28T07:36:43+00:00"
+    },
+    {
+      "id": "cdafbf9212cd6547c3413978",
+      "title": "शिक्षामन्त्रीको राजीनामा माग्दै माइतीघरमा प्रदर्शन",
+      "url": "https://www.onlinekhabar.com/2026/12/2086058/protest-at-maitighar-demanding-the-resignation-of-the-education-minister",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T07:36:38+00:00"
+    },
+    {
+      "id": "adc76282ad9546c2f2bc52c9",
+      "title": "Over 630 million personal data records may have been leaked in Japan in 2026",
+      "url": "https://japantoday.com/category/business/update2-over-630-million-personal-data-records-may-have-leaked-in-japan-in-2026",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T07:35:38+00:00"
+    },
+    {
+      "id": "b5706a9af6773ac79b7bf1ed",
+      "title": "Post offices remain relevant as govt plans to develop them into advanced courier facilities: Minister Timilsina",
+      "url": "https://english.onlinekhabar.com/post-offices-remain-relevant-as-govt-plans-to-develop-them-into-advanced-courier-facilities-minister-timilsina.html",
+      "source": "Onlinekhabar English",
+      "section": "Nepal",
+      "language": "en",
+      "publishedAt": "2026-12-28T07:34:55+00:00"
+    },
+    {
+      "id": "72121ea7312e245e75a41e7d",
+      "title": "U.S. Marine in Okinawa arrested for suspected drunk driving",
+      "url": "https://japantoday.com/category/crime/u.s.-marine-in-okinawa-arrested-for-suspected-drunk-driving",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T07:34:32+00:00"
+    },
+    {
+      "id": "9f1b7d7c0671d05e7da2fb07",
+      "title": "Japanese education minister resigns over fundraising scandal; 2nd cabinet exit",
+      "url": "https://japantoday.com/category/politics/japanese-education-minister-resigns-over-fundraising-scandal",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T07:33:22+00:00"
+    },
+    {
+      "id": "c8e286e21d97b7c7314cc26f",
+      "title": "Japan executes two death row inmates, including care home mass killer",
+      "url": "https://japantoday.com/category/crime/japan-executes-two-inmates-including-care-home-mass-killer",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T07:33:07+00:00"
+    },
+    {
+      "id": "6851de6989947d647914cab6",
+      "title": "सीमा नाकामै रोकिइन् शेख हसिना, भनिन्- स्वदेश फर्किन फेरि प्रयास गर्ने छु",
+      "url": "https://www.onlinekhabar.com/2026/12/2086049/sheikh-hasina-stopped-at-the-border-said-i-will-try-again-to-return-home",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T07:32:59+00:00"
+    },
+    {
+      "id": "87a10c0dc5a6eadd193a6eaa",
+      "title": "क्युबामा अमेरिकाको सैन्य आक्रमण",
+      "url": "https://www.onlinekhabar.com/2026/12/2086035/us-military-invasion-of-cuba",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T07:29:42+00:00"
+    },
+    {
+      "id": "1cdcc04df6fb5d3c311f2ee0",
+      "title": "विदेश लैजान लागिएको २६ लाख बराबरका चुरोट विमानस्थलबाट बरामद",
+      "url": "https://www.onlinekhabar.com/2026/12/2086052/cigarettes-worth-rs-2-6-million-being-taken-abroad-seized-at-airport",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T07:29:27+00:00"
+    },
+    {
+      "id": "44b90b89b340e2550bb5cdbc",
+      "title": "बिहान उठ्दा खोकी लाग्ने, नाक बन्द हुने समस्या छ ? बेवास्ता नगर्नुहोस्",
+      "url": "https://www.onlinekhabar.com/2026/12/2086034/do-you-have-a-cough-or-a-stuffy-nose-when-you-wake-up-in-the-morning-dont-ignore-it",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T07:28:18+00:00"
+    },
+    {
+      "id": "c78d6fe11303b9f353a00f67",
+      "title": "प्रतिनिधिसभा बैठक (LIVE)",
+      "url": "https://www.onlinekhabar.com/2026/12/2085885/live-congress-leader-bhishma-raj-angdembes-address-in-parliament",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T07:27:53+00:00"
+    },
+    {
+      "id": "b16b727cdfc3fee1c610ca05",
+      "title": "सन् १९८१ मा शेख हसिना कसरी स्वदेश फर्किएकी थिइन् ?",
+      "url": "https://www.onlinekhabar.com/2026/12/2086041/how-did-sheikh-hasina-return-home-in-1981",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T07:26:45+00:00"
+    },
+    {
+      "id": "219546c79f945e414892082b",
+      "title": "कुमार बेनमाथि संसदीय छानबिन माग्दै नेकपाले भन्यो– जिम्मेवारीबाट हटाइयोस्",
+      "url": "https://www.onlinekhabar.com/2026/12/2086043/ncp-demands-parliamentary-investigation-into-kumar-ben-says-he-should-be-removed-from-office",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T07:26:18+00:00"
+    },
+    {
+      "id": "247869ea9c471863ba7fcc23",
+      "title": "प्रचण्डको प्रश्न– देशको शासन केन्द्र सिंहदरबार कि ज्वागल ?",
+      "url": "https://www.onlinekhabar.com/2026/12/2086040/prachandas-question-is-the-countrys-administrative-center-singha-durbar-or-jwagal",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T07:21:40+00:00"
+    },
+    {
+      "id": "7a01131527aafccb1577f373",
+      "title": "प्रधानमन्त्रीको सचिवालय समानान्तर सरकार बन्न सक्दैन : प्रचण्ड",
+      "url": "https://www.onlinekhabar.com/2026/12/2086036/prime-ministers-secretariat-cannot-become-a-parallel-government-prachanda",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T07:18:52+00:00"
+    },
+    {
+      "id": "4bdae944596f2adac029b2db",
+      "title": "रवि–बालेनलाई प्रचण्डको प्रश्न : १०० दिनभित्र सहकारी पीडितको बचत फिर्ता गर्ने बाचा कहाँ पुग्यो ?",
+      "url": "https://www.onlinekhabar.com/2026/12/2086032/prachandas-question-to-ravi-balen-where-has-the-promise-to-return-the-savings-of-cooperative-victims-within-100-days-gone",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T07:18:43+00:00"
+    },
+    {
+      "id": "926c5417880b6257fe428aae",
+      "title": "Two micro-hydropower projects in Baglung connected to national grid",
+      "url": "https://english.onlinekhabar.com/two-micro-hydropower-projects-in-baglung-connected-to-national-grid.html",
+      "source": "Onlinekhabar English",
+      "section": "Nepal",
+      "language": "en",
+      "publishedAt": "2026-12-28T07:17:13+00:00"
+    },
+    {
+      "id": "4dce5960e0102786f92ad126",
+      "title": "Japan executes man who stabbed 19 people in a care home",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-28T07:15:27+00:00"
+    },
+    {
+      "id": "4bb6928cbc30eff66e789243",
+      "title": "UML’s Badal accuses PM Balen of “partyless” conduct",
+      "url": "https://english.onlinekhabar.com/umls-badal-accuses-pm-balen.html",
+      "source": "Onlinekhabar English",
+      "section": "Nepal",
+      "language": "en",
+      "publishedAt": "2026-12-28T07:14:44+00:00"
+    },
+    {
+      "id": "d25f49634bde4ada07549044",
+      "title": "देश अकृतज्ञ मानिसहरूबाट शासित छ : प्रचण्ड",
+      "url": "https://www.onlinekhabar.com/2026/12/2086031/the-country-is-ruled-by-ungrateful-people-prachanda",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T07:13:30+00:00"
+    },
+    {
+      "id": "e35c9c8adae71b4fa741ebf5",
+      "title": "Radio collar reattached to wild elephant Dhrube in Chitwan National Park",
+      "url": "https://english.onlinekhabar.com/radio-collar-reattached-to-wild-elephant-dhrube-in-chitwan-national-park.html",
+      "source": "Onlinekhabar English",
+      "section": "Nepal",
+      "language": "en",
+      "publishedAt": "2026-12-28T07:09:30+00:00"
+    },
+    {
+      "id": "b3197e7609af0c0a5c5f9e69",
+      "title": "सुकुमवासी र बाढीपीडितलाई पुनर्स्थापना गर्न सरकार असफल : प्रचण्ड",
+      "url": "https://www.onlinekhabar.com/2026/12/2086021/government-has-failed-to-rehabilitate-squatters-and-flood-victims-prachanda",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T07:08:43+00:00"
+    },
+    {
+      "id": "6e20778743826a31c9f40c3b",
+      "title": "फिल्मको एक हप्ताको कमाइ, गाडी भाडासमेत नउठ्ने",
+      "url": "https://www.onlinekhabar.com/2026/12/2086019/a-weeks-earnings-from-the-film-wont-even-cover-car-rental",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T07:07:27+00:00"
+    },
+    {
+      "id": "6263e927d1d273a53b76326f",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-28T07:07:03+00:00"
+    },
+    {
+      "id": "ceae676f30cda403aa993f53",
+      "title": "Investigation into Aakriti Shah’s murder reaches final stage",
+      "url": "https://english.onlinekhabar.com/investigation-aakriti-shah-final-stage.html",
+      "source": "Onlinekhabar English",
+      "section": "Nepal",
+      "language": "en",
+      "publishedAt": "2026-12-28T07:06:45+00:00"
+    },
+    {
+      "id": "89f3a0bdbcbd18009fc1d801",
+      "title": "राष्ट्रिय प्रसारण लाइनमा जोडिए दुई लघुजलविद्युत् आयोजना",
+      "url": "https://www.onlinekhabar.com/2026/12/2086020/two-small-hydropower-projects-connected-to-national-transmission-line",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T07:06:39+00:00"
+    },
+    {
+      "id": "d4801ac8fd73cb8314769aab",
+      "title": "प्रधानमन्त्रीलाई एमालेको प्रश्न– आफ्नै दलको बैठकमा किन नगएको ?",
+      "url": "https://www.onlinekhabar.com/2026/12/2086018/umls-question-to-the-prime-minister-why-didnt-you-attend-your-own-partys-meeting",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T07:05:40+00:00"
+    },
+    {
+      "id": "d299d2947bd34cc0430cf031",
+      "title": "प्रचण्डको प्रश्न– अध्यादेशबाट काम हुन थालेपछि संसद्को औचित्य के ?",
+      "url": "https://www.onlinekhabar.com/2026/12/2086012/prachandas-question-what-is-the-purpose-of-parliament-after-the-ordinance-began-to-work",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T07:02:43+00:00"
+    },
+    {
+      "id": "3c956bed93889093c66f6f2d",
+      "title": "Gharial population rises to 388 in Rapti and Narayani rivers",
+      "url": "https://english.onlinekhabar.com/gharial-population-rises-to-388-in-rapti-and-narayani-rivers.html",
+      "source": "Onlinekhabar English",
+      "section": "Nepal",
+      "language": "en",
+      "publishedAt": "2026-12-28T07:02:16+00:00"
+    },
+    {
+      "id": "12c7876dfd9395287ee6fd4a",
+      "title": "Ousted Bangladesh PM Hasina arrives on Indian side of border seeking return",
+      "url": "https://www.japantimes.co.jp/news/2026/12/28/asia-pacific/society/sheikh-hasina-bangladesh-india/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T07:02:00+00:00"
+    },
+    {
+      "id": "5556ae1b8597ff8f5c559696",
+      "title": "कांग्रेसले भन्यो– सरकार गिराउन लागेका होइनौं",
+      "url": "https://www.onlinekhabar.com/2026/12/2086009/congress-said-we-are-not-trying-to-bring-down-the-government",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T06:59:56+00:00"
+    },
+    {
+      "id": "0bc62de809e7c7bb9ec58829",
+      "title": "सलमानको एउटा फोन, जसले बदलियो बबीको करियर : ‘रेस ३’ मा यसरी पाएका थिए मौका",
+      "url": "https://www.onlinekhabar.com/2026/12/2085993/a-phone-call-from-salman-that-changed-bobbys-career-this-is-how-he-got-a-chance-in-race-3",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T06:59:41+00:00"
+    },
+    {
+      "id": "4dc7a2eab1d4966383de572b",
+      "title": "NC seeks parliamentary probe into PM’s chief adviser Kumar Ben",
+      "url": "https://english.onlinekhabar.com/nc-seeks-probe-into-kumar-ben.html",
+      "source": "Onlinekhabar English",
+      "section": "Nepal",
+      "language": "en",
+      "publishedAt": "2026-12-28T06:59:22+00:00"
+    },
+    {
+      "id": "07ba04d5de51dfa5dbf28a18",
+      "title": "सरकारको कामकारबाहीले गणतन्त्रमाथि नै प्रश्न उठ्यो : एमाले नेता बादल",
+      "url": "https://www.onlinekhabar.com/2026/12/2085998/governments-actions-raise-questions-about-the-republic-uml-leader-badal",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T06:57:14+00:00"
+    },
+    {
+      "id": "4f2ce06f365d4d19753ea529",
+      "title": "750 kg of walnuts being smuggled into India seized in Sarlahi",
+      "url": "https://english.onlinekhabar.com/750-kg-of-walnuts-being-smuggled-into-india-seized-in-sarlahi.html",
+      "source": "Onlinekhabar English",
+      "section": "Nepal",
+      "language": "en",
+      "publishedAt": "2026-12-28T06:55:57+00:00"
+    },
+    {
+      "id": "381e0c84701f867791b3b225",
+      "title": "आमा अस्पतालको बेडमा गम्भीर, संसदको रोष्ट्रममा भावुक बने आङ्देम्बे",
+      "url": "https://www.onlinekhabar.com/2026/12/2085999/mother-is-serious-in-the-hospital-bed-angdembe-becomes-emotional-on-the-rostrum-of-parliament",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T06:54:26+00:00"
+    },
+    {
+      "id": "83d425e2f8aaff596fc3559e",
+      "title": "आङ्देम्बेको प्रश्न– सरकार संविधानले चलाएको हो कि अनौपचारिक शक्तिले ?",
+      "url": "https://www.onlinekhabar.com/2026/12/2085996/angdembes-question-is-the-government-run-by-the-constitution-or-by-informal-power",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T06:52:11+00:00"
+    },
+    {
+      "id": "32efe8a37be832bfcd465db5",
+      "title": "Two death row inmates executed, including man convicted of 2016 care center mass stabbing",
+      "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/crime-legal/sagamihara-execution-mass-murder/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T06:52:00+00:00"
+    },
+    {
+      "id": "2f8523f1951a2f9c70932ba9",
+      "title": "विशेष अधिवेशन मुलुकमा उत्पन्न संकट समाधानको वैधानिक औजार हो : एमाले",
+      "url": "https://www.onlinekhabar.com/2026/12/2085990/special-session-is-a-legitimate-tool-to-resolve-the-crisis-in-the-country-uml",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T06:51:32+00:00"
+    },
+    {
+      "id": "cba5093aa34d689778591940",
+      "title": "CIB investigates Kamal Pyakurel over alleged hundi and cryptocurrency transactions",
+      "url": "https://english.onlinekhabar.com/cib-investigates-kamal-pyakurel-over-alleged-hundi-and-cryptocurrency-transactions.html",
+      "source": "Onlinekhabar English",
+      "section": "Nepal",
+      "language": "en",
+      "publishedAt": "2026-12-28T06:48:58+00:00"
+    },
+    {
+      "id": "2c24797098bbce45e97d3677",
+      "title": "संसद्‌मा उठ्यो उपकुलपति नियुक्तिमा ५ करोडको ‘डिल’ प्रकरण, छानबिनको माग",
+      "url": "https://www.onlinekhabar.com/2026/12/2085985/the-issue-of-a-rs-50-million-deal-in-the-appointment-of-the-vice-chancellor-was-raised-in-parliament-and-an-investigation-was-demanded",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T06:48:02+00:00"
+    },
+    {
+      "id": "8d90aeeaf321c30bf860313f",
+      "title": "बदलाको आगोमा सम्बन्धको कथा ‘किङ’",
+      "url": "https://www.onlinekhabar.com/2026/12/2085883/king-a-story-of-a-relationship-in-the-fire-of-revenge",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T06:47:59+00:00"
+    },
+    {
+      "id": "4a6f9cd17b7239b26a2457bb",
+      "title": "Bangladesh's ousted PM Hasina vows return despite death sentence",
+      "url": "https://japantoday.com/category/world/bangladesh%27s-ousted-pm-hasina-vows-return-despite-death-sentence",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T06:46:16+00:00"
+    },
+    {
+      "id": "d555a4bbb74b006c8a9cbcdd",
+      "title": "वर्षभरि निलम्बनमा अल्झिएको नेपाली फुटबल",
+      "url": "https://www.onlinekhabar.com/2026/12/2085964/nepali-football-suspended-for-a-year",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T06:44:28+00:00"
+    },
+    {
+      "id": "97e20bcf1c4c51d02ce6e0f0",
+      "title": "कांग्रेसले माग्यो कुमार बेनमाथि उच्चस्तरीय संसदीय छानबिन",
+      "url": "https://www.onlinekhabar.com/2026/12/2085976/congress-demands-high-level-parliamentary-investigation-committee-on-kumar-ben",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T06:43:59+00:00"
+    },
+    {
+      "id": "5201bb416a9780dd5a8284ab",
+      "title": "NEPSE halts trading of Neco Insurance shares over delayed dividend disclosure",
+      "url": "https://english.onlinekhabar.com/nepse-halts-trading-of-neco-insurance.html",
+      "source": "Onlinekhabar English",
+      "section": "Nepal",
+      "language": "en",
+      "publishedAt": "2026-12-28T06:42:51+00:00"
+    },
+    {
+      "id": "617ddc38dfaf5dc2ff12b9b9",
+      "title": "कमल प्याकुरेल पक्राउ प्रकरण : हुण्डी र क्रिप्टो कारोबारमा अनुसन्धान",
+      "url": "https://www.onlinekhabar.com/2026/12/2085970/kamal-pyakurel-arrest-case-investigation-into-hundi-and-crypto-transactions",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T06:42:29+00:00"
+    },
+    {
+      "id": "caa5ae669c1d6a3ee52dd46e",
+      "title": "एक करोड कटाउनै हम्मे सिन्दुरे जात्रालाई, चिसो लाग्यो नेपाली फिल्मलाई",
+      "url": "https://www.onlinekhabar.com/2026/12/2085963/hamme-sindure-jatra-to-earn-rs-10-million-nepali-film-industry-feels-cold",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T06:40:17+00:00"
+    },
+    {
+      "id": "4c81d17d4fe108b6ce3cb2ef",
+      "title": "आकृति शाह प्रकरण : अनुसन्धान अन्तिम चरणमा, आरोपीले स्वीकारेकै कुरा रिपोर्टमा खुल्यो",
+      "url": "https://www.onlinekhabar.com/2026/12/2085962/aakriti-shah-case-investigation-in-final-stage-report-reveals-what-the-accused-confessed-to",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T06:36:48+00:00"
+    },
+    {
+      "id": "111586eea536c9ab066c8a9f",
+      "title": "Government unwilling to discuss Bhotekoshi disaster, opposition says",
+      "url": "https://english.onlinekhabar.com/opposition-accuses-government.html",
+      "source": "Onlinekhabar English",
+      "section": "Nepal",
+      "language": "en",
+      "publishedAt": "2026-12-28T06:36:46+00:00"
+    },
+    {
+      "id": "7d6f88af2be71dc3d90adf25",
+      "title": "प्रधानमन्त्रीलाई मौलापुरकी मेयरको प्रश्न : स्थानीय सरकार बजेट बनाउने निकाय मात्रै हो ?",
+      "url": "https://www.onlinekhabar.com/2026/12/2085950/maulapur-mayors-question-to-the-prime-minister-is-the-local-government-the-only-body-that-makes-the-budget",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T06:36:22+00:00"
+    },
+    {
+      "id": "6bc1dc915de11065d046030e",
+      "title": "Trump will not sign China AI chip bill but will let it become law",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T06:35:00+00:00"
+    },
+    {
+      "id": "a51c3e0474fa7b25a4282164",
+      "title": "‘बहुमत शासन गर्ने जनादेश हो, मनपरी गर्ने अनुमतिपत्र होइन’",
+      "url": "https://www.onlinekhabar.com/2026/12/2085960/majority-is-a-mandate-to-rule-not-a-license-to-do-anything",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T06:31:41+00:00"
+    },
+    {
+      "id": "e979145e3ae08f709aab6176",
+      "title": "संसदमा बोल्नुअघि किन भावुक भए आङ्देम्बे ?",
+      "url": "https://www.onlinekhabar.com/2026/12/2085951/why-did-angdembe-get-emotional-before-speaking-in-parliament",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T06:19:08+00:00"
+    },
+    {
+      "id": "4187b525965aa4c8fdb48d52",
+      "title": "विपक्षीको आरोप : सरकारले भोटेकोशी विपद्‍बारेको संकल्प प्रस्ताव रोक्न खोज्यो",
+      "url": "https://www.onlinekhabar.com/2026/12/2085945/opposition-alleges-government-tried-to-block-resolution-on-bhotekoshi-disaster",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T06:18:43+00:00"
+    },
+    {
+      "id": "cfa7e42679701a6515ff4744",
+      "title": "नाकाबाट शेख हसिनाले भनिन् : मृत्युदण्डको सजाय सुनाइए पनि म फर्किंदैछु",
+      "url": "https://www.onlinekhabar.com/2026/12/2085934/sheikh-hasina-said-from-the-border-i-am-returning-even-though-i-have-been-sentenced-to-death",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T06:11:50+00:00"
+    },
+    {
+      "id": "7cb7998d81a25c6585622d05",
+      "title": "‘प्रधानमन्त्री वरिपरि अनौपचारिक शक्ति केन्द्र बन्यो’",
+      "url": "https://www.onlinekhabar.com/2026/12/2085939/an-informal-power-center-has-formed-around-the-prime-minister",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T06:08:29+00:00"
+    },
+    {
+      "id": "31ca7f062addc7a5babaf839",
+      "title": "‘प्रतिनिधिसभाको प्रत्यक्ष प्रसारणमा आवाज नै सुनिंदैन, क्वालिटी झुर’",
+      "url": "https://www.onlinekhabar.com/2026/12/2085916/the-live-broadcast-of-parliament-is-not-audible-the-quality-is-poor",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T06:01:17+00:00"
+    },
+    {
+      "id": "8741d63222765ceed7701dd8",
+      "title": "नयाँ वर्षसँगै आउँदैछन् फिल्म र सिरिज, कुन दिन कहाँ हेर्न पाइन्छ ?",
+      "url": "https://www.onlinekhabar.com/2026/12/2085901/movies-and-series-are-coming-with-the-new-year-when-and-where-can-they-be-watched",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T05:59:43+00:00"
+    },
+    {
+      "id": "ebc2c52ab15760121df72b84",
+      "title": "संविधान, विधि र प्रक्रियाअनुसार सरकार पाँचै वर्ष चलाउनुस् : आङ्देम्बे",
+      "url": "https://www.onlinekhabar.com/2026/12/2085921/run-the-government-for-five-years-according-to-the-constitution-laws-and-procedures-angdembe",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T05:57:15+00:00"
+    },
+    {
+      "id": "5025e28e341f9e28b220bc40",
+      "title": "लाभांश सूचना समयमै नदिएपछि नेको इन्स्योरेन्सलाई नेप्सेले सोध्यो स्पष्टिकरण",
+      "url": "https://www.onlinekhabar.com/2026/12/2085920/nepse-asks-neco-insurance-for-clarification-after-dividend-notification-not-issued-on-time",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T05:57:00+00:00"
+    },
+    {
+      "id": "6cf957c8253d49b3c8473cfe",
+      "title": "Embattled education minister Yoshihiro Seki resigns",
+      "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/politics/education-minister-seki-resigns/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T05:57:00+00:00"
+    },
+    {
+      "id": "77595f4bd6f076261130421d",
+      "title": "सरकार गिराउन होइन, जवाफदेही बनाउन विशेष अधिवेशन बोलाएका हौं : आङ्देम्बे",
+      "url": "https://www.onlinekhabar.com/2026/12/2085913/request-for-a-parliamentary-session-through-a-petition-is-not-to-overthrow-or-strengthen-the-government-angdembe",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T05:55:16+00:00"
+    },
+    {
+      "id": "072e0c6241e956a62b83a2b6",
+      "title": "बंगलादेशका प्रधानमन्त्रीले बोलाए सर्वदलीय बैठक",
+      "url": "https://www.onlinekhabar.com/2026/12/2085899/bangladesh-prime-minister-calls-all-party-meeting",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T05:51:08+00:00"
+    },
+    {
+      "id": "498f5f75f3b40b25e296b3e8",
+      "title": "शेख हसिना सीमा क्षेत्रमा पुगेपछि बंगलादेशका प्रधानमन्त्रीले बोलाए सर्वदलीय बैठक",
+      "url": "https://www.onlinekhabar.com/2026/12/2085898/bangladesh-pm-calls-all-party-meeting-after-sheikh-hasina-reaches-border",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-28T05:50:32+00:00"
+    },
+    {
+      "id": "fc7f5e4f152641e26c034bdf",
+      "title": "Challenges abound in preserving Atomic Bomb Dome and the legacy it carries",
+      "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/hiroshima-atomic-bomb-dome/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T05:36:00+00:00"
+    },
+    {
+      "id": "252fa1a4d86f1597c8baa8cf",
+      "title": "Flashback '26",
+      "url": "https://nepalitimes.com/flashback-26",
+      "source": "Nepali Times",
+      "section": "Nepal",
+      "language": "en",
+      "publishedAt": "2026-12-28T05:35:07+00:00"
+    },
+    {
+      "id": "58761472de1550b1c69622bc",
+      "title": "सुनको भाउ २२ सय रुपैयाँ घट्यो",
+      "url": "https://www.onlinekhabar.com/2026/12/2085882/gold-price-drops-by-rs-2200",
+      "source": "Onlinekhabar अर्थ",
+      "section": "Business",
+      "language": "ne",
+      "publishedAt": "2026-12-28T05:33:19+00:00"
+    },
+    {
+      "id": "57cbb4220075c4c96c95f93a",
+      "title": "Sumitomo Mitsui set to acquire controlling stake in Yes Bank",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/sumitomo-mitsui-yes-bank/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T05:21:00+00:00"
+    },
+    {
+      "id": "be8c44fd93771d17c53018a4",
+      "title": "Kao Miura captures first national title and punches ticket to worlds",
+      "url": "https://www.japantimes.co.jp/sports/2026/12/28/more-sports/kao-miura-national-title/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T05:19:00+00:00"
+    },
+    {
+      "id": "71f007c130cf83a86ea38868",
+      "title": "‘Rice Trains for Hokkaido’ project 70 years ago helped feed farmers",
+      "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/rice-train-campaign/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T04:57:00+00:00"
+    },
+    {
+      "id": "f287b1951b5a10930a0b4b9f",
+      "title": "Is Sanae Takaichi really Shinzo Abe’s protege?",
+      "url": "https://www.japantimes.co.jp/commentary/2026/12/28/japan/takaichi-abes-protege/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T04:52:00+00:00"
+    },
+    {
+      "id": "53ca81f1b5b3b18593da6673",
+      "title": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
+      "url": "https://www.japantimes.co.jp/news/2026/12/28/world/serbia-president-election/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T04:25:00+00:00"
+    },
+    {
+      "id": "bace1ce5dc42920024c22cfc",
+      "title": "From data to meaning in the AI age",
+      "url": "https://www.japantimes.co.jp/commentary/2026/12/28/world/data-meaning-ai-age/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T04:17:00+00:00"
+    },
+    {
+      "id": "e6870a066405520be5d689dc",
+      "title": "Two men arrested for allegedly sexually assaulting woman",
+      "url": "https://japantoday.com/category/crime/Two-men-arrested-for-allegedly-sexually-assaulting-woman",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T04:06:26+00:00"
+    },
+    {
+      "id": "471a37809e8bf6bfc8dfa30c",
+      "title": "Short-term farmed bluefin tuna gaining popularity in Japan",
+      "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/short-term-farmed-bluefiin-tuna/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T03:40:00+00:00"
+    },
+    {
+      "id": "c324f4808337d4d9c29178a6",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-28T03:37:58+00:00"
+    },
+    {
+      "id": "a27c2ecbefa93c9d49cde52f",
+      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
+      "url": "https://japantoday.com/category/world/drone-that-crashed-in-southeastern-poland-was-likely-russian-polish-minister-says",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T03:33:31+00:00"
+    },
+    {
+      "id": "3f73da3aab01ebd2a4c3a2f8",
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-28T03:10:33+00:00"
+    },
+    {
+      "id": "81ac4889e50e267bb8aed1a2",
+      "title": "Japan’s factory output shows gains despite uncertainty over AI boom outlook",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/economy/factory-output-november-ai/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T03:04:00+00:00"
+    },
+    {
+      "id": "774b99486fb5801ee42889a0",
+      "title": "Trump says he won’t sign chips export control bill but it can become law without him",
+      "url": "https://japantoday.com/category/world/trump-says-he-won%E2%80%99t-sign-chips-export-control-bill-but-it-can-become-law-without-him",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T03:00:03+00:00"
+    },
+    {
+      "id": "eeffba5e05945d3a45cbf5c4",
+      "title": "Amid opposition on land, tech firms look to build data centers at sea",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/tech/sea-tech-data-centers/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T02:56:00+00:00"
+    },
+    {
+      "id": "28c4002c51733d1659038e5e",
+      "title": "Policy support and easing yields set to lift Japan stocks again in 2027",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/markets/stocks-lift-strategists/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T02:54:00+00:00"
+    },
+    {
+      "id": "aa98d0b3a0033ca54856e070",
+      "title": "Russia resumes Ukraine attacks after two-day Christmas truce",
+      "url": "https://www.japantimes.co.jp/news/2026/12/28/world/russia-ukraine-resume-attacks/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T02:41:00+00:00"
+    },
+    {
+      "id": "86a27e2d2c36a8ecee0c8812",
+      "title": "Japan life insurers revamp products in battle for savings",
+      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/life-insurance-revamp-products/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T02:38:00+00:00"
+    },
+    {
+      "id": "8d2950e3b08673022de2aa5b",
+      "title": "Higashikokubaru returns as Miyazaki governor after 16 years",
+      "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/politics/miyazaki-governor-higashikokubaru/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T02:07:00+00:00"
+    },
+    {
+      "id": "84381b933769a4e79f421621",
+      "title": "Famed Russian figure skating coach Tatyana Tarasova dies at 79",
+      "url": "https://www.japantimes.co.jp/sports/2026/12/28/more-sports/tatyana-tarasova-russian-legend-dies/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T02:02:00+00:00"
+    },
+    {
+      "id": "3f266cf773165bfffffba44d",
+      "title": "Chiefs shut down 49ers to move closer to clinching playoff berth",
+      "url": "https://www.japantimes.co.jp/sports/2026/12/28/more-sports/chiefs-defense-shut-down-49ers/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T01:27:00+00:00"
+    },
+    {
+      "id": "44a51863e54392f26968450f",
+      "title": "Fire in Hokkaido killed at least four, police say",
+      "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/society/hokkaido-fire-four-dead/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-28T01:20:00+00:00"
+    },
+    {
+      "id": "95e5a8ce6988ea7e92b0be2e",
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-28T01:13:42+00:00"
+    },
     {
       "id": "a78a0d5f11e932200861bfef",
       "title": "प्रतिनिधिसभाको बैठक बस्दै, यस्ता छन् सम्भावित कार्यसूची",
@@ -10,15 +1063,6 @@
       "section": "Nepal",
       "language": "ne",
       "publishedAt": "2026-12-28T00:58:48+00:00"
-    },
-    {
-      "id": "2d219d71601c965ed204d7df",
-      "title": "Trump cites Cuban drones and missiles as threat in comments to Fox News",
-      "url": "https://www.japantimes.co.jp/news/2026/12/28/world/trump-cuba-drone-missile/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T00:58:00+00:00"
     },
     {
       "id": "5da177f21435f72b62305c4b",
@@ -57,15 +1101,6 @@
       "publishedAt": "2026-12-28T00:39:28+00:00"
     },
     {
-      "id": "6cf957c8253d49b3c8473cfe",
-      "title": "Embattled education minister Yoshihiro Seki submits resignation",
-      "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/politics/education-minister-seki-resigns/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T00:38:00+00:00"
-    },
-    {
       "id": "24c237e86468867e98e4f34a",
       "title": "पश्चिमी न्यूनचापीय प्रणालीको प्रभाव : देशभर हिमपात र वर्षाको सम्भावना",
       "url": "https://www.onlinekhabar.com/2026/12/2085731/impact-of-western-low-pressure-system-chance-of-snowfall-and-rain-across-the-country",
@@ -102,15 +1137,6 @@
       "publishedAt": "2026-12-28T00:15:00+00:00"
     },
     {
-      "id": "6bc1dc915de11065d046030e",
-      "title": "Trump says he won’t sign chip export control bill, but will allow it to become law",
-      "url": "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T00:01:00+00:00"
-    },
-    {
       "id": "590f04c1a397de9945073b06",
       "title": "यस्तो छ आजका लागि विदेशी मुद्राको विनिमयदर",
       "url": "https://www.onlinekhabar.com/2026/12/2085727/this-is-the-foreign-currency-exchange-rate-for-today-37",
@@ -129,13 +1155,13 @@
       "publishedAt": "2026-12-27T23:15:00+00:00"
     },
     {
-      "id": "6263e927d1d273a53b76326f",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "section": "Business",
+      "id": "aa1b5f8143bb5033050da924",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
       "language": "en",
-      "publishedAt": "2026-12-27T22:57:46+00:00"
+      "publishedAt": "2026-12-27T23:05:52+00:00"
     },
     {
       "id": "44ca222f72252d612d3471ca",
@@ -199,24 +1225,6 @@
       "section": "Japan",
       "language": "en",
       "publishedAt": "2026-12-27T21:19:33+00:00"
-    },
-    {
-      "id": "e6870a066405520be5d689dc",
-      "title": "Two men arrested for allegedly sexually assaulting woman",
-      "url": "https://japantoday.com/category/crime/Two-men-arrested-for-allegedly-sexually-assaulting-woman",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-27T21:18:51+00:00"
-    },
-    {
-      "id": "adc76282ad9546c2f2bc52c9",
-      "title": "Over 630 million personal data records may have been leaked in Japan in 2026",
-      "url": "https://japantoday.com/category/business/update2-over-630-million-personal-data-records-may-have-leaked-in-japan-in-2026",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-27T21:16:51+00:00"
     },
     {
       "id": "7a9aaf19163337d70e94173c",
@@ -309,33 +1317,6 @@
       "publishedAt": "2026-12-27T21:10:12+00:00"
     },
     {
-      "id": "84b6b12374c3f385af08d10c",
-      "title": "Democrats, some Republicans warn against Trump attack on Cuba",
-      "url": "https://japantoday.com/category/world/us-democrats-some-republicans-warn-against-trump-attack-on-cuba",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-27T21:10:00+00:00"
-    },
-    {
-      "id": "a27c2ecbefa93c9d49cde52f",
-      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-      "url": "https://japantoday.com/category/world/drone-that-crashed-in-southeastern-poland-was-likely-russian-polish-minister-says",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-27T21:08:59+00:00"
-    },
-    {
-      "id": "3f73da3aab01ebd2a4c3a2f8",
-      "title": "Serbia's student-led movement declares victory in presidential election",
-      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-27T21:08:48+00:00"
-    },
-    {
       "id": "dbc03385c05e1f04016ace48",
       "title": "Year-end market",
       "url": "https://japantoday.com/category/picture-of-the-day/year-end-market",
@@ -411,8 +1392,8 @@
       "id": "ee250958c8b14615a53442cc",
       "title": "नेपालमा किन बारम्बार हुन्छ हेलिकप्टर दुर्घटना ?",
       "url": "https://www.onlinekhabar.com/2026/12/2085629/why-do-helicopter-accidents-occur-frequently-in-nepal",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
+      "source": "Onlinekhabar अर्थ",
+      "section": "Business",
       "language": "ne",
       "publishedAt": "2026-12-27T17:08:11+00:00"
     },
@@ -570,69 +1551,6 @@
       "publishedAt": "2026-12-27T16:00:47+00:00"
     },
     {
-      "id": "b9b08946f66b8e81b07f9c00",
-      "title": "टोपबहादुर रायमाझीको मनोनयनमा मौन बस्न सकिनँ",
-      "url": "https://www.onlinekhabar.com/2026/12/2085697/i-could-not-remain-silent-on-top-bahadur-rayamajhis-nomination",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T15:44:40+00:00"
-    },
-    {
-      "id": "d5a6c608faf0cce91acdf00d",
-      "title": "मधेश सरकारलाई एमालेको पनि विश्वासको मत",
-      "url": "https://www.onlinekhabar.com/2026/12/2085690/uml-also-votes-in-favor-of-madhesh-government",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T14:58:06+00:00"
-    },
-    {
-      "id": "65674b7a952baaa0c682d5f8",
-      "title": "गण्डकीको सभापतिमा उम्मेदवारी दिने विन्दुकुमार थापाको घोषणा",
-      "url": "https://www.onlinekhabar.com/2026/12/2085675/bindu-kumar-thapa-announces-candidacy-for-gandakis-chairmanship",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T14:44:07+00:00"
-    },
-    {
-      "id": "377877607e572142e34e9ebf",
-      "title": "गोरखाका सीडीओ र जनप्रतिनिधिबीच सम्बन्ध चिसिँदै, कार्यक्रममै नोकझोक",
-      "url": "https://www.onlinekhabar.com/2026/12/2085671/relations-between-gorkhas-cdo-and-public-representatives-are-cooling-there-are-conflicts-in-the-program-itself",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T14:33:59+00:00"
-    },
-    {
-      "id": "34eb144e356c865e629bad1e",
-      "title": "दाइसँग भेट्ने वाचा गरेका थिए, केहीबेरमा हेलिकप्टर दुर्घटनामा बिते",
-      "url": "https://www.onlinekhabar.com/2026/12/2085666/narayan-dies-in-helicopter-crash-moments-after-promising-to-meet-his-brother",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T14:09:00+00:00"
-    },
-    {
-      "id": "5d500f15475ffa15d2b5d79c",
-      "title": "उखु किसानको गुनासो : ‘अब आन्दोलन गर्नुपर्दैन भनेका बालेनले हामीलाई बेवास्ता गरे’",
-      "url": "https://www.onlinekhabar.com/2026/12/2085191/sugarcane-farmers-complain-balen-ignored-us-after-saying-there-was-no-need-to-protest-anymore",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T13:56:52+00:00"
-    },
-    {
-      "id": "759a27b805dc3979453f9abf",
-      "title": "आकृति शाह प्रकरणको पोस्टमार्टम रिपोर्ट : घाँटी थिचेर हत्या",
-      "url": "https://www.onlinekhabar.com/2026/12/2085652/postmortem-report-of-aakriti-shah-case-murder-by-strangulation",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T13:39:38+00:00"
-    },
-    {
       "id": "003845e95fe127b960c13069",
       "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
       "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
@@ -642,40 +1560,13 @@
       "publishedAt": "2026-12-27T13:34:38+00:00"
     },
     {
-      "id": "7fb418209b547f94a80e6cf7",
-      "title": "Proposed election bill opens door to overseas voting, NOTA and mandatory 33%women candidates",
-      "url": "https://english.onlinekhabar.com/proposed-election-bill-changes.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-27T13:02:58+00:00"
-    },
-    {
       "id": "c13e1b282ff4231da03f82c9",
       "title": "वित्तीय संस्थामा १ प्रतिशत बढी सेयर भएकाले सम्पत्ति व्यवस्थापन कम्पनीमा लगानी गर्न नपाउने",
       "url": "https://www.onlinekhabar.com/2026/12/2085628/investing-in-an-asset-management-company-is-not-allowed-because-you-have-a-1-percent-stake-in-a-financial-institution",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
+      "source": "Onlinekhabar अर्थ",
+      "section": "Business",
       "language": "ne",
       "publishedAt": "2026-12-27T13:01:04+00:00"
-    },
-    {
-      "id": "368be3131ba8eb97e911556a",
-      "title": "Belbari murder linked to old rivalry, not Vten concert chaos, police say",
-      "url": "https://english.onlinekhabar.com/belbari-murder-rivalry-vten-concert.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-27T12:55:18+00:00"
-    },
-    {
-      "id": "24b9cc45f5730107d0ca5d26",
-      "title": "नेपाल जेसीजको राष्ट्रिय अध्यक्षमा गुरुङ निर्वाचित",
-      "url": "https://www.onlinekhabar.com/2026/12/2085622/gurung-elected-as-nepal-jcs-national-president",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T12:48:17+00:00"
     },
     {
       "id": "f5597e453a255af7344ffa8e",
@@ -687,139 +1578,31 @@
       "publishedAt": "2026-12-27T12:38:00+00:00"
     },
     {
-      "id": "37ac113a3ee131cab7367477",
-      "title": "आफ्नो जीवनको मुख्य पात्र आफैं बन्ने चाहना, के हो मेन क्यारेक्टर इनर्जी ?’",
-      "url": "https://www.onlinekhabar.com/2026/12/2085594/the-desire-to-be-the-main-character-of-your-own-life-what-is-main-character-energy",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T12:37:39+00:00"
-    },
-    {
       "id": "16625e01cffeaefd40e6e743",
       "title": "नेपाल-पाकिस्तानबीच व्यापार, लगानी तथा हवाई सम्पर्क विस्तार गर्नुपर्नेमा जोड",
       "url": "https://www.onlinekhabar.com/2026/12/2085607/emphasis-on-expanding-trade-investment-and-air-connectivity-between-nepal-and-pakistan",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
+      "source": "Onlinekhabar अर्थ",
+      "section": "Business",
       "language": "ne",
       "publishedAt": "2026-12-27T12:31:59+00:00"
-    },
-    {
-      "id": "5999b85ad754f7086a16adb7",
-      "title": "निर्वाचन ऐनमा नयाँ प्रस्ताव : विदेशबाट मतदान, नोटा र ३३ प्रतिशत महिला उम्मेदवार अनिवार्य",
-      "url": "https://www.onlinekhabar.com/2026/12/2085527/new-proposal-in-the-election-act-voting-from-abroad-nota-and-33-percent-female-candidates-mandatory",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T12:31:50+00:00"
-    },
-    {
-      "id": "bf07e5fa6c5125d68cf4cc39",
-      "title": "लागुऔषधसहित २४ जना पक्राउ",
-      "url": "https://www.onlinekhabar.com/2026/12/2085609/24-people-arrested-with-drugs",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T12:29:48+00:00"
-    },
-    {
-      "id": "f9133d0e30caa87d98972ca7",
-      "title": "आन्दोलन गर्न कसैले रोक्न सक्नेवाला छैन : ओली",
-      "url": "https://www.onlinekhabar.com/2026/12/2085606/no-one-will-be-able-to-stop-the-movement-oli",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T12:28:10+00:00"
-    },
-    {
-      "id": "6ac23273be313d9e461d099a",
-      "title": "साइबर ठगीको आरोपमा तीन जना पक्राउ",
-      "url": "https://www.onlinekhabar.com/2026/12/2085582/three-arrested-on-charges-of-cyber-fraud",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T12:25:03+00:00"
-    },
-    {
-      "id": "8b220d11c458c4bb25bc700e",
-      "title": "सोमबार बङ्गलादेश जाने भन्दै शेख हसिनाले गरिन् सीमासम्म मार्चपासको आह्वान",
-      "url": "https://www.onlinekhabar.com/2026/12/2085595/sheikh-hasina-calls-for-march-to-border-says-she-will-go-to-bangladesh-on-monday",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T12:24:05+00:00"
     },
     {
       "id": "14cdbd5ab75260d1c506b7fc",
       "title": "भारतमा काम गर्ने नेपाली श्रमिक राज्यको अभिलेखबाहिर, स्वास्थ्य र सामाजिक सुरक्षाबाट वञ्चित",
       "url": "https://www.onlinekhabar.com/2026/12/2085591/nepali-workers-working-in-india-are-unregistered-deprived-of-health-and-social-security",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
+      "source": "Onlinekhabar अर्थ",
+      "section": "Business",
       "language": "ne",
       "publishedAt": "2026-12-27T12:22:04+00:00"
-    },
-    {
-      "id": "19d304c66beca3329879010c",
-      "title": "सेनाको युद्धकार्य महानिर्देशक नियुक्त भए उपरथी थापा",
-      "url": "https://www.onlinekhabar.com/2026/12/2085590/lieutenant-general-thapa-appointed-as-director-general-of-war-operations-of-the-army",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T12:18:05+00:00"
     },
     {
       "id": "4b8f6e2eaadc5cbebf80b62b",
       "title": "उद्योग प्रवर्द्धनका लागि नीतिगत सुधार र कार्यान्वयन तीव्र बनाउन सीएनआईको आग्रह",
       "url": "https://www.onlinekhabar.com/2026/12/2085577/cni-urges-to-accelerate-policy-reforms-and-implementation-to-promote-industry",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
+      "source": "Onlinekhabar अर्थ",
+      "section": "Business",
       "language": "ne",
       "publishedAt": "2026-12-27T12:14:02+00:00"
-    },
-    {
-      "id": "01530c29e756b7df0b7c2d08",
-      "title": "‘सेतो छडी सहारा थियो, त्यै पनि सरकारले भाँचिदियो’",
-      "url": "https://www.onlinekhabar.com/2026/12/2085535/the-white-cane-was-a-support-but-the-government-broke-it-too",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T12:12:09+00:00"
-    },
-    {
-      "id": "9cc77750c91d3ba45472af18",
-      "title": "झापामा ‘शून्य खनजोत’ प्रविधिबाट मकैखेती",
-      "url": "https://www.onlinekhabar.com/2026/12/2085565/maize-farming-using-zero-tillage-technology-in-jhapa",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T12:10:49+00:00"
-    },
-    {
-      "id": "247b0aed6192f0c24bbafee4",
-      "title": "दोलखा हेलिकप्टर दुर्घटनामा ज्यान गुमाएकाको शव काठमाडौं ल्याइयो",
-      "url": "https://www.onlinekhabar.com/2026/12/2085567/body-of-dolakha-helicopter-crash-victim-brought-to-kathmandu",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T12:08:56+00:00"
-    },
-    {
-      "id": "d5007b61ff1d12cd96af14b8",
-      "title": "पहिरोबाट प्रभावित १० परिवारलाई राहत सिफारिस",
-      "url": "https://www.onlinekhabar.com/2026/12/2085560/relief-recommended-for-10-families-affected-by-landslide",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T12:06:14+00:00"
-    },
-    {
-      "id": "a7ec90a87bab371adfc9b072",
-      "title": "संसद्ले सोमबार राप्रपा र श्रम संस्कृति पार्टीका छुट्टाछुट्टै प्रस्ताव अघि बढाउँदै",
-      "url": "https://www.onlinekhabar.com/2026/12/2085556/parliament-to-advance-separate-proposals-from-rpp-and-shram-sanskriti-party-on-monday",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T12:01:31+00:00"
     },
     {
       "id": "4a0095544ef7f4063eea4521",
@@ -831,15 +1614,6 @@
       "publishedAt": "2026-12-27T12:01:12+00:00"
     },
     {
-      "id": "d4b1e44df58d7a15e64f6be3",
-      "title": "सुरेश रजक मृत्यु प्रकरणमा छानबिन माग गर्दै सरकारसमक्ष श्रमजीवी पत्रकार संघको ध्यानाकर्षण",
-      "url": "https://www.onlinekhabar.com/2026/12/2085550/working-journalists-association-draws-attention-to-the-government-demanding-an-investigation-into-the-death-of-suresh-rajak",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T11:54:14+00:00"
-    },
-    {
       "id": "52246b832236d9869ff3a0b2",
       "title": "U.S. military repositions key aircraft near Cuba",
       "url": "https://japantoday.com/category/world/us-military-repositions-key-aircraft-near-cuba-afp-analysis",
@@ -847,24 +1621,6 @@
       "section": "Japan",
       "language": "en",
       "publishedAt": "2026-12-27T11:46:06+00:00"
-    },
-    {
-      "id": "cf36f96336919c3dc3e8153f",
-      "title": "भुटानमा हुने लोटस कपका लागि महिला क्रिकेट टोलीको क्याम्प घोषणा",
-      "url": "https://www.onlinekhabar.com/2026/12/2085540/womens-cricket-team-camp-announced-for-lotus-cup-in-bhutan",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T11:41:59+00:00"
-    },
-    {
-      "id": "0bde6d8314bbacd6f5af3892",
-      "title": "मधेशका मुख्यमन्त्री यादवले पाए विश्वासको मत",
-      "url": "https://www.onlinekhabar.com/2026/12/2085531/madhesh-chief-minister-yadav-receives-vote-of-confidence-2",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T11:35:12+00:00"
     },
     {
       "id": "3ff2fbd6debcd6d2cadd9829",
@@ -876,33 +1632,6 @@
       "publishedAt": "2026-12-27T11:26:00+00:00"
     },
     {
-      "id": "81302eb7643651e87c599b7a",
-      "title": "लोकतन्त्र रक्षाका राजनीतिक शक्तिहरू एकजुट हुनुपर्छ : जुलीकुमारी महतो",
-      "url": "https://www.onlinekhabar.com/2026/12/2085523/political-forces-to-protect-democracy-must-unite-juli-kumari-mahato",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T11:20:01+00:00"
-    },
-    {
-      "id": "66b7f1a0c2c8906d8515b8b4",
-      "title": "वनभोजबाट पिकनिकसम्म : हराउँदै गएको सामूहिकता",
-      "url": "https://www.onlinekhabar.com/2026/12/2085495/from-forest-feasts-to-picnics-the-disappearing-collectivity",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T11:19:24+00:00"
-    },
-    {
-      "id": "701ffc8ea323f1af100de5f2",
-      "title": "Citing Sheikh Hasina, Oli says undemocratic removal from power is unacceptable",
-      "url": "https://english.onlinekhabar.com/sheikh-hasina-oli-undemocratic-removal.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-27T11:09:24+00:00"
-    },
-    {
       "id": "395c85c13c3231fc430151b6",
       "title": "LDP seeks to cut prime minister’s attendance in parliament",
       "url": "https://www.japantimes.co.jp/news/2026/12/27/japan/politics/cutting-pms-diet-attendance/",
@@ -910,60 +1639,6 @@
       "section": "Japan",
       "language": "en",
       "publishedAt": "2026-12-27T11:08:00+00:00"
-    },
-    {
-      "id": "a2c333382fdb4e8c354f9b81",
-      "title": "Neophin Annual Meeting",
-      "url": "https://nepalitimes.com/neophin-annual-meeting",
-      "source": "Nepali Times",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-27T11:07:56+00:00"
-    },
-    {
-      "id": "de0ff7551b155b4f7cb07d62",
-      "title": "सरकारले १३ दिन हिरासतमा राखेर केही भेटेन, मसँग माफी माग्नुपर्छ : ओली",
-      "url": "https://www.onlinekhabar.com/2026/12/2085518/the-government-detained-me-for-13-days-and-found-nothing-i-should-apologize-oli",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T11:04:52+00:00"
-    },
-    {
-      "id": "13e9f610c0debdabb46220a6",
-      "title": "Bill proposes bar on proportional representation MPs from contesting under same system after two terms",
-      "url": "https://english.onlinekhabar.com/proportional-representation-two-terms.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-27T10:59:11+00:00"
-    },
-    {
-      "id": "93cf4575ef4416ec22141330",
-      "title": "दोलखा हेलिकप्टर दुर्घटनामा ज्यान गुमाएकाको शव काठमाडौं पठाइयो",
-      "url": "https://www.onlinekhabar.com/2026/12/2085515/body-of-dolakha-helicopter-crash-victim-sent-to-kathmandu",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T10:59:01+00:00"
-    },
-    {
-      "id": "3b14d0854e8dc2b19be0c6a7",
-      "title": "सरकारी विधेयकमै समेटियो : चुनावको मिति तोक्ने अधिकार निर्वाचन आयोगलाई दिने व्यवस्था",
-      "url": "https://www.onlinekhabar.com/2026/12/2085510/included-in-the-government-bill-provision-to-give-the-election-commission-the-power-to-set-the-election-date",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T10:57:44+00:00"
-    },
-    {
-      "id": "f5b80ba6eb51373b0f9b3de2",
-      "title": "सन् २०२६ मा नेपाल सर्वाधिक ओडीआई जित्ने टोली, सन्दीपको सर्वाधिक विकेट",
-      "url": "https://www.onlinekhabar.com/2026/12/2085441/nepal-is-the-team-with-the-most-odi-wins-in-2026-sandeep-has-the-most-wickets",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T10:55:25+00:00"
     },
     {
       "id": "86dbae27c561207c662b25f9",
@@ -975,132 +1650,6 @@
       "publishedAt": "2026-12-27T10:54:11+00:00"
     },
     {
-      "id": "4e6269e21668dea13f30f133",
-      "title": "Behind Sunil Lamsal’s tough talk is a ministry struggling to deliver",
-      "url": "https://english.onlinekhabar.com/sunil-lamsal-ministry-struggling-to-deliver.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-27T10:52:36+00:00"
-    },
-    {
-      "id": "c62cb04912b0d1d1cad5119f",
-      "title": "शेख हसिनाको प्रसंग झिक्दै ओलीले भने– हामीलाई जसरी हटाइयो, त्यो स्वीकार्य छैन",
-      "url": "https://www.onlinekhabar.com/2026/12/2085507/citing-sheikh-hasina-oli-said-the-way-we-were-removed-is-unacceptable",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T10:50:43+00:00"
-    },
-    {
-      "id": "cdccf8c135a9e261e4919040",
-      "title": "समानुपातिकबाट दुईपटक सांसद भएपछि तेस्रो पटक उम्मेदवार हुनै रोक",
-      "url": "https://www.onlinekhabar.com/2026/12/2085504/after-being-elected-mp-twice-through-proportional-representation-he-is-barred-from-running-for-a-third-term",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T10:47:16+00:00"
-    },
-    {
-      "id": "c616df6e209b1937dd5cda49",
-      "title": "सलमानको ६१औँ जन्मदिन : ग्यालेक्सी अपार्टमेन्टबाहिर सुरक्षा व्यवस्था कडा",
-      "url": "https://www.onlinekhabar.com/2026/12/2085501/salmans-61st-birthday-security-tightened-outside-galaxy-apartments",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T10:40:43+00:00"
-    },
-    {
-      "id": "f5dff0d4dda66b8a132cc821",
-      "title": "Govt team deployed to investigate Simrik Air helicopter crash in Dolakha",
-      "url": "https://english.onlinekhabar.com/govt-team-investigate-helicopter-crash.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-27T10:22:25+00:00"
-    },
-    {
-      "id": "17bf18fb73404f4e5aa5ec4e",
-      "title": "Prachanda to address House of Representatives on Monday",
-      "url": "https://english.onlinekhabar.com/prachanda-address-house.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-27T10:06:32+00:00"
-    },
-    {
-      "id": "64e34e2ba317bd9a90b2fe10",
-      "title": "दोलखा हेलिकप्टर दुर्घटनाको प्राविधिक अध्ययनका लागि क्यानको टोली पठाइयो",
-      "url": "https://www.onlinekhabar.com/2026/12/2085480/can-team-sent-for-technical-study-of-dolakha-helicopter-crash",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T09:54:42+00:00"
-    },
-    {
-      "id": "972dd8f4c586235d79c15a51",
-      "title": "Government to form commission to investigate Dolakha helicopter crash",
-      "url": "https://english.onlinekhabar.com/investigate-dolakha-helicopter-crash.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-27T09:53:13+00:00"
-    },
-    {
-      "id": "d3d6b157aae36eaa2f5f2bef",
-      "title": "Visually impaired man’s walking stick broken during protest near Singha Durbar",
-      "url": "https://english.onlinekhabar.com/visually-impaired-protest-singha-durbar.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-27T09:52:35+00:00"
-    },
-    {
-      "id": "54913cad03fa8ff2a2e83ad0",
-      "title": "इजरायलमा नयाँ सरकारविरुद्धको प्रदर्शन हिंसात्मक, ३१ प्रहरी घाइते",
-      "url": "https://www.onlinekhabar.com/2026/12/2085476/protests-against-new-government-in-israel-turn-violent-31-police-injured",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T09:51:52+00:00"
-    },
-    {
-      "id": "e1d8e1e428b5bcaffc2f0ba5",
-      "title": "दोलखा हेलिकप्टर दुर्घटनामा ज्यान गुमाएकाको शव काठमाडौं ल्याइँदै",
-      "url": "https://www.onlinekhabar.com/2026/12/2085475/body-of-dolakha-helicopter-crash-victim-being-brought-to-kathmandu",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T09:50:22+00:00"
-    },
-    {
-      "id": "488e3f9f0658af586e8f6900",
-      "title": "More than 187 vulture nests found in Kapilvastu’s Rajapani Community Forest",
-      "url": "https://english.onlinekhabar.com/more-than-187-vulture-nests-found-in-kapilvastus-rajapani-community-forest.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-27T09:50:04+00:00"
-    },
-    {
-      "id": "28111b2a24ae2d512f1fd755",
-      "title": "शाहरुख होइन, सूरज बडजात्याको पहिलो रोजाइमा थिए शाहरुख",
-      "url": "https://www.onlinekhabar.com/2026/12/2085460/no-shahrukh-was-suraj-barjatyas-first-choice",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T09:47:37+00:00"
-    },
-    {
-      "id": "3a2ec83c7928bcaa51bcf2d1",
-      "title": "दोलखा हेलिकप्टर दुर्घटनाको जाँचबुझ गर्न आयोग बन्ने",
-      "url": "https://www.onlinekhabar.com/2026/12/2085468/commission-to-be-formed-to-investigate-dolakha-helicopter-crash",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T09:44:42+00:00"
-    },
-    {
       "id": "eee884ce0363c73566b3722f",
       "title": "पर्यटन महोत्सवमा हात्तीलाई सम्मान गर्दै पूजा",
       "url": "https://www.onlinekhabar.com/2026/12/2085458/puja-honoring-elephants-at-tourism-festival",
@@ -1108,42 +1657,6 @@
       "section": "Business",
       "language": "ne",
       "publishedAt": "2026-12-27T09:41:42+00:00"
-    },
-    {
-      "id": "191fd30d5c5f7386bad1935b",
-      "title": "Parked passenger vehicle rolls away and crashes at Jaharsingh Pauwa",
-      "url": "https://english.onlinekhabar.com/parked-passenger-vehicle-rolls-away-and-crashes-at-jaharsingh-pauwa.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-27T09:32:32+00:00"
-    },
-    {
-      "id": "11501317a546922fc83581ed",
-      "title": "फेमिनिज्मबारे अभिव्यक्तिपछि जेनेलिया विवादमा, बचाउमा उत्रिइन् सलमानकी बहिनी",
-      "url": "https://www.onlinekhabar.com/2026/12/2085443/genelia-in-controversy-after-her-statement-on-feminism-salmans-sister-comes-to-her-defense",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T09:23:20+00:00"
-    },
-    {
-      "id": "7a57f5eace3afd911120f9d8",
-      "title": "सिंहदरबारको गेटमा प्रदर्शन, केहीबेर तनाव",
-      "url": "https://www.onlinekhabar.com/2026/12/2085444/protest-at-singha-durbar-gate-tension-for-some-time",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T09:22:12+00:00"
-    },
-    {
-      "id": "6bdb5c25f96fb66cd02e9b99",
-      "title": "के ननग्रेडेड विद्यार्थी अयोग्य हुन्?",
-      "url": "https://www.onlinekhabar.com/2026/12/2085434/are-non-graded-students-ineligible",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T09:21:56+00:00"
     },
     {
       "id": "71a67b355a98c127cda945c7",
@@ -1162,78 +1675,6 @@
       "section": "World",
       "language": "en",
       "publishedAt": "2026-12-27T09:13:58+00:00"
-    },
-    {
-      "id": "73ee4f23ee7787e47bef14e9",
-      "title": "Rabi Lamichhane returns to Kathmandu",
-      "url": "https://english.onlinekhabar.com/rabi-lamichhane-returns-to-kathmandu.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-27T09:10:49+00:00"
-    },
-    {
-      "id": "73df802d44a9aa5f2a1cdfd6",
-      "title": "नेवा: जातिको थर दलितको सूचीबाट हटाउन माग गर्दै प्रदर्शन (तस्वीरहरू)",
-      "url": "https://www.onlinekhabar.com/2026/12/2085400/newa-protest-demanding-removal-of-caste-surname-from-dalit-list-photos",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T08:58:47+00:00"
-    },
-    {
-      "id": "99b19ff66915942a3d11e8d0",
-      "title": "के कम्मर दुखाइ र शरीरको तौलबीच सम्बन्ध हुन्छ ?",
-      "url": "https://www.onlinekhabar.com/2026/12/2085392/is-there-a-relationship-between-back-pain-and-body-weight",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T08:57:49+00:00"
-    },
-    {
-      "id": "606eae0d12a8a7c754e2554d",
-      "title": "Voter registration to be conducted through local governments",
-      "url": "https://english.onlinekhabar.com/voter-registration-to-be-conducted-through-local-governments.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-27T08:53:50+00:00"
-    },
-    {
-      "id": "61590c3346342e430542e660",
-      "title": "जहरसिंह पौवामा रोकिरहेको गाडी आफैं गुडेर दुर्घटना",
-      "url": "https://www.onlinekhabar.com/2026/12/2085394/a-parked-car-in-jaharsinghpauwa-rolled-over-and-caused-an-accident",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T08:48:05+00:00"
-    },
-    {
-      "id": "3971c22558f83dc507404889",
-      "title": "कपिलवस्तुको राजापानी सामुदायिक वनमा १८७ गिद्धका गुँड फेला",
-      "url": "https://www.onlinekhabar.com/2026/12/2085387/187-vulture-nests-found-in-rajapani-community-forest-kapilvastu",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T08:41:23+00:00"
-    },
-    {
-      "id": "690c4b78c13e47ee92410cea",
-      "title": "बच्चाहरूलाई तर्साउनु ‘फ्यानडम’ होइन : भीडले गाडी घेरेपछि विराट कोहलीको आक्रोश",
-      "url": "https://www.onlinekhabar.com/2026/12/2085385/scare-children-is-not-fandom-virat-kohlis-anger-after-mob-surrounds-car",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T08:37:50+00:00"
-    },
-    {
-      "id": "e7591eb1107c7dd2ff16b69c",
-      "title": "काठमाडौं फर्किए रवि लामिछाने",
-      "url": "https://www.onlinekhabar.com/2026/12/2085384/rabi-lamichhane-returns-to-kathmandu",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T08:34:12+00:00"
     },
     {
       "id": "bb28e622952efd44ad8f5ea0",
@@ -1261,33 +1702,6 @@
       "section": "Japan",
       "language": "en",
       "publishedAt": "2026-12-27T08:30:00+00:00"
-    },
-    {
-      "id": "9259fbd1ff7f7da4801c8e49",
-      "title": "स्थानीय तहबाटै मतदाता नामावली संकलन",
-      "url": "https://www.onlinekhabar.com/2026/12/2085379/collection-of-voter-lists-from-the-local-level",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T08:27:38+00:00"
-    },
-    {
-      "id": "fd68ab61ce2fbe48fb6038a6",
-      "title": "बंगलादेशमा शेख हसिनाका कार्यकार्ताद्वारा बीएनपीको कार्यालयमा आगजनी",
-      "url": "https://www.onlinekhabar.com/2026/12/2085376/sheikh-hasinas-workers-set-fire-to-bnp-office-in-bangladesh",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T08:18:58+00:00"
-    },
-    {
-      "id": "972d04b3a6ae3de375e69153",
-      "title": "Russian drone enters Polish airspace",
-      "url": "https://english.onlinekhabar.com/russian-drone-enters-polish-airspace.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-27T08:18:54+00:00"
     },
     {
       "id": "5d0251d6d6cade9323e7c47a",
@@ -1326,69 +1740,6 @@
       "publishedAt": "2026-12-27T07:58:57+00:00"
     },
     {
-      "id": "97b57466c9593153ed497b70",
-      "title": "House of Representatives Business Advisory Committee meeting called",
-      "url": "https://english.onlinekhabar.com/house-of-representatives-business-advisory-committee-meeting-called.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-27T07:58:49+00:00"
-    },
-    {
-      "id": "6e81fa40f465d6511295b05b",
-      "title": "बारम्बार पेट दुख्ने, कब्जियत वा पखालाको समस्या : के हो आईबीडी र आईबीएस ?",
-      "url": "https://www.onlinekhabar.com/2026/12/2085368/frequent-stomach-pain-constipation-or-diarrhea-what-are-ibd-and-ibs",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T07:57:50+00:00"
-    },
-    {
-      "id": "e1d49f734f6a19c9de5b0564",
-      "title": "पोल्याण्डको हवाई क्षेत्रमा रुसी ड्रोन प्रवेश",
-      "url": "https://www.onlinekhabar.com/2026/12/2085370/russian-drone-enters-polish-airspace",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T07:56:37+00:00"
-    },
-    {
-      "id": "6863ba6ce9c7fd167cb38f60",
-      "title": "Projects worth Rs 730 million underway to address drinking water shortage in Sharada",
-      "url": "https://english.onlinekhabar.com/projects-worth-rs-730-million-underway-to-address-drinking-water-shortage-in-sharada.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-27T07:55:22+00:00"
-    },
-    {
-      "id": "42763921e0523ad44a4a0bac",
-      "title": "संसद्‌मा भोलि प्रचण्डले सम्बोधन गर्ने",
-      "url": "https://www.onlinekhabar.com/2026/12/2085366/prachanda-to-address-parliament-tomorrow-2",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T07:48:40+00:00"
-    },
-    {
-      "id": "5f22fa4724a1bf3cd5f449a2",
-      "title": "‘इन्डियन आइडल १७’मा देखिने छैनन् विशाल ददलानी",
-      "url": "https://www.onlinekhabar.com/2026/12/2085351/vishal-dadlani-will-not-appear-in-indian-idol-17",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T07:46:11+00:00"
-    },
-    {
-      "id": "232322199677d64114745308",
-      "title": "428 killed in disasters across Nepal since Mid-April, excluding Bhotekoshi Floods",
-      "url": "https://english.onlinekhabar.com/428-killed-in-disasters-across-nepal-since-mid-april-excluding-bhotekoshi-floods.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-27T07:37:17+00:00"
-    },
-    {
       "id": "e856b645a7a6ab8a25d04706",
       "title": "मूल्यबृद्धि, अनुत्तरित प्रश्न र देशको स्तर !",
       "url": "https://www.onlinekhabar.com/2026/12/2085349/price-hike-unanswered-questions-and-the-countrys-level",
@@ -1396,15 +1747,6 @@
       "section": "Business",
       "language": "ne",
       "publishedAt": "2026-12-27T07:36:04+00:00"
-    },
-    {
-      "id": "aae8dc43d6852b42b1f806ce",
-      "title": "पारिवारिक भ्रमणमा समर्थकको व्यवहारप्रति विराट कोहलीको असन्तुष्टि",
-      "url": "https://www.onlinekhabar.com/2026/12/2085344/virat-kohli-unhappy-with-fans-behavior-during-family-visit",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-27T07:36:03+00:00"
     },
     {
       "id": "d7b207f798dcdcf6e5b284a0",
@@ -1785,42 +2127,6 @@
       "publishedAt": "2026-12-26T23:00:00+00:00"
     },
     {
-      "id": "27abb6c831467ffc449c70e6",
-      "title": "Popular Japan TV personality Tamori leaves 'Music Station' after 40 years",
-      "url": "https://japantoday.com/category/entertainment/update1-popular-japan-tv-personality-tamori-leaves-music-station-after-40-years",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T22:43:44+00:00"
-    },
-    {
-      "id": "53d7237b3a12281116a96461",
-      "title": "What to stream: 'Spider-Man: Brand New Day,' New Year's Eve specials, 'Forgotten Island'",
-      "url": "https://japantoday.com/category/entertainment/what-to-stream-%27spider-man-brand-new-day-%27-new-year%27s-eve-specials-%27forgotten-island%27",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T22:43:24+00:00"
-    },
-    {
-      "id": "274fb656220a96d54886090f",
-      "title": "Brighton thrashes Fulham and Liverpool unhappy after draw at Hull",
-      "url": "https://japantoday.com/category/sports/comical-own-goal-helps-aston-villa-beat-leeds-in-premier-league",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T22:42:23+00:00"
-    },
-    {
-      "id": "056f0b41c4ce0e32d182c713",
-      "title": "Brighton routs struggling Fulham to move into second place in Premier League",
-      "url": "https://www.japantimes.co.jp/sports/2026/12/27/soccer/brighton-premier-league-second/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T21:35:00+00:00"
-    },
-    {
       "id": "a0c3d31fea72fdaaeff8912f",
       "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
       "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
@@ -1828,114 +2134,6 @@
       "section": "World",
       "language": "en",
       "publishedAt": "2026-12-26T20:45:16+00:00"
-    },
-    {
-      "id": "521cbedfb6561547910d37dc",
-      "title": "Japan lawmakers visit execution chamber amid little debate on death penalty",
-      "url": "https://japantoday.com/category/crime/japan-lawmakers-visit-execution-chamber-amid-little-debate-on-death-penalty",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T20:44:34+00:00"
-    },
-    {
-      "id": "7fd10fbaaafb3325fe839b7e",
-      "title": "Girl under 6 declared brain dead in Japan; organs transplanted",
-      "url": "https://japantoday.com/category/national/update1-girl-under-6-declared-brain-dead-in-japan-organs-transplanted",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T20:42:24+00:00"
-    },
-    {
-      "id": "e0aa2bcd742d492b266ca415",
-      "title": "Snow disrupts Japan air travel; over 200 flights canceled",
-      "url": "https://japantoday.com/category/national/snow-disrupts-japan-air-travel-over-200-flights-scrapped",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T20:42:10+00:00"
-    },
-    {
-      "id": "710164f61630d6cd55259357",
-      "title": "Fed minutes dominate holiday-shortened week, providing insight into inflation fight in U.S.",
-      "url": "https://japantoday.com/category/business/federal-reserve-minutes-dominate-a-holiday-shortened-week-providing-insight-into-inflation-fight",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T20:41:46+00:00"
-    },
-    {
-      "id": "24e07f38bab9c678c3edf159",
-      "title": "NFL delivers Christmas Day drama with three tight games that reshape the playoff picture",
-      "url": "https://japantoday.com/category/sports/nfl-delivers-christmas-day-drama-with-three-tight-games-that-reshape-the-playoff-picture",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T20:40:42+00:00"
-    },
-    {
-      "id": "9b660990381187158e02a9ad",
-      "title": "South Africa gets bowled out for 247 against England in Boxing Day test",
-      "url": "https://japantoday.com/category/sports/south-africa-wins-the-toss-and-elects-to-bat-against-england-in-the-second-cricket-test",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T20:39:35+00:00"
-    },
-    {
-      "id": "7feb95a37621de0213ad6b16",
-      "title": "Australia is 81-3 after rain-affected opening day of the 3rd cricket test against New Zealand",
-      "url": "https://japantoday.com/category/sports/new-zealand-wins-the-toss-and-bowls-against-australia-in-the-3rd-cricket-test-at-the-mcg",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T20:39:29+00:00"
-    },
-    {
-      "id": "c2ab6f927e50b1552b922d1c",
-      "title": "20 women killed in second Nigeria stampede during Christmas food distribution, officials say",
-      "url": "https://japantoday.com/category/world/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T20:39:00+00:00"
-    },
-    {
-      "id": "b8787caa8f3810600255973e",
-      "title": "Three children are among 4 killed in a stabbing at an apartment in Florida",
-      "url": "https://japantoday.com/category/world/four-killed-including-three-children-in-stabbing-in-florida-apartment",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T20:38:50+00:00"
-    },
-    {
-      "id": "ec27aee6d9a100d1d5d3dff2",
-      "title": "South Korean president says nuclear submarine plan is advancing, but U.S. fuel deal unresolved",
-      "url": "https://japantoday.com/category/world/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-us-fuel-deal-unresolved",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T20:38:38+00:00"
-    },
-    {
-      "id": "8cea029cd150d6f8ced04497",
-      "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
-      "url": "https://japantoday.com/category/world/2-women-killed-in-saudi-capital-by-debris-from-an-intercepted-missile",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T20:38:27+00:00"
-    },
-    {
-      "id": "62ace4cba383f8e48e69a54f",
-      "title": "Fox hunts are a contentious post-Christmas tradition in Britain",
-      "url": "https://japantoday.com/category/world/fox-hunts-are-a-contentious-post-christmas-tradition-in-britain",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T20:37:54+00:00"
     },
     {
       "id": "173c2179f3844891ccfb1b33",
@@ -2046,33 +2244,6 @@
       "publishedAt": "2026-12-26T09:50:53+00:00"
     },
     {
-      "id": "4664f50def3a29abe5a22fbc",
-      "title": "Attack by Boko Haram kills 56 Chadian soldiers; some 200 militia members also die",
-      "url": "https://japantoday.com/category/world/an-attack-by-boko-haram-killed-56-chadian-soldiers-and-wounded-145-others-an-army-spokesperson-says",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T09:15:27+00:00"
-    },
-    {
-      "id": "3c148be7b451db3f8bfd6427",
-      "title": "Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
-      "url": "https://japantoday.com/category/world/exclusive-serbia%27s-presidential-frontrunner-says-blast-cause-unknown-too-soon-to-blame-russia",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T07:47:07+00:00"
-    },
-    {
-      "id": "0915710b90ebef1d9f16a384",
-      "title": "U.S. military says no major long-range attacks reported during Ukraine ceasefire",
-      "url": "https://japantoday.com/category/world/us-military-says-no-major-long-range-attacks-reported-during-ukraine-ceasefire",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T07:46:45+00:00"
-    },
-    {
       "id": "8b5759afb06ba8ed6a85c2fb",
       "title": "कान नसुन्ने व्यक्तिले आफैं सार्वजनिक सेवा लिन सक्ने ‘सेतु’ एआई",
       "url": "https://www.onlinekhabar.com/2026/12/2084809/ai-bridge-that-allows-deaf-people-to-access-public-services-themselves",
@@ -2100,60 +2271,6 @@
       "publishedAt": "2026-12-26T07:05:51+00:00"
     },
     {
-      "id": "18677fc40968d4506c4e1297",
-      "title": "Man arrested for alleged kidnapping of junior school girl claims 'no lewd intent'",
-      "url": "https://japantoday.com/category/crime/man-arrested-for-alleged-kidnapping-of-junior-school-girl-claims-no-lewd-intent",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T06:49:08+00:00"
-    },
-    {
-      "id": "5d3f7be21aa216bf9b15b63a",
-      "title": "Personal info of 300,000 may have leaked from Japan's national ID portal",
-      "url": "https://japantoday.com/category/national/update4-personal-info-of-300-000-may-have-leaked-from-japan%27s-national-id-portal",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T06:47:52+00:00"
-    },
-    {
-      "id": "ab77473b4f17166b22ffdade",
-      "title": "Japan launches program requiring sex offense check on school employees",
-      "url": "https://japantoday.com/category/crime/japan-launches-program-requiring-sex-offense-check-on-school-employees",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T06:47:34+00:00"
-    },
-    {
-      "id": "9d25d63f50ea48381f600477",
-      "title": "Koizumi admits communication failures as SDF death scandal widens",
-      "url": "https://japantoday.com/category/politics/Koizumi-admits-communication-failures-as-SDF-death-scandal-widens",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T06:47:09+00:00"
-    },
-    {
-      "id": "cc96dce480625c86e94d53a0",
-      "title": "Year-end rush of hometown, vacation travelers in full swing in Japan",
-      "url": "https://japantoday.com/category/national/year-end-rush-of-hometown-vacation-travelers-in-full-swing-in-japan",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T06:46:06+00:00"
-    },
-    {
-      "id": "4e2e53b5297fe7cb9cdb244e",
-      "title": "Average winter bonus at major Japanese firms hits record ¥1.04 million",
-      "url": "https://www.japantimes.co.jp/business/2026/12/26/companies/winter-bonus-major-japanese-firms-record/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T06:18:00+00:00"
-    },
-    {
       "id": "cfb81bea2bb9a5d50327a0d4",
       "title": "Japan's defence minister admits failures over soldier's death",
       "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
@@ -2161,33 +2278,6 @@
       "section": "World",
       "language": "en",
       "publishedAt": "2026-12-26T05:10:00+00:00"
-    },
-    {
-      "id": "19bc92cccd65d61512d40252",
-      "title": "Japan to require developers to protect rare species",
-      "url": "https://www.japantimes.co.jp/news/2026/12/26/japan/japan-developers-protect-rare-species/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T04:49:00+00:00"
-    },
-    {
-      "id": "850ccc25ea4a55192e9c56a9",
-      "title": "South Korea to begin work on nuclear-powered submarine, seeking U.S. fuel",
-      "url": "https://www.japantimes.co.jp/news/2026/12/26/asia-pacific/south-korea-work-nuclear-submarine/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T04:43:00+00:00"
-    },
-    {
-      "id": "4e687cc1636154784c88cb44",
-      "title": "North Korea's Kim opens ski resort as daughter hits slopes",
-      "url": "https://japantoday.com/category/world/north-korea%27s-kim-opens-ski-resort-as-daughter-hits-slopes",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-26T04:11:08+00:00"
     },
     {
       "id": "f87ae7335213cf90d98eef1e",
@@ -2350,15 +2440,6 @@
       "section": "Business",
       "language": "en",
       "publishedAt": "2026-12-25T08:19:46+00:00"
-    },
-    {
-      "id": "6e2c8887450823faa21338b1",
-      "title": "Christmas shows 'our fears can be met with hope beyond measure'",
-      "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "section": "Business",
-      "language": "en",
-      "publishedAt": "2026-12-25T07:52:16+00:00"
     },
     {
       "id": "613e7bde53eb2244a7ba3b56",
@@ -2739,51 +2820,6 @@
       "publishedAt": "2026-12-23T08:51:30+00:00"
     },
     {
-      "id": "2c85ff3dfac2dbd43ecda884",
-      "title": "स्टार्टअपलाई सघाउन ‘नेसनल मेन्टरसिप नेटवर्क’ स्थापना हुँदै",
-      "url": "https://www.onlinekhabar.com/2026/12/2082980/national-mentorship-network-being-established-to-support-startups",
-      "source": "Onlinekhabar अर्थ",
-      "section": "Business",
-      "language": "ne",
-      "publishedAt": "2026-12-23T08:42:35+00:00"
-    },
-    {
-      "id": "b49a160470537c55f310e8cd",
-      "title": "उद्यमशीलता विकास तालिम र ५ लाखसम्म अनुदान आवेदन खुला",
-      "url": "https://www.onlinekhabar.com/2026/12/2082954/entrepreneurship-development-training-and-grant-applications-up-to-rs-5-lakh-open",
-      "source": "Onlinekhabar अर्थ",
-      "section": "Business",
-      "language": "ne",
-      "publishedAt": "2026-12-23T08:35:20+00:00"
-    },
-    {
-      "id": "d11d711fb7f6750b67fd577b",
-      "title": "बढ्दो विद्युत् माग धान्न बालाजु वितरण केन्द्रले बढायो ट्रान्स्फर्मर क्षमता",
-      "url": "https://www.onlinekhabar.com/2026/12/2082924/balaju-distribution-center-increases-transformer-capacity-to-meet-growing-electricity-demand",
-      "source": "Onlinekhabar अर्थ",
-      "section": "Business",
-      "language": "ne",
-      "publishedAt": "2026-12-23T08:03:31+00:00"
-    },
-    {
-      "id": "4ffa43998be31e0092c04ed7",
-      "title": "नागरिक लगानी कोषको लाभांश घट्दो, यो वर्ष १२.७५ प्रतिशत घोषणा",
-      "url": "https://www.onlinekhabar.com/2026/12/2082844/citizens-investment-funds-dividend-is-decreasing-12-75-percent-announced-this-year",
-      "source": "Onlinekhabar अर्थ",
-      "section": "Business",
-      "language": "ne",
-      "publishedAt": "2026-12-23T06:39:13+00:00"
-    },
-    {
-      "id": "cbfbc3eedd2af8c072ed5d2a",
-      "title": "५ जीवन बीमा कम्पनीले घोषणा गरे लाभांश",
-      "url": "https://www.onlinekhabar.com/2026/12/2082806/5-life-insurance-companies-declare-dividends",
-      "source": "Onlinekhabar अर्थ",
-      "section": "Business",
-      "language": "ne",
-      "publishedAt": "2026-12-23T06:05:52+00:00"
-    },
-    {
       "id": "2be8b14d47b92e167e72726f",
       "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
       "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
@@ -2854,24 +2890,6 @@
       "section": "Business",
       "language": "en",
       "publishedAt": "2026-12-22T07:28:17+00:00"
-    },
-    {
-      "id": "3415e5aec073b63ac4702873",
-      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-      "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "section": "Business",
-      "language": "en",
-      "publishedAt": "2026-12-22T03:30:59+00:00"
-    },
-    {
-      "id": "23b6d67c74e2bcae57d5b3cb",
-      "title": "US passes bill to ban prediction market bets on death and war",
-      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "section": "Business",
-      "language": "en",
-      "publishedAt": "2026-12-22T02:55:57+00:00"
     },
     {
       "id": "a0af67818063bd98e6b3e31b",
@@ -3062,7 +3080,7 @@
       "name": "BBC World",
       "section": "World",
       "status": "ok",
-      "count": 24
+      "count": 22
     },
     {
       "name": "BBC Business",
@@ -3079,7 +3097,7 @@
   ],
   "calendar": {
     "nepalDay": "2026-12-28",
-    "calculatedAt": "2026-12-28T01:21:55+00:00",
+    "calculatedAt": "2026-12-28T08:21:15+00:00",
     "bs": "२०८३ पुस १३ गते",
     "tithi": "कृष्ण पञ्चमी"
   }
