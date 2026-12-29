@@ -1,15 +1,303 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T17:50:28+00:00",
+  "updatedAt": "2026-12-29T22:52:49+00:00",
   "articles": [
     {
+      "id": "1643483b9578c78ef3a3d060",
+      "title": "High-flying Leeds up to fourth in the Premier League with 5-0 rout of Hull",
+      "url": "https://japantoday.com/category/sports/high-flying-leeds-up-to-fourth-in-the-premier-league-with-5-0-rout-of-hull",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T22:26:38+00:00"
+    },
+    {
       "id": "86c2683b514381ac77d106f4",
-      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
       "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "section": "World",
       "language": "en",
-      "publishedAt": "2026-12-29T17:09:57+00:00"
+      "publishedAt": "2026-12-29T22:06:58+00:00"
+    },
+    {
+      "id": "8dbb05a827886304ee0569f4",
+      "title": "K-pop star Rain faces backlash over Myanmar show",
+      "url": "https://japantoday.com/category/entertainment/k-pop-star-rain-faces-backlash-over-myanmar-show",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:35:10+00:00"
+    },
+    {
+      "id": "d0df3a1c7045a2ea9615ae72",
+      "title": "New Harry Potter series weaves record ratings magic for HBO",
+      "url": "https://japantoday.com/category/entertainment/new-harry-potter-series-weaves-record-ratings-magic-for-hbo",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:34:58+00:00"
+    },
+    {
+      "id": "1e3b147f052b8bf775a48756",
+      "title": "Japan to see price hikes on about 5,000 food items in coming months: survey",
+      "url": "https://japantoday.com/category/business/japan-to-see-price-hikes-on-about-5-000-food-items-in-coming-months-survey",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:34:34+00:00"
+    },
+    {
+      "id": "a3cc4686b234d38edbfc41a5",
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:34:32+00:00"
+    },
+    {
+      "id": "0ad59ebeda5c6bd0db04a520",
+      "title": "Leaders of top AI companies set to testify before Congress in February as security fears grow",
+      "url": "https://japantoday.com/category/tech/leaders-of-top-ai-companies-are-set-to-testify-before-congress-in-february-as-security-fears-grow",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:34:08+00:00"
+    },
+    {
+      "id": "ea4849e7525afb52a1991058",
+      "title": "Japan's new envoy to Russia demands reporter's immediate release",
+      "url": "https://japantoday.com/category/politics/update1-japan%27s-new-envoy-to-russia-demands-reporter%27s-immediate-release",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:31:55+00:00"
+    },
+    {
+      "id": "b48303ea8c234b05bdb08653",
+      "title": "Japan says U.S., Cuba need to ease tensions through diplomacy",
+      "url": "https://japantoday.com/category/politics/update1-diplomatic-de-escalation-of-u.s.-cuba-tensions-vital-japan-foreign-chief",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:31:40+00:00"
+    },
+    {
+      "id": "d1f52cd3b12dcea8dcb8cbc2",
+      "title": "Miyazaki governor-elect considers appointing monitors for foreign residents",
+      "url": "https://japantoday.com/category/politics/update2-miyazaki-governor-elect-mulls-appointing-monitors-for-foreign-residents",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:31:30+00:00"
+    },
+    {
+      "id": "2b9fb440c7ff0732924a3c15",
+      "title": "Nortje and Rabada lead South Africa to 191-run win over England to level test series",
+      "url": "https://japantoday.com/category/sports/paceman-rabada-wrecks-england-top-order-after-south-africa-sets-up-409-run-target-in-2nd-test",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:31:19+00:00"
+    },
+    {
+      "id": "963fa646943f58ec1b4f980f",
+      "title": "Australia stages 2nd-innings comeback vs New Zealand in 3rd cricket test at the MCG",
+      "url": "https://japantoday.com/category/sports/new-zealand-takes-a-146-run-lead-over-australia-after-the-1st-innings-of-the-mcg-cricket-test",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:31:08+00:00"
+    },
+    {
+      "id": "4dd09bd47bee1e2d511f0e1e",
+      "title": "A toe away: Rudy Gobert’s long-awaited first NBA 3-pointer gets wiped out with sneaker on the line",
+      "url": "https://japantoday.com/category/sports/a-toe-away-rudy-gobert%E2%80%99s-long-awaited-first-nba-3-pointer-gets-wiped-out-with-sneaker-on-the-line",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:30:58+00:00"
+    },
+    {
+      "id": "0bdc56a4aa4d215c0e4d2f20",
+      "title": "Shiffrin claims 111th World Cup victory in Austria while Haaser wins men's super-G in Italy",
+      "url": "https://japantoday.com/category/sports/shiffrin-claims-111th-world-cup-victory-in-austria-while-haaser-wins-men%27s-super-g-in-italy",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:30:48+00:00"
+    },
+    {
+      "id": "c1fd7cfe0ccc47cf2143aac4",
+      "title": "Tales from the tour: A look back at moments and observations outside the ropes",
+      "url": "https://japantoday.com/category/sports/tales-from-the-tour-a-look-back-at-moments-and-observations-outside-the-ropes",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:30:32+00:00"
+    },
+    {
+      "id": "b459ade68baa36f8ca8c2da7",
+      "title": "Trump will sign the college sports bill into law at the White House on Monday",
+      "url": "https://japantoday.com/category/sports/trump-will-sign-the-college-sports-bill-into-law-at-the-white-house-on-monday",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:30:26+00:00"
+    },
+    {
+      "id": "228ccacd92b399a0122e39fe",
+      "title": "Balogun row had 'negative impact' on U.S. World Cup chances, says Pochettino",
+      "url": "https://japantoday.com/category/sports/balogun-row-had-%27negative-impact%27-on-usa-world-cup-chances-pochettino",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:30:12+00:00"
+    },
+    {
+      "id": "9492166deff53429c086ab9e",
+      "title": "Week 16 brings 5 straight days of NFL games, plus missed calls and key decisions",
+      "url": "https://japantoday.com/category/sports/week-16-brings-5-straight-days-of-nfl-games-plus-missed-calls-and-key-decisions",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:30:03+00:00"
+    },
+    {
+      "id": "19c10cf2bfa7263f4dd0810f",
+      "title": "Cameroon says 12 soldiers killed in ambush by Islamist militants in Lake Chad region",
+      "url": "https://japantoday.com/category/world/cameroon-says-12-soldiers-killed-in-ambush-by-islamist-militants-in-lake-chad-region",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:27:51+00:00"
+    },
+    {
+      "id": "be7217b544117df355ab9611",
+      "title": "Yemen's Houthis say Saudi airstrike kills 37 in Mocha",
+      "url": "https://japantoday.com/category/world/yemen%27s-houthis-say-saudi-airstrike-kills-37-in-mocha",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:27:45+00:00"
+    },
+    {
+      "id": "776bb19f7766f5ef612135b2",
+      "title": "German police suspect deliberate blast after deadly building collapse",
+      "url": "https://japantoday.com/category/world/german-police-suspect-deliberate-blast-after-deadly-building-collapse2",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:27:39+00:00"
+    },
+    {
+      "id": "38136f70ea7f3c4da31ecd22",
+      "title": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+      "url": "https://japantoday.com/category/world/judge-president-trump-likely-violates-constitution-with-truth-social-posts-fed-first-to-wall-street",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:27:32+00:00"
+    },
+    {
+      "id": "93c3cdebe584977e1a992ed8",
+      "title": "Israel's attorney general warns of 'dangerous' incitement against Arab population",
+      "url": "https://japantoday.com/category/world/israel%27s-attorney-general-warns-of-%27dangerous%27-incitement-against-arab-population",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:27:26+00:00"
+    },
+    {
+      "id": "17755238794ca89a9e9436cc",
+      "title": "Russia and Ukraine to swap more POWs as Kyiv warns of a major missile strike before ceasefire",
+      "url": "https://japantoday.com/category/world/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-a-major-missile-strike",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:27:19+00:00"
+    },
+    {
+      "id": "a2c9c923f5aa914328edcef8",
+      "title": "Taiwan pushes back against Trump’s repeated suggestions the island is part of China",
+      "url": "https://japantoday.com/category/world/taiwan-pushes-back-against-trump%E2%80%99s-repeated-suggestions-the-island-is-part-of-china",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:27:13+00:00"
+    },
+    {
+      "id": "76ac33d579718ed517249940",
+      "title": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
+      "url": "https://japantoday.com/category/world/critics-around-the-globe-rebuke-us-attack-on-cuba-as-trump-seeks-to-reassert-american-dominance",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:27:06+00:00"
+    },
+    {
+      "id": "8f5468dc123aa60a1a23de9a",
+      "title": "Trump faces mounting questions over Cuba strikes as U.S. considers next moves",
+      "url": "https://japantoday.com/category/world/trump-faces-mounting-questions-over-cuba-strikes-as-us-considers-next-moves",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:27:01+00:00"
+    },
+    {
+      "id": "9438c5baf1a77efcf33f0a25",
+      "title": "With Cuba strikes, Trump again seeks to assert dominance over Western Hemisphere",
+      "url": "https://japantoday.com/category/features/opinions/with-cuba-strikes-trump-again-seeks-to-assert-dominance-over-the-western-hemisphere",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:24:35+00:00"
+    },
+    {
+      "id": "070c985bc99e0d80ec857389",
+      "title": "Tokyo Comiket",
+      "url": "https://japantoday.com/category/picture-of-the-day/tokyo-comiket",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T21:21:11+00:00"
+    },
+    {
+      "id": "3451b9868d5dd89e9d6e9c43",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-29T20:40:58+00:00"
+    },
+    {
+      "id": "4b3bf4347b8fd6feb65ee8e4",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-29T19:26:38+00:00"
+    },
+    {
+      "id": "0528056fec38607e19442359",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-29T17:54:00+00:00"
+    },
+    {
+      "id": "31a0fa3d3e88bd6110b54786",
+      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
+      "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-29T17:48:33+00:00"
     },
     {
       "id": "bf1d05f15d7d7363ba9e9910",
@@ -687,15 +975,6 @@
       "publishedAt": "2026-12-29T10:13:49+00:00"
     },
     {
-      "id": "1e3b147f052b8bf775a48756",
-      "title": "Japan to see price hikes on about 5,000 food items in coming months: survey",
-      "url": "https://japantoday.com/category/business/japan-to-see-price-hikes-on-about-5-000-food-items-in-coming-months-survey",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-29T10:11:47+00:00"
-    },
-    {
       "id": "af86ba4f23415e55d2b366a8",
       "title": "2 simple yoga poses to practise every morning to reduce stress",
       "url": "https://english.onlinekhabar.com/2-simple-yoga-poses-to-practise-every-morning-to-reduce-stress.html",
@@ -1335,15 +1614,6 @@
       "publishedAt": "2026-12-29T05:35:00+00:00"
     },
     {
-      "id": "4b3bf4347b8fd6feb65ee8e4",
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-29T05:18:53+00:00"
-    },
-    {
       "id": "c6ecc2109fe166b572c9f8ee",
       "title": "Lions down Giants to set up Bears showdown",
       "url": "https://www.japantimes.co.jp/sports/2026/12/29/more-sports/lions-giants-mnf/",
@@ -1812,69 +2082,6 @@
       "publishedAt": "2026-12-28T21:14:26+00:00"
     },
     {
-      "id": "0047f12f4096eed192686fb2",
-      "title": "The moon and sun team up for another banner year of space spectaculars in 2027",
-      "url": "https://japantoday.com/category/world/the-moon-and-sun-team-up-for-another-banner-year-of-space-spectaculars-in-2027",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T21:14:20+00:00"
-    },
-    {
-      "id": "966da76c25f6fab283f05eab",
-      "title": "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says",
-      "url": "https://japantoday.com/category/world/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75-000-gaza%E2%80%99s-health-ministry-says",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T21:14:13+00:00"
-    },
-    {
-      "id": "27bb65c1ee11eee0342c7bce",
-      "title": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
-      "url": "https://japantoday.com/category/world/russian-strikes-on-ukraine-kill-4-and-bring-new-blackouts-in-the-capital-kyiv",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T21:14:06+00:00"
-    },
-    {
-      "id": "25bd9b309ab9ddf12bca92f6",
-      "title": "Flight disruptions ripple across the Americas after U.S. attack on Cuba",
-      "url": "https://japantoday.com/category/world/travel-disruptions-deepen-in-the-caribbean-and-beyond-after-the-us-attacks-cuba",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T21:14:00+00:00"
-    },
-    {
-      "id": "1302b2ae03f326ebfa1d5096",
-      "title": "Feeding the homeless in Shibuya",
-      "url": "https://japantoday.com/category/picture-of-the-day/feeding-the-homeless-in-shibuya",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T21:07:49+00:00"
-    },
-    {
-      "id": "7131f51aa8781fd9f0870404",
-      "title": "The Japanese cultural figures we lost in 2026",
-      "url": "https://www.japantimes.co.jp/culture/2026/12/29/entertainment-news/obituary-japan-deaths-2026/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T20:35:00+00:00"
-    },
-    {
-      "id": "eca6cb8c571b4c1fb643c70f",
-      "title": "U.S. has hit military targets in Cuba, says Trump",
-      "url": "https://japantoday.com/category/world/us-hit-military-targets-in-cuba-says-trump",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T20:19:30+00:00"
-    },
-    {
       "id": "5b2342bdcf9f7eeb48c975df",
       "title": "Putin admits Russian cruise missile entered Finnish airspace",
       "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
@@ -2037,15 +2244,6 @@
       "publishedAt": "2026-12-28T10:42:18+00:00"
     },
     {
-      "id": "7aa2b3d8d3250662ecafb98e",
-      "title": "Kremlin calls U.S. strike on Cuba an 'unprovoked act of aggression'",
-      "url": "https://japantoday.com/category/world/kremlin-calls-us-strike-on-cuba-an-%27unprovoked-act-of-aggression%27-that-may-hurt-us-russia-ties1",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T10:06:13+00:00"
-    },
-    {
       "id": "3e32b5646a69330d017673ef",
       "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
       "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
@@ -2073,24 +2271,6 @@
       "publishedAt": "2026-12-28T09:25:52+00:00"
     },
     {
-      "id": "1f873e8f7dc3a7f66c9ace40",
-      "title": "Trump calls Taiwan part of China in social media post",
-      "url": "https://www.japantimes.co.jp/news/2026/12/28/asia-pacific/politics/trump-taiwan-china-chips/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T09:22:00+00:00"
-    },
-    {
-      "id": "020694ac453f84f86187058b",
-      "title": "Man indicted over kidnap of high schooler and abandonment of two bodies",
-      "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/crime-legal/bodies-found-miyagi-man-indicted/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T09:16:00+00:00"
-    },
-    {
       "id": "ba5ed074fb59981151fd7248",
       "title": "राइट रिनाउन्सः नेपालको पूँजीबजारका लागि नयाँ उपकरण",
       "url": "https://www.onlinekhabar.com/2026/12/2086129/right-renounce-a-new-tool-for-nepals-capital-market",
@@ -2098,33 +2278,6 @@
       "section": "Business",
       "language": "ne",
       "publishedAt": "2026-12-28T09:03:07+00:00"
-    },
-    {
-      "id": "89def5b5520b9dfef04f2ccc",
-      "title": "Japan’s first sexual harassment lawsuit plaintiff hopes for more change in workplace",
-      "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/crime-legal/first-sexual-harassment-plaintiff-change/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T08:57:00+00:00"
-    },
-    {
-      "id": "12c7876dfd9395287ee6fd4a",
-      "title": "Sheikh Hasina unlikely to attempt return to Bangladesh until government changes, son says",
-      "url": "https://www.japantimes.co.jp/news/2026/12/28/asia-pacific/society/sheikh-hasina-bangladesh-india/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T08:50:00+00:00"
-    },
-    {
-      "id": "0274dc456415b861df7486c6",
-      "title": "Nomura agrees to sell Zurich-based crypto unit Laser Digital after losses",
-      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/nomura-agreement-cryptocurrency-unit/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T08:47:00+00:00"
     },
     {
       "id": "5c8018825e2c42c42ecec69e",
@@ -2136,24 +2289,6 @@
       "publishedAt": "2026-12-28T08:45:52+00:00"
     },
     {
-      "id": "84b4a6a749ec1a236d736102",
-      "title": "Will 2027 be the year of the global euro?",
-      "url": "https://www.japantimes.co.jp/commentary/2026/12/28/world/2027-global-euro-year/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T08:35:00+00:00"
-    },
-    {
-      "id": "6bc1dc915de11065d046030e",
-      "title": "Trump will not sign China AI chip bill but will let it become law",
-      "url": "https://www.japantimes.co.jp/business/2026/12/28/tech/trump-china-chips-bill-taiwan/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T08:32:00+00:00"
-    },
-    {
       "id": "6263e927d1d273a53b76326f",
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
@@ -2163,42 +2298,6 @@
       "publishedAt": "2026-12-28T08:29:23+00:00"
     },
     {
-      "id": "2d219d71601c965ed204d7df",
-      "title": "Trump says U.S. launched airstrike on military sites in Cuba",
-      "url": "https://www.japantimes.co.jp/news/2026/12/28/world/trump-cuba-drone-missile/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T08:15:00+00:00"
-    },
-    {
-      "id": "e049f467f2d13f930a72e15e",
-      "title": "The El Nino that shook the British Raj — vs. this one",
-      "url": "https://www.japantimes.co.jp/commentary/2026/12/28/el-nino-british-raj/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T08:08:00+00:00"
-    },
-    {
-      "id": "940c5db00f28a6fffcd2a9e3",
-      "title": "SoftBank, Huarong 2.0 and Asia’s junk bond revival: here’s to 2027",
-      "url": "https://www.japantimes.co.jp/commentary/2026/12/28/japan/softbank-huarong-asia-junk-bonds/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T08:06:00+00:00"
-    },
-    {
-      "id": "fc7256e9d492ccd627761b22",
-      "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
-      "url": "https://www.japantimes.co.jp/business/2026/12/28/singapore-megaspeed-financial-crime-charge/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T07:54:00+00:00"
-    },
-    {
       "id": "9d7c3e9aed46459da387859c",
       "title": "वित्तीय प्रणालीको ११ खर्ब २९ अर्ब केन्द्रीय बैंकमा, थप ४० अर्ब खिच्दै",
       "url": "https://www.onlinekhabar.com/2026/12/2086065/1-1-trillion-29-billion-of-the-financial-system-in-the-central-bank-another-40-billion-being-withdrawn",
@@ -2206,51 +2305,6 @@
       "section": "Business",
       "language": "ne",
       "publishedAt": "2026-12-28T07:43:52+00:00"
-    },
-    {
-      "id": "84b6b12374c3f385af08d10c",
-      "title": "Democrats, some Republicans warn against Trump attack on Cuba",
-      "url": "https://japantoday.com/category/world/us-democrats-some-republicans-warn-against-trump-attack-on-cuba",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T07:42:29+00:00"
-    },
-    {
-      "id": "adc76282ad9546c2f2bc52c9",
-      "title": "Over 630 million personal data records may have been leaked in Japan in 2026",
-      "url": "https://japantoday.com/category/business/update2-over-630-million-personal-data-records-may-have-leaked-in-japan-in-2026",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T07:35:38+00:00"
-    },
-    {
-      "id": "72121ea7312e245e75a41e7d",
-      "title": "U.S. Marine in Okinawa arrested for suspected drunk driving",
-      "url": "https://japantoday.com/category/crime/u.s.-marine-in-okinawa-arrested-for-suspected-drunk-driving",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T07:34:32+00:00"
-    },
-    {
-      "id": "9f1b7d7c0671d05e7da2fb07",
-      "title": "Japanese education minister resigns over fundraising scandal; 2nd cabinet exit",
-      "url": "https://japantoday.com/category/politics/japanese-education-minister-resigns-over-fundraising-scandal",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T07:33:22+00:00"
-    },
-    {
-      "id": "79bf8afb44f6c99fc6856b9a",
-      "title": "BOJ chief urges regional banks to ramp up cyber responses, sources say",
-      "url": "https://www.japantimes.co.jp/business/2026/12/28/companies/regional-banks-cyber-responses/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T07:25:00+00:00"
     },
     {
       "id": "4dce5960e0102786f92ad126",
@@ -2269,24 +2323,6 @@
       "section": "Business",
       "language": "ne",
       "publishedAt": "2026-12-28T07:06:39+00:00"
-    },
-    {
-      "id": "32efe8a37be832bfcd465db5",
-      "title": "Sagamihara mass murderer executed along with killer of two",
-      "url": "https://www.japantimes.co.jp/news/2026/12/28/japan/crime-legal/sagamihara-execution-mass-murder/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T06:52:00+00:00"
-    },
-    {
-      "id": "4a6f9cd17b7239b26a2457bb",
-      "title": "Bangladesh's ousted PM Hasina vows return despite death sentence",
-      "url": "https://japantoday.com/category/world/bangladesh%27s-ousted-pm-hasina-vows-return-despite-death-sentence",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T06:46:16+00:00"
     },
     {
       "id": "5025e28e341f9e28b220bc40",
@@ -2593,33 +2629,6 @@
       "section": "World",
       "language": "en",
       "publishedAt": "2026-12-26T23:05:52+00:00"
-    },
-    {
-      "id": "a0c3d31fea72fdaaeff8912f",
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-26T20:45:16+00:00"
-    },
-    {
-      "id": "173c2179f3844891ccfb1b33",
-      "title": "Watch: Landslide captured on CCTV in Indonesia",
-      "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-26T20:33:37+00:00"
-    },
-    {
-      "id": "ca00577a794f4e3398455d56",
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-26T19:03:59+00:00"
     },
     {
       "id": "fd50458b1af2b29ffe8d66b1",
@@ -3098,7 +3107,7 @@
       "name": "BBC World",
       "section": "World",
       "status": "ok",
-      "count": 27
+      "count": 28
     },
     {
       "name": "BBC Business",
@@ -3114,9 +3123,9 @@
     }
   ],
   "calendar": {
-    "nepalDay": "2026-12-29",
-    "calculatedAt": "2026-12-29T17:50:28+00:00",
-    "bs": "२०८३ पुस १४ गते",
-    "tithi": "कृष्ण षष्ठी"
+    "nepalDay": "2026-12-30",
+    "calculatedAt": "2026-12-29T22:52:49+00:00",
+    "bs": "२०८३ पुस १५ गते",
+    "tithi": "कृष्ण सप्तमी"
   }
 }
