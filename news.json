@@ -1,7 +1,358 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T22:52:49+00:00",
+  "updatedAt": "2026-12-30T03:23:46+00:00",
   "articles": [
+    {
+      "id": "58990300434f537fe0d65e70",
+      "title": "From Monroe to Donroe: Trump revives an old U.S. doctrine",
+      "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/monroe-donroe-trump-us-doctrine/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T03:19:00+00:00"
+    },
+    {
+      "id": "bcf0bb0a3dc0eda9024b629c",
+      "title": "Will humans be able to photosynthesize like plants? A Japanese scientist thinks so",
+      "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/science-health/planimal-cell-research/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T03:16:00+00:00"
+    },
+    {
+      "id": "3af41ad7018123e21d019ecb",
+      "title": "यस्तो छ आज सागसब्जी र फलफूलको थोक मूल्य",
+      "url": "https://www.onlinekhabar.com/2026/12/2087250/this-is-the-wholesale-price-of-vegetables-and-fruits-today-50",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-30T03:14:38+00:00"
+    },
+    {
+      "id": "872f96e6d4da08cc433d1889",
+      "title": "Nissan shares head for worst year since 2008 as woes persist",
+      "url": "https://www.japantimes.co.jp/business/2026/12/30/companies/nissan-shares-worst/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T03:11:00+00:00"
+    },
+    {
+      "id": "ca8471ef906928b7e30b72c5",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-30T03:05:57+00:00"
+    },
+    {
+      "id": "04ea17da4a4369479c766e6b",
+      "title": "‘हामी आउँदैछौं : टोलटोलमा रास्वपा’ अभियान आजदेखि",
+      "url": "https://www.onlinekhabar.com/2026/12/2087245/we-are-coming-rashtriya-swayamsevak-sangh-rss-in-toltol-campaign-starts-today",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-30T03:05:55+00:00"
+    },
+    {
+      "id": "d9db84220c9d98eb49afbe93",
+      "title": "Fifth body found at scene of Sunday’s fire in Hokkaido town",
+      "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/hokkaido-fire-five-dead/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T02:39:00+00:00"
+    },
+    {
+      "id": "c9a1b03752b0d51eff284dc9",
+      "title": "क्रिसमसका बेला गुगलका दुई अत्याधुनिक एआई मोडलको कोड चोरी",
+      "url": "https://www.onlinekhabar.com/2026/12/2087208/code-for-two-of-googles-cutting-edge-ai-models-stolen-during-christmas",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-30T02:33:02+00:00"
+    },
+    {
+      "id": "30be5fe791b7dfa1bdde157b",
+      "title": "Trump hails ‘extremely good’ Cuba talks as world warns against more strikes",
+      "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/trump-cuba-talks-strikes/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T02:31:00+00:00"
+    },
+    {
+      "id": "86c2683b514381ac77d106f4",
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-30T02:28:36+00:00"
+    },
+    {
+      "id": "83d1097416c7122285eab577",
+      "title": "कालोसूचीमा परे १८ निर्माण व्यवसायी र सप्लायर्स",
+      "url": "https://www.onlinekhabar.com/2026/12/2087199/18-construction-entrepreneurs-and-suppliers-blacklisted",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-30T02:22:02+00:00"
+    },
+    {
+      "id": "a2c9c923f5aa914328edcef8",
+      "title": "Taiwan pushes back against Trump’s repeated suggestions the island is part of China",
+      "url": "https://japantoday.com/category/world/taiwan-pushes-back-against-trump%E2%80%99s-repeated-suggestions-the-island-is-part-of-china",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T02:12:06+00:00"
+    },
+    {
+      "id": "fd586277fb168d0db11969ad",
+      "title": "मानसिक स्वास्थ्य : निको भएर काममा फर्किन्छन्, तर कानुनले पत्याउँदैन",
+      "url": "https://www.onlinekhabar.com/2026/12/2087193/mental-health-they-recover-and-return-to-work-but-the-law-doesnt-believe-them",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-30T02:09:53+00:00"
+    },
+    {
+      "id": "6cfeb9ba261ddabc3c6182fe",
+      "title": "Japan aims to help revitalize regions via new hometown resident program",
+      "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/hometown-resident-program-revitalization/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T02:09:00+00:00"
+    },
+    {
+      "id": "0528056fec38607e19442359",
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-30T02:07:07+00:00"
+    },
+    {
+      "id": "4e658a0bd5c75b72101182b0",
+      "title": "Even as policy challenges mount, the Fed is retreating from transparency",
+      "url": "https://www.japantimes.co.jp/commentary/2026/12/30/world/fed-transparency-retreat/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T01:49:00+00:00"
+    },
+    {
+      "id": "aa2538cf4bfceabe9963e262",
+      "title": "धुलिखेल–खावा सडक आजदेखि खुला, बिहान ६ देखि साँझ ६ बजेसम्म आवागमन",
+      "url": "https://www.onlinekhabar.com/2026/12/2087178/dhulikhel-khawa-road-open-from-today-traffic-from-6-am-to-6-pm",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-30T01:43:08+00:00"
+    },
+    {
+      "id": "72e0681fff6b8f71e4a80707",
+      "title": "Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes",
+      "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/politics/japan-us-cuba-trump-response/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T01:41:00+00:00"
+    },
+    {
+      "id": "8d33de1e93dd8e5df4a84360",
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "section": "Business",
+      "language": "en",
+      "publishedAt": "2026-12-30T01:40:10+00:00"
+    },
+    {
+      "id": "d1f09b047d724d4c9b2749e3",
+      "title": "Sam Altman is adding prepper amenities to his house. Should we be worried?",
+      "url": "https://www.japantimes.co.jp/news/2026/12/30/world/society/sam-altman-prepper-house/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T01:40:00+00:00"
+    },
+    {
+      "id": "2d19f288df2cc267626f7129",
+      "title": "Bangladesh lashes out at India over ex-leader’s return bid",
+      "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/bangladesh-india-hasina-return/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T01:38:00+00:00"
+    },
+    {
+      "id": "d3c901887ea5f27a179b7f8d",
+      "title": "South Korea approves expanded naval mission near Hormuz, drawing Iranian ire",
+      "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/south-korea-navy-hormuz-iran/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T01:36:00+00:00"
+    },
+    {
+      "id": "74acf5842a4d07f83efea6a1",
+      "title": "Cuba backlash puts distance between US and European allies",
+      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-30T01:33:11+00:00"
+    },
+    {
+      "id": "27d023267abc4d09f4d666dc",
+      "title": "Ukraine’s drone chief is getting worried about AI use in warfare",
+      "url": "https://www.japantimes.co.jp/news/2026/12/30/world/ukraine-drone-chief-ai-warfare/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T01:29:00+00:00"
+    },
+    {
+      "id": "0073bc0c2d146431d6599eec",
+      "title": "क्यन्डिडेट क्लबलाई सुझाव : लोकप्रिय अनुहार होइन, परिणाम दिने नेता छानौं",
+      "url": "https://www.onlinekhabar.com/2026/12/2086772/suggestion-to-candidate-club-lets-choose-a-leader-who-delivers-results-not-a-popular-face",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-30T01:23:18+00:00"
+    },
+    {
+      "id": "3451b9868d5dd89e9d6e9c43",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-30T01:21:28+00:00"
+    },
+    {
+      "id": "b5e6e14dd5c8892ab90b617a",
+      "title": "Mongolia enthrones boy as Buddhist leader, risking China ire",
+      "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/mongolia-buddhist-leader-china/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T01:20:00+00:00"
+    },
+    {
+      "id": "c695a92080892ec725541c84",
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-30T01:03:49+00:00"
+    },
+    {
+      "id": "a8a42e4624e318c21927957b",
+      "title": "गरिब जनता चिसो भुइँमा सुत्ने, सांसदलाई बेडजस्ता कुर्सी : हर्क साम्पाङ",
+      "url": "https://www.onlinekhabar.com/2026/12/2087173/poor-people-sleep-on-the-floor-mps-get-chairs-like-beds-hark-sampang",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-30T01:03:07+00:00"
+    },
+    {
+      "id": "5cc67c297b3377ee3171d08d",
+      "title": "U.S. faces broad criticism over Cuba at U.N., leaving Trump isolated",
+      "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/us-criticism-cuba-un-trump/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T00:59:00+00:00"
+    },
+    {
+      "id": "e669afb6c9578767a3d4011e",
+      "title": "Poland warns of Russian attempts to divide NATO over airspace incursions",
+      "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/poland-russia-nato-airspace/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T00:50:00+00:00"
+    },
+    {
+      "id": "c94bac1ba151f825870151cd",
+      "title": "Adoption rights campaigner Philomena Lee dies aged 93",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-30T00:47:02+00:00"
+    },
+    {
+      "id": "76776a21805620c2dfe90630",
+      "title": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
+      "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T00:47:00+00:00"
+    },
+    {
+      "id": "2607b4f0eca033debd2a50c9",
+      "title": "सिक्लेसमा एकैपटक ४८ बाख्रा हराएपछि कृषक चिन्तित",
+      "url": "https://www.onlinekhabar.com/2026/12/2087168/farmers-worried-after-48-goats-disappear-in-sicklece",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-30T00:36:07+00:00"
+    },
+    {
+      "id": "6ce3c38a503e07791f456e05",
+      "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
+      "url": "https://www.japantimes.co.jp/news/2026/12/30/world/trump-israeli-intelligence-cuba-drone/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T00:35:00+00:00"
+    },
+    {
+      "id": "3cebf6ab411bf366d43d0aeb",
+      "title": "Google says hacker stole code of two Gemini AI models in data breach",
+      "url": "https://www.japantimes.co.jp/business/2026/12/30/tech/google-hacker-gemini-ai-data-breach/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T00:31:00+00:00"
+    },
+    {
+      "id": "f8bad859d54c464d7f526e81",
+      "title": "क्युबासम्बन्धी तनावलाई लिएर काठमाडौंमा प्रदर्शन हुन सक्ने भन्दै अमेरिकी दूतावासले गरायो सतर्क",
+      "url": "https://www.onlinekhabar.com/2026/12/2087165/us-embassy-warns-of-possible-protests-in-kathmandu-over-tensions-with-cuba",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-30T00:28:37+00:00"
+    },
+    {
+      "id": "e581fbc3ed75e9c621a1a24a",
+      "title": "यस्तो छ आजका लागि विदेशी मुद्राको विनिमयदर",
+      "url": "https://www.onlinekhabar.com/2026/12/2087163/here-are-the-foreign-currency-exchange-rates-for-today-7",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-30T00:14:56+00:00"
+    },
+    {
+      "id": "d4c3b4c621a9fe15bae1a17e",
+      "title": "Former OpenAI and Anthropic researchers detail effort to lower safety standards, court documents show",
+      "url": "https://www.japantimes.co.jp/business/2026/12/30/tech/openai-anthropic-researchers-safety/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-29T22:47:00+00:00"
+    },
     {
       "id": "1643483b9578c78ef3a3d060",
       "title": "High-flying Leeds up to fourth in the Premier League with 5-0 rout of Hull",
@@ -10,15 +361,6 @@
       "section": "Japan",
       "language": "en",
       "publishedAt": "2026-12-29T22:26:38+00:00"
-    },
-    {
-      "id": "86c2683b514381ac77d106f4",
-      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-29T22:06:58+00:00"
     },
     {
       "id": "8dbb05a827886304ee0569f4",
@@ -219,15 +561,6 @@
       "publishedAt": "2026-12-29T21:27:19+00:00"
     },
     {
-      "id": "a2c9c923f5aa914328edcef8",
-      "title": "Taiwan pushes back against Trump’s repeated suggestions the island is part of China",
-      "url": "https://japantoday.com/category/world/taiwan-pushes-back-against-trump%E2%80%99s-repeated-suggestions-the-island-is-part-of-china",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-29T21:27:13+00:00"
-    },
-    {
       "id": "76ac33d579718ed517249940",
       "title": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
       "url": "https://japantoday.com/category/world/critics-around-the-globe-rebuke-us-attack-on-cuba-as-trump-seeks-to-reassert-american-dominance",
@@ -264,15 +597,6 @@
       "publishedAt": "2026-12-29T21:21:11+00:00"
     },
     {
-      "id": "3451b9868d5dd89e9d6e9c43",
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-29T20:40:58+00:00"
-    },
-    {
       "id": "4b3bf4347b8fd6feb65ee8e4",
       "title": "Why has the US struck Cuba and what do we know so far?",
       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
@@ -280,15 +604,6 @@
       "section": "World",
       "language": "en",
       "publishedAt": "2026-12-29T19:26:38+00:00"
-    },
-    {
-      "id": "0528056fec38607e19442359",
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-29T17:54:00+00:00"
     },
     {
       "id": "31a0fa3d3e88bd6110b54786",
@@ -897,8 +1212,8 @@
       "id": "c32801e0950597bcc37410a9",
       "title": "एनआरएनलाई सेयर बजारमा लगानीको बाटो खोल्न सेबोनले थाल्यो तयारी",
       "url": "https://www.onlinekhabar.com/2026/12/2086947/sebon-begins-preparations-to-open-the-way-for-nrns-to-invest-in-the-stock-market",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
+      "source": "Onlinekhabar अर्थ",
+      "section": "Business",
       "language": "ne",
       "publishedAt": "2026-12-29T11:28:40+00:00"
     },
@@ -1054,15 +1369,6 @@
       "section": "Nepal",
       "language": "en",
       "publishedAt": "2026-12-29T09:37:03+00:00"
-    },
-    {
-      "id": "fef7df4d7f11acef790c076f",
-      "title": "Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes",
-      "url": "https://www.japantimes.co.jp/news/2026/12/29/japan/politics/japan-us-cuba-trump-response/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-29T09:37:00+00:00"
     },
     {
       "id": "ed6c484cb244dd632c942741",
@@ -1308,33 +1614,6 @@
       "publishedAt": "2026-12-29T08:17:00+00:00"
     },
     {
-      "id": "87a03ac5459940a85f258443",
-      "title": "एमालेको आरोप- सरकारले सीमा विवादबारे संसद्‌मा गलत जवाफ दियो",
-      "url": "https://www.onlinekhabar.com/2026/12/2086806/uml-alleges-that-the-government-gave-the-wrong-answer-in-parliament-regarding-the-border-dispute",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-29T08:14:39+00:00"
-    },
-    {
-      "id": "9597d3a65f911aa77c90728c",
-      "title": "Government to provide 50 percent subsidy on organic and bio-fertilisers",
-      "url": "https://english.onlinekhabar.com/subsidy-organic-and-bio-fertilisers.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-29T08:11:36+00:00"
-    },
-    {
-      "id": "9429d06ab04cb99d218d8000",
-      "title": "Taking Nepal’s Lapsi to the world",
-      "url": "https://nepalitimes.com/taking-nepals-lapsi-to-the-world",
-      "source": "Nepali Times",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-29T08:10:16+00:00"
-    },
-    {
       "id": "5d77302b2efc775b85791463",
       "title": "Sister of victim in Setagaya family murder case speaks of grief 26 years on",
       "url": "https://www.japantimes.co.jp/news/2026/12/29/japan/crime-legal/sister-setagaya-murder-grief/",
@@ -1342,15 +1621,6 @@
       "section": "Japan",
       "language": "en",
       "publishedAt": "2026-12-29T08:10:00+00:00"
-    },
-    {
-      "id": "62a4a2eaec22f3f3220cd783",
-      "title": "Wagle says Nepal’s border issues raised during India visit",
-      "url": "https://english.onlinekhabar.com/diplomatic-mechanism-border-issues.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-29T08:09:32+00:00"
     },
     {
       "id": "16121cb5cda3b3923c433cda",
@@ -1362,15 +1632,6 @@
       "publishedAt": "2026-12-29T08:09:00+00:00"
     },
     {
-      "id": "1bd9fd8fe236ae6497cc6586",
-      "title": "क्युबाप्रति ऐक्यबद्धता जनाउँदै सलोपाको प्रदर्शन",
-      "url": "https://www.onlinekhabar.com/2026/12/2086802/salopas-demonstration-in-solidarity-with-cuba",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-29T08:08:39+00:00"
-    },
-    {
       "id": "4691624d2db51b8a2487fb0e",
       "title": "प्राङ्गारिक तथा जैविक मलमा ५० प्रतिशत अनुदान दिने सरकारको निर्णय",
       "url": "https://www.onlinekhabar.com/2026/12/2086798/governments-decision-to-provide-50-percent-subsidy-on-organic-and-bio-fertilizers",
@@ -1380,33 +1641,6 @@
       "publishedAt": "2026-12-29T08:03:52+00:00"
     },
     {
-      "id": "54f8e6a85baed9c622c1ea3f",
-      "title": "एआईको निशानामा सेलिब्रेटी : अमिताभदेखि काजोल र रानी मुखर्जीसम्म किन पुगे अदालत ?",
-      "url": "https://www.onlinekhabar.com/2026/12/2086788/celebrities-targeted-by-ai-why-did-everyone-from-amitabh-to-kajol-and-rani-mukerji-end-up-in-court",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-29T08:02:13+00:00"
-    },
-    {
-      "id": "97d6c7b71ee6a4769343c6bf",
-      "title": "सरकारको दाबी : नेपाल–भारत सीमा संवाद गर्न १२ वर्षपछि परराष्ट्र मन्त्रीस्तरीय संयन्त्र सक्रिय",
-      "url": "https://www.onlinekhabar.com/2026/12/2086794/government-claims-foreign-minister-level-mechanism-activated-for-nepal-india-border-dialogue-after-12-years",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-29T07:58:26+00:00"
-    },
-    {
-      "id": "2152917c1d68a967c061a7b5",
-      "title": "Khushbu Oli calls for constitutional monarchy, says political divisions have increased under Republic",
-      "url": "https://english.onlinekhabar.com/khushbu-oli-calls-for-constitutional-monarchy-says-political-divisions-have-increased-under-republic.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-29T07:57:00+00:00"
-    },
-    {
       "id": "88317b1e3a1df1111314f1f5",
       "title": "Sony cracks down on viral AI-generated ‘Demon Slayer’ fan movie",
       "url": "https://www.japantimes.co.jp/culture/2026/12/29/entertainment-news/sony-demon-slayer-ai-movie/",
@@ -1414,24 +1648,6 @@
       "section": "Japan",
       "language": "en",
       "publishedAt": "2026-12-29T07:55:00+00:00"
-    },
-    {
-      "id": "2c1766db91164c7915295988",
-      "title": "विधायिका भूमिकामा आफ्ना सांसदलाई लगाम नलगाउन रास्वपालाई निश्कलको सुझाव",
-      "url": "https://www.onlinekhabar.com/2026/12/2086790/niskal-suggests-to-the-rashtriya-swayamsevak-sangh-rss-not-to-restrain-its-mps-in-their-legislative-roles",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-29T07:54:56+00:00"
-    },
-    {
-      "id": "882a095640be4cc3d513397a",
-      "title": "पातबाट सुरु भएको यात्रा : विद्यालयले सीप र आत्मविश्वास कसरी हुर्काउन सक्छ ?",
-      "url": "https://www.onlinekhabar.com/2026/12/2086744/a-journey-that-begins-with-a-leaf-how-can-schools-foster-skills-and-confidence",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
-      "language": "ne",
-      "publishedAt": "2026-12-29T07:52:25+00:00"
     },
     {
       "id": "bad00dc23f0a27748cc9cee5",
@@ -1920,168 +2136,6 @@
       "publishedAt": "2026-12-29T00:02:30+00:00"
     },
     {
-      "id": "708312967688454e0c935401",
-      "title": "X League efforts to improve competitiveness and professionalism may put teams at risk",
-      "url": "https://www.japantimes.co.jp/sports/2026/12/29/more-sports/xpremier-new-rules-backfire/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T22:59:00+00:00"
-    },
-    {
-      "id": "a1ab12c0309fa11b84556259",
-      "title": "One dead, five wounded, after shooting at Sikh temple in California",
-      "url": "https://japantoday.com/category/world/one-dead-five-wounded-after-shooting-at-sikh-temple-in-california",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T22:31:41+00:00"
-    },
-    {
-      "id": "8e2b4e007d2accc2ea1b8d13",
-      "title": "Climate change in 2026: A sobering reality in Japan and abroad",
-      "url": "https://www.japantimes.co.jp/environment/2026/12/29/climate-change/climate-change-reality-2026/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T22:00:00+00:00"
-    },
-    {
-      "id": "ad819a3561cb36f84866969b",
-      "title": "Investors brace for a wild 2027 as U.S. curbs and tumbling stocks deflate Asia's AI bubble",
-      "url": "https://japantoday.com/category/business/investors-brace-for-a-wild-2027-as-us-curbs-and-tumbling-stocks-deflate-asia%27s-ai-bubble",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T21:42:37+00:00"
-    },
-    {
-      "id": "ea291ad4b6e3f0d8961393ec",
-      "title": "Takaichi holds first talks with new Israeli PM",
-      "url": "https://japantoday.com/category/politics/Takaichi-holds-first-talks-with-new-Israeli-PM",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T21:33:07+00:00"
-    },
-    {
-      "id": "20e65b312d9d19efa878d836",
-      "title": "The year in flops, from 'Digger' to 'Madden,' and what lessons Hollywood can learn from them",
-      "url": "https://japantoday.com/category/entertainment/the-year-in-flops-from-%27digger%27-to-%27madden-%27-and-what-lessons-hollywood-can-learn-from-them",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T21:22:18+00:00"
-    },
-    {
-      "id": "6049a699b277ea0bb6fcf81b",
-      "title": "Hollywood inches toward acceptance of AI",
-      "url": "https://japantoday.com/category/entertainment/hollywood-inches-towards-acceptance-of-ai",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T21:22:01+00:00"
-    },
-    {
-      "id": "c8e286e21d97b7c7314cc26f",
-      "title": "Japan executes two death row inmates, including care home mass killer",
-      "url": "https://japantoday.com/category/crime/japan-executes-two-inmates-including-care-home-mass-killer",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T21:21:44+00:00"
-    },
-    {
-      "id": "6530d67640e6e3555d3d3745",
-      "title": "University student arrested for stealing necklaces from jewelry store in Hiroshima",
-      "url": "https://japantoday.com/category/crime/university-student-arrested-for-stealing-necklaces-from-jewelry-store-in-hiroshima",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T21:21:37+00:00"
-    },
-    {
-      "id": "ab7280a0f3db50b4879daf7f",
-      "title": "Mount Fuji 'doctors' monitor the volcano's vital signs",
-      "url": "https://japantoday.com/category/national/mount-fuji%27s-%27doctors%27-monitor-the-volcano%27s-vital-signs",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T21:16:58+00:00"
-    },
-    {
-      "id": "55f696ffa0f06d918285bf2b",
-      "title": "What to know about how new U.S. chip export curbs would impact China and the world",
-      "url": "https://japantoday.com/category/tech/what-to-know-about-how-new-us-chip-export-curbs-would-impact-china-and-the-world",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T21:16:17+00:00"
-    },
-    {
-      "id": "acca1425cf6a2680ec2c5ede",
-      "title": "Blundell's record ton lifts New Zealand to strong position in Boxing Day Test against Australia",
-      "url": "https://japantoday.com/category/sports/new-zealand-174-5-at-lunch-on-day-3-at-the-mcg-after-australia-takes-2-early-wickets",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T21:15:12+00:00"
-    },
-    {
-      "id": "96c9f701ba440da07ce47bcb",
-      "title": "Bedingham's brilliant 182 gives South Africa control on Day 3 of 2nd test against England",
-      "url": "https://japantoday.com/category/sports/bedingham%27s-run-a-ball-century-stretches-south-africa-lead-to-180-against-england-in-boxing-day-test",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T21:15:06+00:00"
-    },
-    {
-      "id": "182dba71f37382636b429d10",
-      "title": "Odermatt wins men's World Cup downhill at Bormio; Shiffrin fails to finish women's GS at Dachstein",
-      "url": "https://japantoday.com/category/sports/odermatt-wins-men%27s-world-cup-downhill-at-bormio.-shiffrin-fails-to-finish-women%27s-gs-at-dachstein",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T21:15:01+00:00"
-    },
-    {
-      "id": "74d87934e24e3dbffae5310e",
-      "title": "DNA evidence leads to murder charges 56 years after Colorado teen’s killing",
-      "url": "https://japantoday.com/category/world/dna-evidence-leads-to-murder-charges-56-years-after-colorado-teen%E2%80%99s-killing",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T21:14:44+00:00"
-    },
-    {
-      "id": "7501be90aad6e8817b001f7f",
-      "title": "Hasina says Bangladesh barred her entry as clashes kill seven",
-      "url": "https://japantoday.com/category/world/hasina-says-bangladesh-barred-her-entry-as-clashes-kill-seven",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T21:14:38+00:00"
-    },
-    {
-      "id": "70e84b37254fb04bf9fd53e2",
-      "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-      "url": "https://japantoday.com/category/world/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T21:14:32+00:00"
-    },
-    {
-      "id": "5fef083d9f741ee8ee3b78eb",
-      "title": "Gunmen kill at least 18 people in northwestern Nigeria",
-      "url": "https://japantoday.com/category/world/an-attack-by-gunmen-kills-at-least-18-people-in-northwestern-nigeria-a-lawmaker-and-residents-say",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-28T21:14:26+00:00"
-    },
-    {
       "id": "5b2342bdcf9f7eeb48c975df",
       "title": "Putin admits Russian cruise missile entered Finnish airspace",
       "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
@@ -2445,8 +2499,8 @@
       "id": "d57ee52324591aeddc376221",
       "title": "Historic Paris BHV department store closes after 170 years",
       "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
+      "source": "BBC Business",
+      "section": "Business",
       "language": "en",
       "publishedAt": "2026-12-27T16:09:39+00:00"
     },
@@ -2613,24 +2667,6 @@
       "publishedAt": "2026-12-27T00:03:03+00:00"
     },
     {
-      "id": "0893733163d2873a7605a924",
-      "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
-      "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-26T23:06:43+00:00"
-    },
-    {
-      "id": "8201378f02f68fa476fad284",
-      "title": "Korean food is having a global moment - but is struggling at home",
-      "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-26T23:05:52+00:00"
-    },
-    {
       "id": "fd50458b1af2b29ffe8d66b1",
       "title": "Boxing Day sales footfall down 11% year on year",
       "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
@@ -2766,15 +2802,6 @@
       "publishedAt": "2026-12-25T06:28:06+00:00"
     },
     {
-      "id": "7fde94ff6747ee0d5013fbb4",
-      "title": "सुनचाँदीको मूल्य बढ्यो",
-      "url": "https://www.onlinekhabar.com/2026/12/2084258/gold-and-silver-prices-increased-23",
-      "source": "Onlinekhabar अर्थ",
-      "section": "Business",
-      "language": "ne",
-      "publishedAt": "2026-12-25T05:35:31+00:00"
-    },
-    {
       "id": "927b54d824e30828076b6e19",
       "title": "Demand for cash jumps in Canada after cyber-attack warning",
       "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
@@ -2908,24 +2935,6 @@
       "section": "Business",
       "language": "en",
       "publishedAt": "2026-12-22T10:32:49+00:00"
-    },
-    {
-      "id": "ead04f9e7173700d9cb26d2a",
-      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-      "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "section": "Business",
-      "language": "en",
-      "publishedAt": "2026-12-22T07:28:17+00:00"
-    },
-    {
-      "id": "a0af67818063bd98e6b3e31b",
-      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
-      "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Business",
-      "section": "Business",
-      "language": "en",
-      "publishedAt": "2026-12-22T00:01:13+00:00"
     },
     {
       "id": "80b1f8fea3242c344cbac6b1",
@@ -3113,7 +3122,7 @@
       "name": "BBC Business",
       "section": "Business",
       "status": "ok",
-      "count": 50
+      "count": 49
     },
     {
       "name": "Onlinekhabar अर्थ",
@@ -3124,7 +3133,7 @@
   ],
   "calendar": {
     "nepalDay": "2026-12-30",
-    "calculatedAt": "2026-12-29T22:52:49+00:00",
+    "calculatedAt": "2026-12-30T03:23:46+00:00",
     "bs": "२०८३ पुस १५ गते",
     "tithi": "कृष्ण सप्तमी"
   }
