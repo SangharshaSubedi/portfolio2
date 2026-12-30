@@ -1,7 +1,241 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T18:29:57+00:00",
+  "updatedAt": "2026-12-30T23:55:30+00:00",
   "articles": [
+    {
+      "id": "7f8d4ffb3e6e1cf988c6ca72",
+      "title": "The 'quiet' Indian films that made a mark in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-30T23:17:53+00:00"
+    },
+    {
+      "id": "8dad18ae91527fecf539d911",
+      "title": "अमेरिकी डलरको भाउ बढ्यो, युरो, पाउण्ड र स्विस फ्र्यांकको घट्यो",
+      "url": "https://www.onlinekhabar.com/2026/12/2087751/us-dollar-rises-euro-pound-and-swiss-franc-fall",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2026-12-30T23:15:57+00:00"
+    },
+    {
+      "id": "4ac98e53006750fd798b24b3",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-30T21:03:27+00:00"
+    },
+    {
+      "id": "e8e760b18fb68cd14fd3882a",
+      "title": "20-year-old man arrested for role in gang robbery of elderly woman in Aichi",
+      "url": "https://japantoday.com/category/crime/20-year-old-man-arrested-for-role-in-gang-robbery-of-elderly-woman-in-Aichi",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T20:43:38+00:00"
+    },
+    {
+      "id": "03b3d0cf738a0c8e3f11bc90",
+      "title": "Authorities urge elderly people to be careful when eating mochi",
+      "url": "https://japantoday.com/category/national/authorities-urge-elderly-people-to-be-careful-when-eating-mochi-3",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T20:39:29+00:00"
+    },
+    {
+      "id": "7be2abffe5b5f6d04b24bd40",
+      "title": "Three robberies occur in succession at adult-service establishments in Osaka and Kobe",
+      "url": "https://japantoday.com/category/crime/three-robberies-occur-in-succession-at-adult-service-establishments-in-osaka-and-kobe",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T20:38:39+00:00"
+    },
+    {
+      "id": "887adfde8e42a1e2687c850b",
+      "title": "N Korea's Kim calls Japan grave 'security threat'",
+      "url": "https://japantoday.com/category/politics/update2-n.-korea%27s-kim-calls-japan-grave-security-threat-state-media",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T20:37:36+00:00"
+    },
+    {
+      "id": "daacae729379768dec311a58",
+      "title": "Gucci faces backlash after executives say customers were ‘ripped off’ and milked 'like cows'",
+      "url": "https://japantoday.com/category/business/gucci-faces-backlash-after-executives-say-customers-were-%E2%80%98ripped-off%E2%80%99-and-milked-%27like-cows%27",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T20:35:56+00:00"
+    },
+    {
+      "id": "def261f7af2260f4aa8741e0",
+      "title": "Most Fed policymakers see progress on U.S. inflation as 'stalled'",
+      "url": "https://japantoday.com/category/business/most-fed-policymakers-see-progress-on-us-inflation-as-%27stalled%27",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T20:35:41+00:00"
+    },
+    {
+      "id": "29471a0d6ff86f3b0b5f6d37",
+      "title": "'Dune' to show in China after Dalai Lama spat spoils premiere",
+      "url": "https://japantoday.com/category/entertainment/%27dune%27-to-show-in-china-after-dalai-lama-spat-spoils-premiere",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T20:34:21+00:00"
+    },
+    {
+      "id": "5640643734dae37bb15a604a",
+      "title": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
+      "url": "https://japantoday.com/category/tech/snap-to-pay-states-350-million-and-strengthen-teen-safety-measures-on-snapchat",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T20:33:16+00:00"
+    },
+    {
+      "id": "0656fff4dc9ccc1e1536d368",
+      "title": "Google says hacker accessed code from two AI models",
+      "url": "https://japantoday.com/category/tech/google-says-hacker-accessed-code-from-two-ai-models",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T20:32:45+00:00"
+    },
+    {
+      "id": "37eb37c7e517bc65fc1a904f",
+      "title": "Somali pirates hijack fishing vessel as piracy resurges",
+      "url": "https://japantoday.com/category/world/somali-pirates-hijack-a-fishing-vessel-as-piracy-resurges",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T20:32:24+00:00"
+    },
+    {
+      "id": "acf27b38aa71bfa60d98005e",
+      "title": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah",
+      "url": "https://japantoday.com/category/world/israeli-military-says-it-struck-weapons-shipment-in-lebanon-intended-for-hezbollah1",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T20:32:14+00:00"
+    },
+    {
+      "id": "23f3d204258a21e7469238fb",
+      "title": "French PM blames AI for 'wave' of hacks after parliament site hit",
+      "url": "https://japantoday.com/category/world/french-pm-blames-ai-for-%27wave%27-of-hacks-after-parliament-site-hit",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T20:31:57+00:00"
+    },
+    {
+      "id": "c8bf26f2ea60413b3125937b",
+      "title": "Flash floods and avalanches possible as California braces for multi-day storm system through New Year's Day",
+      "url": "https://japantoday.com/category/world/flash-floods-and-avalanches-possible-as-california-braces-for-multi-day-storm-system-through-new-year%27s-day",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T20:31:45+00:00"
+    },
+    {
+      "id": "64fa55f70e4a107352938e7a",
+      "title": "Cuba seeks to intimidate dissenters in wake of U.S. strike, fueling fear of a wider crackdown",
+      "url": "https://japantoday.com/category/world/cuban-government-seeks-to-intimidate-opposition-figures-in-wake-of-us-strike",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T20:31:37+00:00"
+    },
+    {
+      "id": "871d262ed527d1cdd0ff1cbf",
+      "title": "Kyiv, Moscow swap POWs as Russia pounds Ukraine ahead of New Year truce",
+      "url": "https://japantoday.com/category/world/kyiv-moscow-swap-pows-as-russia-pounds-ukraine-ahead-of-new-year-truce",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T20:31:31+00:00"
+    },
+    {
+      "id": "ef3cd14da8d28a72c2380bde",
+      "title": "Rain plays spoiler as 3rd test between Australia and New Zealand ends in draw",
+      "url": "https://japantoday.com/category/sports/australia-is-323-7-at-lunch-on-the-5th-day-leading-new-zealand-by-177-runs-in-the-3rd-cricket-test",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T20:31:02+00:00"
+    },
+    {
+      "id": "a231d3488dc471802963dac1",
+      "title": "An 8-game parlay could lock in the entire NFL playoff field with a week to spare",
+      "url": "https://japantoday.com/category/sports/an-8-game-parlay-could-lock-in-the-entire-nfl-playoff-field-with-a-week-to-spare",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T20:30:49+00:00"
+    },
+    {
+      "id": "8c539a61cb5dd0a7bf833372",
+      "title": "Alcaraz, Rybakina eye more success as new tennis season begins in Australia",
+      "url": "https://japantoday.com/category/sports/alcaraz-rybakina-eye-more-success-as-new-tennis-season-begins-in-australia",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T20:30:40+00:00"
+    },
+    {
+      "id": "b5a822469fd2d7f2c6468f7d",
+      "title": "Ikebukuro has become center of an 'underground black market' where all kinds of merchandise are available at bargain prices",
+      "url": "https://japantoday.com/category/features/kuchikomi/bargains-galore-to-be-found-at-flourishing-ikebukuro-street-market",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-30T20:00:03+00:00"
+    },
+    {
+      "id": "211fcc62cc83e8a2d95b95c5",
+      "title": "Watch: On the ground in Cuba after US strikes",
+      "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-30T19:59:03+00:00"
+    },
+    {
+      "id": "88aa0a374d2076340d4f2dca",
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-30T19:17:46+00:00"
+    },
+    {
+      "id": "227353d98591a2fc28959354",
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-30T18:49:24+00:00"
+    },
+    {
+      "id": "f07a8e33ca9e605fd6bb7a27",
+      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-30T18:09:22+00:00"
+    },
     {
       "id": "0ff38052c510a7178c4e82a5",
       "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
@@ -28,15 +262,6 @@
       "section": "World",
       "language": "en",
       "publishedAt": "2026-12-30T17:46:28+00:00"
-    },
-    {
-      "id": "227353d98591a2fc28959354",
-      "title": "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-30T17:35:51+00:00"
     },
     {
       "id": "5173282c819d35ac8354d4b7",
@@ -1155,15 +1380,6 @@
       "publishedAt": "2026-12-30T08:25:19+00:00"
     },
     {
-      "id": "1bec3409795d5640d72e64df",
-      "title": "Police seize 3,420 ampoules and tramadol tablets in Nagarjun raid",
-      "url": "https://english.onlinekhabar.com/police-seize-3420-ampoules.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-30T08:20:39+00:00"
-    },
-    {
       "id": "17efbcbb7e70843b46806a5a",
       "title": "Burglaries targeting vacant homes more than quadrupled between 2020 and 2025",
       "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/crime-legal/vacant-homes-thefts/",
@@ -1180,15 +1396,6 @@
       "section": "Japan",
       "language": "en",
       "publishedAt": "2026-12-30T07:41:44+00:00"
-    },
-    {
-      "id": "e8e760b18fb68cd14fd3882a",
-      "title": "20-year-old man arrested for role in gang robbery of elderly woman in Aichi",
-      "url": "https://japantoday.com/category/crime/20-year-old-man-arrested-for-role-in-gang-robbery-of-elderly-woman-in-Aichi",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-30T07:38:13+00:00"
     },
     {
       "id": "3e3c99584e61f44aafff06a1",
@@ -2181,15 +2388,6 @@
       "publishedAt": "2026-12-29T08:03:52+00:00"
     },
     {
-      "id": "88317b1e3a1df1111314f1f5",
-      "title": "Sony cracks down on viral AI-generated ‘Demon Slayer’ fan movie",
-      "url": "https://www.japantimes.co.jp/culture/2026/12/29/entertainment-news/sony-demon-slayer-ai-movie/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-29T07:55:00+00:00"
-    },
-    {
       "id": "bad00dc23f0a27748cc9cee5",
       "title": "नेप्सेको पुनर्संरचना र प्रविधिबारे सांसदहरूले उठाए प्रश्न",
       "url": "https://www.onlinekhabar.com/2026/12/2086765/mps-raise-questions-about-nepse-restructuring-and-technology",
@@ -2199,60 +2397,6 @@
       "publishedAt": "2026-12-29T07:50:29+00:00"
     },
     {
-      "id": "3780e12b5c12e82a690f9643",
-      "title": "Prices of 4,445 food and drink products set to rise in first quarter of 2027",
-      "url": "https://www.japantimes.co.jp/business/2026/12/29/economy/japan-food-prices-hike-january-march/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-29T07:50:00+00:00"
-    },
-    {
-      "id": "af64b5d484737a1a0fcc3e0d",
-      "title": "Education minister's resignation raises fears over Takaichi cabinet stability",
-      "url": "https://japantoday.com/category/politics/focus-japan-minister%27s-resignation-raises-fears-over-takaichi-cabinet-stability",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-29T07:36:49+00:00"
-    },
-    {
-      "id": "917e3e48bd378798ac407c27",
-      "title": "Memorial service for beloved monkey Punch planned for February",
-      "url": "https://japantoday.com/category/national/City-in-Chiba-Prefecture-to-hold-memorial-service-for-beloved-monkey-Punch",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-29T07:36:35+00:00"
-    },
-    {
-      "id": "2636fc94e2817e613224ceda",
-      "title": "Man arrested for allegedly attempting to kill upstairs neighbor with hammer",
-      "url": "https://japantoday.com/category/crime/man-arrested-for-allegedly-attempting-to-kill-upstairs-neighbor-with-hammer",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-29T07:36:16+00:00"
-    },
-    {
-      "id": "cf6e2f3b23835ab13c9070ba",
-      "title": "Decomposing bodies of man, two women found in car parked on Tokushima coast",
-      "url": "https://japantoday.com/category/national/Decomposing-bodies-of-man-two-women-found-in-car-parked-on-Tokushima-coast",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-29T07:36:05+00:00"
-    },
-    {
-      "id": "654920b68cde95b45433b2e6",
-      "title": "Asian shares mostly advance despite losses in U.S. technology stocks after strikes on Cuba",
-      "url": "https://japantoday.com/category/business/asian-shares-advance-despite-losses-in-u.s.-technology-stocks-after-strikes-on-cuba",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-29T07:32:16+00:00"
-    },
-    {
       "id": "8d766cd4747543b78a512635",
       "title": "Man who sofa surfed for two years calls for housing action",
       "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
@@ -2260,24 +2404,6 @@
       "section": "Business",
       "language": "en",
       "publishedAt": "2026-12-29T07:10:17+00:00"
-    },
-    {
-      "id": "9dce5815046f8a601d13495d",
-      "title": "Japanese producers to boost exports of microwavable rice packs to U.S.",
-      "url": "https://www.japantimes.co.jp/business/2026/12/29/companies/japan-packed-rise-us-sale/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-29T07:03:00+00:00"
-    },
-    {
-      "id": "25efeab47f0d38d029a89c86",
-      "title": "How Latin America can turn its state companies into cash cows",
-      "url": "https://www.japantimes.co.jp/commentary/2026/12/29/world/latin-america-state-companies-cash-cows/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-29T07:00:00+00:00"
     },
     {
       "id": "48195770b60daed4e47e218a",
@@ -2296,42 +2422,6 @@
       "section": "Business",
       "language": "en",
       "publishedAt": "2026-12-29T06:28:44+00:00"
-    },
-    {
-      "id": "1a980b979319fdc7c1f9f476",
-      "title": "Japan M&A deals hit record high for third consecutive year",
-      "url": "https://www.japantimes.co.jp/business/2026/12/29/companies/2026-japan-firms-ma-deals/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-29T06:15:00+00:00"
-    },
-    {
-      "id": "c2ecb231bc9704b704ce8a27",
-      "title": "Putin admits Russian missile crossed into Finland last week",
-      "url": "https://japantoday.com/category/world/putin-confirms-russian-missile-crossed-into-finland-last-week-in-what-he-called-an-%E2%80%98unintentional%E2%80%99-incident",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-29T06:12:06+00:00"
-    },
-    {
-      "id": "ee0637a1eb0c3c1b0288ab59",
-      "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-      "url": "https://japantoday.com/category/world/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-29T06:11:52+00:00"
-    },
-    {
-      "id": "32d0d6f00b0296df70dc956b",
-      "title": "Top Australian Rules football player dies in boating accident",
-      "url": "https://japantoday.com/category/sports/top-australian-rules-player-dies-in-boating-accident",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-29T06:10:03+00:00"
     },
     {
       "id": "e52f54d709b8e6b0ed237bf1",
@@ -2359,51 +2449,6 @@
       "section": "Business",
       "language": "ne",
       "publishedAt": "2026-12-29T05:37:19+00:00"
-    },
-    {
-      "id": "cbd46310e64c06a1bf0d394c",
-      "title": "Global insecurity is being driven by four elements",
-      "url": "https://www.japantimes.co.jp/commentary/2026/12/29/world/drivers-global-insecurity/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-29T05:35:00+00:00"
-    },
-    {
-      "id": "c6ecc2109fe166b572c9f8ee",
-      "title": "Lions down Giants to set up Bears showdown",
-      "url": "https://www.japantimes.co.jp/sports/2026/12/29/more-sports/lions-giants-mnf/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-29T05:15:00+00:00"
-    },
-    {
-      "id": "dd8ee38a5ce526714c9f72b7",
-      "title": "Trump’s Cuba strikes defy voters’ midterm rebuke",
-      "url": "https://www.japantimes.co.jp/news/2026/12/29/world/politics/trump-cuba-voter-midterm/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-29T04:45:00+00:00"
-    },
-    {
-      "id": "b0bac07175a85404fa7210d9",
-      "title": "Legal immigration is dwindling. That threatens America’s future.",
-      "url": "https://www.japantimes.co.jp/commentary/2026/12/29/world/us-legal-immigration-dwindling/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-29T04:31:00+00:00"
-    },
-    {
-      "id": "d59b59dfc351bea4482db169",
-      "title": "Attack bolsters Rubio’s long-held goal of remaking Cuba",
-      "url": "https://www.japantimes.co.jp/news/2026/12/29/world/politics/nyt-cuba-attack-rubio-goal/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-29T04:02:00+00:00"
     },
     {
       "id": "1749fdbcff83cb1b5628bb93",
@@ -2739,33 +2784,6 @@
       "publishedAt": "2026-12-28T01:13:42+00:00"
     },
     {
-      "id": "aa1b5f8143bb5033050da924",
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-27T23:05:52+00:00"
-    },
-    {
-      "id": "f47567dab1f9744c4ebe58a0",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-27T22:37:54+00:00"
-    },
-    {
-      "id": "393d1392e4441ab81960db1b",
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-27T21:55:31+00:00"
-    },
-    {
       "id": "100d83b27df883002f98a8b5",
       "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
       "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
@@ -2773,15 +2791,6 @@
       "section": "Business",
       "language": "en",
       "publishedAt": "2026-12-27T19:16:26+00:00"
-    },
-    {
-      "id": "9fe92311189ab962d853b669",
-      "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-      "url": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-27T19:07:14+00:00"
     },
     {
       "id": "ee250958c8b14615a53442cc",
@@ -3233,7 +3242,7 @@
       "name": "BBC World",
       "section": "World",
       "status": "ok",
-      "count": 32
+      "count": 27
     },
     {
       "name": "BBC Business",
@@ -3250,7 +3259,7 @@
   ],
   "calendar": {
     "nepalDay": "2026-12-31",
-    "calculatedAt": "2026-12-30T18:29:57+00:00",
+    "calculatedAt": "2026-12-30T23:55:30+00:00",
     "bs": "२०८३ पुस १६ गते",
     "tithi": "कृष्ण अष्टमी"
   }
