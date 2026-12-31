@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f5f5ef"><meta name="apple-mobile-web-app-capable" content="yes">
+<title>LifeWork</title><link rel="icon" href="icon.svg"><link rel="apple-touch-icon" href="icon.svg"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside class="rail"><a class="brand" href="#today"><span class="mark">L</span> LifeWork<span class="brand-dot">.</span></a>
+<nav id="nav"><button data-view="today" class="active">◉ <span>Today</span></button><button data-view="upcoming">◷ <span>Upcoming</span></button><button data-view="overdue">! <span>Overdue</span></button><button data-view="all">▤ <span>All tasks</span></button><button data-view="completed">✓ <span>Completed</span></button></nav>
+<div class="rail-foot"><button id="settings">⚙ Settings</button><span class="subtle">Your personal planner</span></div></aside>
+<main><header><div><div class="eyebrow" id="date"></div><h1 id="heading">Make today count<span>.</span></h1><p id="subhead">A little progress every day.</p></div><button id="refresh" class="secondary">↻ Sync</button></header>
+<div id="status" role="status" hidden></div>
+<section class="stats"><button data-view="today" class="stat"><label>Today</label><strong id="countToday">0</strong><small>Due today</small></button><button data-view="upcoming" class="stat"><label>Upcoming</label><strong id="countUpcoming">0</strong><small>Looking ahead</small></button><button data-view="overdue" class="stat"><label>Overdue</label><strong id="countOverdue">0</strong><small>Needs attention</small></button></section>
+<section class="layout"><div class="primary">
+<div class="capture"><div class="capture-head"><span class="spark">✦</span><h2>What's on your mind?</h2></div><form id="capture"><textarea id="taskInput" required placeholder="Tomorrow I need to submit my assignment…"></textarea><div class="capture-bottom"><button type="button" class="secondary" id="mic" title="Voice capture">◉ Speak</button><select id="speechLang" aria-label="Voice language"><option value="en-US">EN</option><option value="ja-JP">日本語</option><option value="ne-NP">नेपाली</option></select><div class="space"></div><button class="primary-btn" type="submit">Add task ↗</button></div></form><details><summary>Set details manually</summary><div class="manual-fields"><label>Due date<input type="date" id="due"></label><label>Category<select id="category"><option>Personal</option><option>University</option><option>Business</option><option>Other</option></select></label><label>Priority<select id="priority"><option value="normal">Normal</option><option value="high">High</option><option value="low">Low</option></select></label></div></details><p id="captureNote">Connect GitHub to enable AI task extraction.</p></div>
+<div class="list-head"><h2 id="listTitle">Today</h2><select id="filter" aria-label="Filter by source"><option value="all">All sources</option><option value="canvas">Canvas</option><option value="reminders">Reminders</option><option value="calendar">Calendar</option><option value="manual">LifeWork</option></select></div>
+<div id="tasks"></div></div>
+<div class="right"><section class="card week"><div class="section-head"><h2>This week</h2><span id="month" class="subtle"></span></div><div id="week"></div><p class="subtle" id="selectedDate">Select a date to see tasks.</p></section>
+<section class="card integrations"><h2>Connections</h2><div id="connections"></div><button class="secondary full" id="manage">Manage connections</button></section></div></section>
+<footer>LifeWork · Tokyo time (JST)</footer></main>
+<dialog id="settingsDialog"><form id="connectForm"><div class="section-head"><h2>Connect your data</h2><button type="button" id="closeSettings" class="secondary">✕</button></div><p>Your private GitHub repository stores your data. This website never ships with your credentials.</p><label>Repository (owner/name)<input id="repo" placeholder="username/LifeWork" pattern="[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+" required></label><label>Fine-grained GitHub token<input id="token" type="password" placeholder="github_pat_…" autocomplete="off" required></label><label class="check"><input type="checkbox" id="remember"> Remember token for this browser tab only</label><p class="subtle">Use a token scoped only to your private LifeWork data repository. Contents read/write. Never put it in source code.</p><button class="primary-btn full" type="submit">Connect</button><button type="button" id="disconnect" class="secondary full">Disconnect</button></form></dialog>
+<script src="app.js" defer></script></body></html>
