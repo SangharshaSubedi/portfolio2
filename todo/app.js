@@ -5,9 +5,30 @@ const today=()=>dateKey(new Date());
 const dayKey=v=>!v?null:/^\d{4}-\d{2}-\d{2}$/.test(v)?v:!isNaN(Date.parse(v))?dateKey(new Date(v)):null;
 const fresh=()=>({tasks:[],overrides:{}});
 const sources=['canvas','reminders','calendar'];
-const names={canvas:'Canvas',reminders:'Apple Reminders',calendar:'Apple Calendar',manual:'LifeWork'};
+const names={canvas:'Canvas',reminders:'Apple Reminders',calendar:'Apple Calendar',manual:'My task'};
 let repo='',token='',manual=fresh(),snapshots={},view='today',selected=null,busy=false,lastFetch=0;
-const storeKey='lifework-local-v1';
+const storeKey='lifework-local-v1'; // keep old local tasks and session keys
+const deviceKey='hibiflow-device-v1', sessionKey='lifework-session';
+const defaultRepo='SangharshaSubedi/HibiFlow-Data';
+let connectionState='local', lastRenderDay='';
+function readSaved(storage,key){try{return JSON.parse(storage.getItem(key))}catch{return null}}
+function rememberConnection(remember){
+ const value=JSON.stringify({repo,token});
+ try{sessionStorage.setItem(sessionKey,value)}catch{}
+ try{if(remember)localStorage.setItem(deviceKey,value);else localStorage.removeItem(deviceKey);return true}catch{return false}
+}
+function forgetConnection(){try{localStorage.removeItem(deviceKey)}catch{}try{sessionStorage.removeItem(sessionKey)}catch{}}
+function showCredentials(show){
+ $('credentials').hidden=!show;
+ for(const id of ['repo','token'])$(id).disabled=!show;
+ $('changeConnection').hidden=show||!token;
+}
+function updateConnectionUI(){
+ const label={connected:'Connected',local:'Not connected · local tasks',waiting:'Connecting…',error:'Connection needs attention'}[connectionState];
+ const dot=$('connectionDot');dot.className='indicator'+({connected:' ok',waiting:' waiting',error:' error'}[connectionState]||'');
+ $('settings').title=label+' · Settings';$('settings').setAttribute('aria-label',label+' · Settings');
+ $('connectionStatus').textContent=label;$('disconnect').hidden=!token;
+}
 try{manual=JSON.parse(localStorage.getItem(storeKey))||fresh()}catch{}
 const demo=()=>!token;
 const status=(msg='')=>{$('status').hidden=!msg;$('status').textContent=msg};
@@ -21,44 +42,94 @@ function decode(s){return JSON.parse(new TextDecoder().decode(Uint8Array.from(at
 function encode(obj){const bytes=new TextEncoder().encode(JSON.stringify(obj,null,2)+'\n');let chunks=[];for(let i=0;i<bytes.length;i+=8192)chunks.push(String.fromCharCode(...bytes.subarray(i,i+8192)));return btoa(chunks.join(''))}
 async function readFile(name){const f=await api('/contents/data/'+name+'.json');return {sha:f.sha,data:decode(f.content)}}
 async function load(){
- if(demo()){snapshots={};try{manual=JSON.parse(localStorage.getItem(storeKey))||fresh()}catch{manual=fresh()}render();return}
- const result=await Promise.all([readFile('manual'),...sources.map(readFile)]);
- manual=result[0].data;snapshots=Object.fromEntries(sources.map((s,i)=>[s,result[i+1].data]));lastFetch=Date.now();render();
+ if(demo()){connectionState='local';snapshots={};try{manual=JSON.parse(localStorage.getItem(storeKey))||fresh()}catch{manual=fresh()}render();return}
+ try{
+  const info=await api('');if(!info.private)throw new Error('Data repository must be private.');
+  const result=await Promise.all([readFile('manual'),...sources.map(readFile)]);
+  manual=result[0].data;snapshots=Object.fromEntries(sources.map((s,i)=>[s,result[i+1].data]));lastFetch=Date.now();connectionState='connected';render();
+ }catch(e){connectionState='error';throw e}
 }
 async function mutate(fn){
  if(demo()){fn(manual);localStorage.setItem(storeKey,JSON.stringify(manual));render();return}
+ if(connectionState!=='connected')throw new Error('Reconnect before editing synced tasks.');
  for(let attempt=0;attempt<3;attempt++){
   const {sha,data}=await readFile('manual');fn(data);
-  try{await api('/contents/data/manual.json',{method:'PUT',body:JSON.stringify({message:'Update LifeWork tasks',content:encode(data),sha})});manual=data;render();return}
+  try{await api('/contents/data/manual.json',{method:'PUT',body:JSON.stringify({message:'Update HibiFlow tasks',content:encode(data),sha})});manual=data;render();return}
   catch(e){if(e.status!==409&&e.status!==422||attempt===2)throw e}
  }
 }
 function merge(){return [...(manual.tasks||[]),...sources.flatMap(s=>snapshots[s]?.tasks||[])].map(t=>({...t,done:manual.overrides?.[t.id]?.done??!!t.done})).filter(t=>!manual.overrides?.[t.id]?.hidden)}
 function state(t){const d=dayKey(t.due);return t.done?'completed':!d?'undated':d<today()?'overdue':d===today()?'today':'upcoming'}
-function currentTasks(){return merge().filter(t=>(view==='all'||(view==='date'?!t.done&&dayKey(t.due)===selected:state(t)===view))&&($('filter').value==='all'||t.source===$('filter').value)).sort((a,b)=>(a.due||'9999').localeCompare(b.due||'9999')||a.title.localeCompare(b.title))}
+function taskItems(){return merge().filter(t=>t.source!=='reminders')}
+function tomorrow(){return dateKey(new Date(Date.parse(today()+'T12:00:00+09:00')+86400000))}
+function nearReminders(){const a=today(),b=tomorrow();return merge().filter(t=>t.source==='reminders'&&!t.done&&[a,b].includes(dayKey(t.due))).sort((x,y)=>dayKey(x.due).localeCompare(dayKey(y.due))||x.title.localeCompare(y.title))}
+function currentTasks(){return taskItems().filter(t=>(view==='all'||(view==='date'?!t.done&&dayKey(t.due)===selected:state(t)===view))&&($('filter').value==='all'||t.source===$('filter').value)).sort((a,b)=>(a.due||'9999').localeCompare(b.due||'9999')||a.title.localeCompare(b.title))}
 function el(tag,cls,txt){const n=document.createElement(tag);if(cls)n.className=cls;if(txt!==undefined)n.textContent=txt;return n}
-function formatDue(d){const k=dayKey(d);if(!k)return 'No date';let value=k===today()?'Today':new Intl.DateTimeFormat('en',{timeZone:TZ,month:'short',day:'numeric'}).format(new Date(k+'T12:00:00+09:00'));if(d.includes('T'))value+=' · '+new Intl.DateTimeFormat('en',{timeZone:TZ,hour:'numeric',minute:'2-digit'}).format(new Date(d));return value}
+function formatDue(d){const k=dayKey(d);if(!k)return 'No date';let value=k===today()?'Today':k===tomorrow()?'Tomorrow':new Intl.DateTimeFormat('en',{timeZone:TZ,month:'short',day:'numeric'}).format(new Date(k+'T12:00:00+09:00'));if(d.includes('T'))value+=' · '+new Intl.DateTimeFormat('en',{timeZone:TZ,hour:'numeric',minute:'2-digit'}).format(new Date(d));return value}
 function render(){
- const tasks=merge();for(const s of ['Today','Upcoming','Overdue'])$('count'+s).textContent=tasks.filter(t=>state(t)===s.toLowerCase()).length;
+ lastRenderDay=today();updateConnectionUI();
+ const tasks=taskItems();for(const s of ['Today','Upcoming','Overdue'])$('count'+s).textContent=tasks.filter(t=>state(t)===s.toLowerCase()).length;
  document.querySelectorAll('#nav button').forEach(b=>b.classList.toggle('active',b.dataset.view===view));
  $('listTitle').textContent=view==='date'?selected:{today:'Today',upcoming:'Upcoming',overdue:'Overdue',all:'All tasks',completed:'Completed'}[view];
  $('date').textContent=new Intl.DateTimeFormat('en',{timeZone:TZ,weekday:'long',month:'long',day:'numeric'}).format(new Date());
  $('captureNote').textContent=demo()?'Local mode — tasks stay in this browser. Connect GitHub for synchronization.':'Connected · Add with AI, or set a due date manually.';
+ if(!demo()&&connectionState!=='connected')$('captureNote').textContent='Connection needs attention. Check settings before adding tasks.';
  $('tasks').replaceChildren();const filtered=currentTasks();if(!filtered.length)$('tasks').append(el('div','empty',view==='today'?'Nothing due today. Add a task or sync your sources.':'No tasks in this view.'));
  for(const t of filtered){const row=el('article','task'+(t.done?' done':''));const check=el('input');check.type='checkbox';check.checked=t.done;check.setAttribute('aria-label','Complete '+t.title);check.addEventListener('change',()=>act(async()=>{await mutate(m=>{m.overrides??={};m.overrides[t.id]={...m.overrides[t.id],done:check.checked}})}));const body=el('div','taskbody');body.append(el('strong','',t.title));const meta=el('div','meta');meta.append(el('span','tag',names[t.source]||t.source),el('span','',formatDue(t.due)),el('span','',t.category||'Personal'));if(t.priority==='high')meta.append(el('span','tag high','High'));if(t.needs_review)meta.append(el('span','tag high','Review date'));body.append(meta);row.append(check,body);
  if(t.url){try{const u=new URL(t.url);if(u.protocol==='https:'){const a=el('a','','Open ↗');a.href=u.href;a.target='_blank';a.rel='noopener noreferrer';row.append(a)}}catch{}}
  if(t.source==='manual'){const edit=el('button','','Edit');edit.addEventListener('click',()=>{const title=prompt('Task title',t.title);if(title===null||!title.trim())return;const due=prompt('Due date (YYYY-MM-DD, or blank)',dayKey(t.due)||'');if(due===null)return;if(due&&!/^\d{4}-\d{2}-\d{2}$/.test(due)){status('Use YYYY-MM-DD for a date.');return}act(()=>mutate(m=>{const x=m.tasks.find(x=>x.id===t.id);if(x){x.title=title.trim();x.due=due||null;x.needs_review=false}}))});row.append(edit);const del=el('button','','Delete');del.addEventListener('click',()=>{if(confirm('Delete this task?'))act(()=>mutate(m=>{m.tasks=m.tasks.filter(x=>x.id!==t.id);delete m.overrides[t.id]}))});row.append(del)}$('tasks').append(row)}
+ const panel=$('dailyReminders');panel.replaceChildren();const notices=view==='today'?nearReminders():[];panel.hidden=!notices.length;
+ if(notices.length){panel.append(el('h2','','Special reminders'));for(const t of notices){const row=el('article','notice'),isToday=dayKey(t.due)===today();row.append(el('strong','',t.title),el('span','tag'+(isToday?' today-notice':''),isToday?'Today':'Tomorrow'));panel.append(row)}}
  const monday=new Date(today()+'T12:00:00+09:00');const jstWeekday=(monday.getUTCDay()+6)%7;monday.setUTCDate(monday.getUTCDate()-jstWeekday);$('week').replaceChildren();$('month').textContent=new Intl.DateTimeFormat('en',{timeZone:TZ,month:'short',year:'numeric'}).format(monday);
  for(let i=0;i<7;i++){const d=new Date(monday.getTime()+i*864e5),k=dateKey(d),b=el('button','day'+(k===today()?' today':'')+(selected===k?' selected':'')+(tasks.some(t=>!t.done&&dayKey(t.due)===k)?' has':''));b.append(el('span','',['M','T','W','T','F','S','S'][i]),el('b','',k.slice(-2)),el('i'));b.addEventListener('click',()=>{selected=k;view='date';render()});$('week').append(b)}$('selectedDate').textContent=selected&&view==='date'?'Showing '+selected:'Select a date to see tasks.';
  $('connections').replaceChildren();for(const s of sources){const row=el('div','connection'),ts=snapshots[s]?.synced_at;row.append(el('div','source-icon',({canvas:'C',reminders:'R',calendar:'D'})[s]));const desc=el('div','details');desc.append(el('strong','',names[s]),el('small','',ts?'Synced '+new Intl.DateTimeFormat('en',{timeZone:TZ,month:'short',day:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(ts)):'Not connected / no sync yet'));row.append(desc,el('i','indicator'+(ts?' ok':'')));$('connections').append(row)}
 }
-async function act(fn){if(busy)return;busy=true;status();try{await fn()}catch(e){status(e.message);render()}finally{busy=false}}
+async function act(fn){if(busy)return;busy=true;status();try{await fn()}catch(e){status(e.message);render();if($('settingsDialog').open)$('connectionStatus').textContent=e.message}finally{busy=false}}
 document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>{view=b.dataset.view;selected=null;render()}));$('filter').addEventListener('change',render);
 $('refresh').addEventListener('click',()=>act(async()=>{await load();status(demo()?'Local tasks refreshed.':'Latest saved data loaded from GitHub. Source integrations follow their own schedule.')}));
-for(const b of ['settings','manage'])$(b).addEventListener('click',()=>{$('repo').value=repo||localStorage.getItem('lifework-repo')||'';$('settingsDialog').showModal()});$('closeSettings').addEventListener('click',()=>$('settingsDialog').close());
-$('connectForm').addEventListener('submit',e=>{e.preventDefault();act(async()=>{const old=[repo,token];repo=$('repo').value.trim();token=$('token').value.trim();if(!/^[-\w.]+\/[-\w.]+$/.test(repo))throw new Error('Enter owner/repository.');try{const info=await api('');if(!info.private)throw new Error('Refusing to connect to a public data repository. Make your repository private.');await load()}catch(e){[repo,token]=old;throw e}localStorage.setItem('lifework-repo',repo);if($('remember').checked)sessionStorage.setItem('lifework-session',JSON.stringify({repo,token}));else sessionStorage.removeItem('lifework-session');$('token').value='';$('settingsDialog').close();status('Connected to your private repository.')})});
-$('disconnect').addEventListener('click',()=>act(async()=>{token='';repo='';sessionStorage.removeItem('lifework-session');$('token').value='';await load();$('settingsDialog').close();status('Disconnected. Local tasks are separate from GitHub tasks.')}));
-$('capture').addEventListener('submit',e=>{e.preventDefault();act(async()=>{const input=$('taskInput').value.trim(),due=$('due').value;if(!input)return;const id=crypto.randomUUID();if(!demo()&&!due){await api('/dispatches',{method:'POST',body:JSON.stringify({event_type:'capture-task',client_payload:{id,text:input}})});view='all';render();status('AI capture queued. Check the task list after the workflow completes.');setTimeout(()=>act(load),20000);setTimeout(()=>act(load),60000)}else{await mutate(m=>m.tasks.push({id:'manual:'+id,title:input,source:'manual',category:$('category').value,due:due||null,priority:$('priority').value,done:false,needs_review:!due}));view=due&&due===today()?'today':'all';render();status('Task saved.')} $('taskInput').value='';$('due').value=''})});
+$('settings').addEventListener('click',()=>{
+ $('repo').value=repo||localStorage.getItem('lifework-repo')||defaultRepo;
+ $('token').value='';$('remember').checked=!!readSaved(localStorage,deviceKey);
+ showCredentials(connectionState!=='connected');updateConnectionUI();$('settingsDialog').showModal();
+});
+$('closeSettings').addEventListener('click',()=>$('settingsDialog').close());
+$('changeConnection').addEventListener('click',()=>{showCredentials(true);$('token').focus()});
+$('remember').addEventListener('change',()=>{
+ if(token&&connectionState==='connected'&&$('credentials').hidden){
+  if(!rememberConnection($('remember').checked)){$('remember').checked=false;$('connectionStatus').textContent='Browser could not save your preference.'}
+ }
+});
+$('connectForm').addEventListener('submit',e=>{
+ e.preventDefault();if($('credentials').hidden)return;
+ act(async()=>{
+  const newRepo=$('repo').value.trim(),newToken=$('token').value.trim();
+  if(!/^[-\w.]+\/[-\w.]+$/.test(newRepo)||!newToken)throw new Error('Enter owner/repository and a token.');
+  const old=[repo,token,connectionState];repo=newRepo;token=newToken;connectionState='waiting';updateConnectionUI();
+  try{await load()}
+  catch(e){[repo,token,connectionState]=old;$('connectionStatus').textContent=e.message;throw e}
+  try{localStorage.setItem('lifework-repo',repo)}catch{}
+  const saved=rememberConnection($('remember').checked);
+  $('token').value='';showCredentials(false);$('settingsDialog').close();status(saved?'Connected to your private repository.':'Connected for this visit. Browser could not save your preference.');
+ })
+});
+$('disconnect').addEventListener('click',()=>act(async()=>{
+ token='';repo='';forgetConnection();$('token').value='';$('remember').checked=false;await load();showCredentials(true);$('settingsDialog').close();status('Disconnected. Local tasks are separate from GitHub tasks.');
+}));
+$('capture').addEventListener('submit',e=>{e.preventDefault();act(async()=>{const input=$('taskInput').value.trim(),due=$('due').value;if(!input)return;if(!demo()&&connectionState!=='connected')throw new Error('Reconnect before adding synced tasks.');const id=crypto.randomUUID();if(!demo()&&!due){await api('/dispatches',{method:'POST',body:JSON.stringify({event_type:'capture-task',client_payload:{id,text:input}})});view='all';render();status('AI capture queued. Check the task list after the workflow completes.');setTimeout(()=>act(load),20000);setTimeout(()=>act(load),60000)}else{await mutate(m=>m.tasks.push({id:'manual:'+id,title:input,source:'manual',category:$('category').value,due:due||null,priority:$('priority').value,done:false,needs_review:!due}));view=due&&due===today()?'today':'all';render();status('Task saved.')} $('taskInput').value='';$('due').value=''})});
 $('mic').addEventListener('click',()=>{const Speech=window.SpeechRecognition||window.webkitSpeechRecognition;if(!Speech){status('Use the microphone on your phone keyboard to dictate into the task field.');$('taskInput').focus();return}try{const recognition=new Speech();recognition.lang=$('speechLang').value;recognition.onresult=e=>{$('taskInput').value=e.results[0][0].transcript};recognition.onerror=()=>status('Speech recognition unavailable. Try your keyboard microphone.');recognition.start()}catch{status('Voice access failed. Use keyboard dictation.')}});
-render();try{const session=JSON.parse(sessionStorage.getItem('lifework-session'));if(session){({repo,token}=session);act(async()=>{const info=await api('');if(!info.private){token='';repo='';sessionStorage.removeItem('lifework-session');throw new Error('Data repository must be private.')}await load()})}}catch{}
-document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!demo()&&Date.now()-lastFetch>120000)act(load)});
+render();
+const savedConnection=readSaved(localStorage,deviceKey)||readSaved(sessionStorage,sessionKey);
+if(savedConnection?.token&&/^[-\w.]+\/[-\w.]+$/.test(savedConnection.repo)){
+ ({repo,token}=savedConnection);connectionState='waiting';render();
+ act(async()=>{
+  try{await load()}
+  catch(e){connectionState='error';if(e.status===401||e.status===404){forgetConnection();token='';repo='';await load();connectionState='error'}else if(!e.status&&e.message==='Data repository must be private.'){forgetConnection();token='';repo='';await load();connectionState='error'}throw e}
+ });
+}
+function autoRefresh(){
+ if(document.hidden||busy)return;
+ if(lastRenderDay!==today())render();
+ if(!demo()&&Date.now()-lastFetch>120000)act(load);
+}
+document.addEventListener('visibilitychange',autoRefresh);
+setInterval(autoRefresh,60000);
