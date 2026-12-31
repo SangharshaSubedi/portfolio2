@@ -115,8 +115,97 @@ $('connectForm').addEventListener('submit',e=>{
 $('disconnect').addEventListener('click',()=>act(async()=>{
  token='';repo='';forgetConnection();$('token').value='';$('remember').checked=false;await load();showCredentials(true);$('settingsDialog').close();status('Disconnected. Local tasks are separate from GitHub tasks.');
 }));
-$('capture').addEventListener('submit',e=>{e.preventDefault();act(async()=>{const input=$('taskInput').value.trim(),due=$('due').value;if(!input)return;if(!demo()&&connectionState!=='connected')throw new Error('Reconnect before adding synced tasks.');const id=crypto.randomUUID();if(!demo()&&!due){await api('/dispatches',{method:'POST',body:JSON.stringify({event_type:'capture-task',client_payload:{id,text:input}})});view='all';render();status('AI capture queued. Check the task list after the workflow completes.');setTimeout(()=>act(load),20000);setTimeout(()=>act(load),60000)}else{await mutate(m=>m.tasks.push({id:'manual:'+id,title:input,source:'manual',category:$('category').value,due:due||null,priority:$('priority').value,done:false,needs_review:!due}));view=due&&due===today()?'today':'all';render();status('Task saved.')} $('taskInput').value='';$('due').value=''})});
-$('mic').addEventListener('click',()=>{const Speech=window.SpeechRecognition||window.webkitSpeechRecognition;if(!Speech){status('Use the microphone on your phone keyboard to dictate into the task field.');$('taskInput').focus();return}try{const recognition=new Speech();recognition.lang=$('speechLang').value;recognition.onresult=e=>{$('taskInput').value=e.results[0][0].transcript};recognition.onerror=()=>status('Speech recognition unavailable. Try your keyboard microphone.');recognition.start()}catch{status('Voice access failed. Use keyboard dictation.')}});
+$('capture').addEventListener('submit',e=>{e.preventDefault();if(voiceSession)return;act(async()=>{const input=$('taskInput').value.trim(),due=$('due').value;if(!input)return;if(!demo()&&connectionState!=='connected')throw new Error('Reconnect before adding synced tasks.');const id=crypto.randomUUID();if(!demo()&&!due){await api('/dispatches',{method:'POST',body:JSON.stringify({event_type:'capture-task',client_payload:{id,text:input}})});view='all';render();status('AI capture queued. Check the task list after the workflow completes.');setTimeout(()=>act(load),20000);setTimeout(()=>act(load),60000)}else{await mutate(m=>m.tasks.push({id:'manual:'+id,title:input,source:'manual',category:$('category').value,due:due||null,priority:$('priority').value,done:false,needs_review:!due}));view=due&&due===today()?'today':'all';render();status('Task saved.')} $('taskInput').value='';$('due').value=''})});
+// Voice input is a draft only; it never saves a task on its own.
+let voiceSession=null;
+const voiceLanguageNames={'en-US':'English','ja-JP':'Japanese','ne-NP':'Nepali'};
+function voiceUI(state,message){
+ const active=state==='starting'||state==='listening'||state==='stopping';
+ const button=$('mic'),note=$('voiceStatus');
+ button.dataset.state=state;button.setAttribute('aria-pressed',String(active));
+ button.title=active?'Stop voice input':'Start voice input';
+ $('micLabel').textContent=state==='starting'?'Cancel':state==='listening'?'Stop':state==='stopping'?'Stopping…':'Speak';
+ $('speechLang').disabled=active;$('addTask').disabled=active;
+ $('taskInput').classList.toggle('voice-active',state==='listening');
+ note.dataset.state=state;note.textContent=message;note.hidden=!message;
+}
+function finishVoice(session,state,message){
+ if(voiceSession!==session)return;
+ clearTimeout(session.timer);voiceSession=null;voiceUI(state,message);
+}
+function cancelVoiceForEdit(){
+ const session=voiceSession;if(!session)return;
+ finishVoice(session,'ready','Voice stopped. You can edit your text now.');
+ try{session.recognition.abort()}catch{}
+}
+function stopVoice(session){
+ if(voiceSession!==session)return;
+ if(session.phase==='starting'){
+  finishVoice(session,'idle','Voice input cancelled.');
+  try{session.recognition.abort()}catch{}
+  return;
+ }
+ if(session.phase==='stopping')return;
+ session.phase='stopping';voiceUI('stopping','Finishing transcription…');
+ clearTimeout(session.timer);
+ session.timer=setTimeout(()=>{
+  finishVoice(session,'ready',session.transcript?'Voice stopped. Edit the text before adding your task.':'No speech was captured. Tap Speak to try again.');
+  try{session.recognition.abort()}catch{}
+ },4000);
+ try{session.recognition.stop()}catch{finishVoice(session,'ready','Voice stopped. You can edit your text now.')}
+}
+function voiceErrorMessage(code,lang){
+ if(code==='not-allowed'||code==='service-not-allowed')return 'Microphone or speech recognition access was denied. Check browser permissions, then tap Speak again.';
+ if(code==='language-not-supported')return lang+' speech recognition is not supported by this browser. Try another language or type your task.';
+ if(code==='no-speech')return 'No speech detected. Tap Speak and speak clearly after Listening appears.';
+ if(code==='audio-capture')return 'Microphone unavailable. Check your microphone access.';
+ if(code==='network')return 'Speech recognition could not connect. Check your internet connection and try again.';
+ return 'Voice recognition stopped ('+(code||'unknown error')+'). Try again, or type your task.';
+}
+$('mic').addEventListener('click',()=>{
+ if(voiceSession){stopVoice(voiceSession);return}
+ const Speech=window.SpeechRecognition||window.webkitSpeechRecognition;
+ const language=$('speechLang').value,lang=voiceLanguageNames[language]||language;
+ if(!Speech){voiceUI('error','This browser does not offer speech recognition. Try typing or your keyboard microphone if available.');return}
+ let recognition;
+ try{recognition=new Speech()}catch{voiceUI('error','Unable to start microphone recognition.');return}
+ const session={recognition,phase:'starting',base:$('taskInput').value,transcript:'',timer:null};
+ voiceSession=session;voiceUI('starting','Starting '+lang+' voice input. Allow microphone access if asked…');
+ recognition.lang=language;recognition.interimResults=true;recognition.continuous=false;recognition.maxAlternatives=1;
+ recognition.onstart=()=>{
+  if(voiceSession!==session){try{recognition.abort()}catch{}return}
+  if(session.phase!=='starting')return;
+  clearTimeout(session.timer);session.phase='listening';
+  voiceUI('listening','Listening in '+lang+'… Speak now. Tap Stop when finished.');
+ };
+ recognition.onresult=e=>{
+  if(voiceSession!==session)return;
+  const parts=[];for(let i=0;i<e.results.length;i++){const word=e.results[i][0]?.transcript;if(word)parts.push(word.trim())}
+  session.transcript=parts.join(' ').trim();
+  if(session.transcript)$('taskInput').value=session.base+(session.base&&!/\s$/.test(session.base)?' ':'')+session.transcript;
+  // Some engines provide a transcript before onstart, or only a final result.
+  if(session.phase==='starting'){
+   clearTimeout(session.timer);session.phase='listening';
+   voiceUI('listening','Listening in '+lang+'… Speak now. Tap Stop when finished.');
+  }
+ };
+ recognition.onerror=e=>{
+  if(voiceSession!==session)return;
+  finishVoice(session,'error',voiceErrorMessage(e.error,lang)+(session.transcript?' Your captured text is still in the box.':''));
+ };
+ recognition.onend=()=>{
+  if(voiceSession!==session)return;
+  finishVoice(session,session.transcript?'ready':'error',session.transcript?'Voice stopped. Review or edit your text, then tap Add task.':'No speech was captured. Tap Speak to try again.');
+ };
+ session.timer=setTimeout(()=>{
+  finishVoice(session,'error','Microphone did not start. Check permissions or try another language.');
+  try{recognition.abort()}catch{}
+ },15000);
+ try{recognition.start()}catch(e){finishVoice(session,'error',voiceErrorMessage(e.name==='NotAllowedError'?'not-allowed':e.name,lang))}
+});
+$('taskInput').addEventListener('input',()=>{if(voiceSession)cancelVoiceForEdit()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&voiceSession)cancelVoiceForEdit()});
+
 render();
 const savedConnection=readSaved(localStorage,deviceKey)||readSaved(sessionStorage,sessionKey);
 if(savedConnection?.token&&/^[-\w.]+\/[-\w.]+$/.test(savedConnection.repo)){
