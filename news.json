@@ -1,7 +1,223 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T20:57:00+00:00",
+  "updatedAt": "2027-01-01T01:50:38+00:00",
   "articles": [
+    {
+      "id": "174385392d9621a8f14d0060",
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2027-01-01T01:43:18+00:00"
+    },
+    {
+      "id": "80e2a13ab4b5d9afe076c9aa",
+      "title": "Will I get the £100 energy payment and when will I receive it?",
+      "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "section": "Business",
+      "language": "en",
+      "publishedAt": "2027-01-01T01:36:19+00:00"
+    },
+    {
+      "id": "849eaeed48b877b57df0e0f0",
+      "title": "मेलम्चीका किशोरीलाई आत्मसुरक्षा तालिम",
+      "url": "https://www.onlinekhabar.com/2027/01/2088602/self-defense-training-for-melamchi-girls",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2027-01-01T01:35:19+00:00"
+    },
+    {
+      "id": "ea4a6f618532f78942b9066f",
+      "title": "Four things to consider as energy prices soar",
+      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "section": "Business",
+      "language": "en",
+      "publishedAt": "2027-01-01T01:34:37+00:00"
+    },
+    {
+      "id": "8d9395b6f162879fea578d98",
+      "title": "सन् २०२७ मा उडेर २०२६ मै अवतरण हुने ३७ उडान : यात्रुले दुईपटक मनाउन पाउनेछन् नयाँ वर्ष",
+      "url": "https://www.onlinekhabar.com/2027/01/2088599/37-flights-departing-in-2027-and-landing-in-2026-passengers-will-be-able-to-celebrate-the-new-year-twice",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2027-01-01T01:16:59+00:00"
+    },
+    {
+      "id": "f5c3bd0675389c9ed80571ff",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2027-01-01T01:08:55+00:00"
+    },
+    {
+      "id": "400c697ac2f5f03c9023653b",
+      "title": "Russia and Ukraine mark the New Year after trading accusations of breaking truce",
+      "url": "https://www.japantimes.co.jp/news/2027/01/01/world/russia-ukraine-new-year-truce/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T01:01:00+00:00"
+    },
+    {
+      "id": "01de678ef20bd6b819fae8c8",
+      "title": "The world’s richest got richer for a fourth straight year in 2026",
+      "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/world-richest-got-richer-2026/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T01:00:00+00:00"
+    },
+    {
+      "id": "e1fdffa570b9b71251adb04e",
+      "title": "अंग्रेजी नयाँ वर्षमा भरिभराउ सौराहाका होटल, अकुपेन्सी ९० प्रतिशत नाघ्यो",
+      "url": "https://www.onlinekhabar.com/2027/01/2088593/sauraha-hotels-packed-for-english-new-year-occupancy-exceeds-90-percent",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2027-01-01T00:53:27+00:00"
+    },
+    {
+      "id": "80bc4c512f3bb8e8c95876a3",
+      "title": "South Africans turn to drones to help tackle sky-high crime rate",
+      "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2027-01-01T00:38:44+00:00"
+    },
+    {
+      "id": "61c5e37ae4fc010d54c2a24a",
+      "title": "हत्कडीको त्रासमा निजी क्षेत्र : ७ महिनामा ५८ व्यवसायी पक्राउ",
+      "url": "https://www.onlinekhabar.com/2027/01/2088545/private-sector-under-threat-of-handcuffs-58-businessmen-arrested-in-7-months",
+      "source": "Onlinekhabar",
+      "section": "Nepal",
+      "language": "ne",
+      "publishedAt": "2027-01-01T00:18:12+00:00"
+    },
+    {
+      "id": "c7355635153ae2e0260b2667",
+      "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+      "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "section": "Business",
+      "language": "en",
+      "publishedAt": "2027-01-01T00:15:13+00:00"
+    },
+    {
+      "id": "cf38c42d9f596266044a9ca6",
+      "title": "Energy bills rise for millions as new price cap kicks in",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "section": "Business",
+      "language": "en",
+      "publishedAt": "2027-01-01T00:03:35+00:00"
+    },
+    {
+      "id": "6de07217064dd6e824e5cda3",
+      "title": "China’s Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
+      "url": "https://www.japantimes.co.jp/news/2027/01/01/asia-pacific/politics/xi-jinping-china-taiwan-new-year/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T00:00:00+00:00"
+    },
+    {
+      "id": "15372f75db46864ebf1dbe3d",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-31T23:49:15+00:00"
+    },
+    {
+      "id": "36ffdf4f023b71978fad9fde",
+      "title": "U.S. raises tariff on Canadian autos, intensifying trade war",
+      "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/us-raises-tariff-canadian-cars/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-31T23:43:00+00:00"
+    },
+    {
+      "id": "201635e850b7055d9ea07685",
+      "title": "Over 12,000 still in temporary housing three years after Noto quake",
+      "url": "https://www.japantimes.co.jp/news/2027/01/01/japan/temporary-housing-noto-quake/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-31T23:41:00+00:00"
+    },
+    {
+      "id": "0c385d9ef3f82bf697710340",
+      "title": "In New Year’s message, Takaichi vows to tangible economic results in 2027",
+      "url": "https://www.japantimes.co.jp/business/2027/01/01/economy/takaichi-2027-japan-new-year/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-31T23:32:00+00:00"
+    },
+    {
+      "id": "0062e0e680b0887531a0f4c1",
+      "title": "With Cuba strikes, Trump shows he wants return to spheres of influence",
+      "url": "https://www.japantimes.co.jp/news/2027/01/01/world/politics/cuba-trump-spheres-of-influence/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-31T23:29:00+00:00"
+    },
+    {
+      "id": "720651b62d479f869a25afe8",
+      "title": "Japan Times 1952: Japan ready to enter treaty with Taipei, Yoshida letter says",
+      "url": "https://www.japantimes.co.jp/news/2027/01/01/japan/history/japan-times-gone-by-january-2027/",
+      "source": "The Japan Times",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2026-12-31T23:00:00+00:00"
+    },
+    {
+      "id": "09cd5a3f829a0eda92c98c40",
+      "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+      "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-31T22:01:34+00:00"
+    },
+    {
+      "id": "e683747af9ea2d330d027a24",
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-31T21:46:27+00:00"
+    },
+    {
+      "id": "3461cff3f5e5c4508760ddfd",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-31T21:12:28+00:00"
+    },
+    {
+      "id": "7f0306afe8793d1ce55b4eee",
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-31T21:09:02+00:00"
+    },
     {
       "id": "bbf3a29c4985b23674b7aa83",
       "title": "47-year-old man arrested for allegedly stealing guitar from store in Niigata Prefecture",
@@ -184,7 +400,7 @@
     },
     {
       "id": "4ac98e53006750fd798b24b3",
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "section": "World",
@@ -244,6 +460,15 @@
       "section": "Nepal",
       "language": "ne",
       "publishedAt": "2026-12-31T17:53:17+00:00"
+    },
+    {
+      "id": "341cd2756d5e523bc20536b9",
+      "title": "'This is no way to live': Cubans call for change after US strikes",
+      "url": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2026-12-31T17:51:20+00:00"
     },
     {
       "id": "f444256a5dc13cacc460e590",
@@ -735,8 +960,8 @@
       "id": "c00e831c5eb699cafdc83cc2",
       "title": "१०२५ को औषधि किनेका बर्दियाका थारूले जिते १० लाख कर प्रोत्साहन उपहार",
       "url": "https://www.onlinekhabar.com/2026/12/2088365/tharu-from-bardiya-wins-rs-1-million-tax-incentive-gift-after-buying-medicine-worth-rs-1025",
-      "source": "Onlinekhabar",
-      "section": "Nepal",
+      "source": "Onlinekhabar अर्थ",
+      "section": "Business",
       "language": "ne",
       "publishedAt": "2026-12-31T12:11:06+00:00"
     },
@@ -1218,15 +1443,6 @@
       "publishedAt": "2026-12-31T08:36:00+00:00"
     },
     {
-      "id": "3461cff3f5e5c4508760ddfd",
-      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-31T08:35:33+00:00"
-    },
-    {
       "id": "4e639be27f944fb519ae9982",
       "title": "Bet365 boss gets £276m payout but profits fall",
       "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
@@ -1371,24 +1587,6 @@
       "publishedAt": "2026-12-31T07:19:32+00:00"
     },
     {
-      "id": "e2067084a82d20ba31b879e5",
-      "title": "Kulman Ghising calls for policy framework to commercialise local alcohol and cannabis",
-      "url": "https://english.onlinekhabar.com/kulman-ghising-calls-for-policy-framework-to-commercialise-local-alcohol-and-cannabis.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-31T07:15:46+00:00"
-    },
-    {
-      "id": "788f5beeace7a8f193935261",
-      "title": "MPs question Energy Ministry after it scores zero in performance evaluation",
-      "url": "https://english.onlinekhabar.com/mps-question-energy-ministry-after-it-scores-zero-in-performance-evaluation.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-31T07:12:28+00:00"
-    },
-    {
       "id": "79ec7ee61e67d802d785ff6d",
       "title": "किसान परिचयपत्र वितरण तयारीमा कृषि मन्त्रालय",
       "url": "https://www.onlinekhabar.com/2026/12/2088043/ministry-of-agriculture-preparing-to-distribute-farmer-identity-cards",
@@ -1495,15 +1693,6 @@
       "section": "Business",
       "language": "ne",
       "publishedAt": "2026-12-31T06:20:29+00:00"
-    },
-    {
-      "id": "54c92baafde4ceffa75c5b19",
-      "title": "Gold price up by Rs 2,000 per tola, silver by Rs 75",
-      "url": "https://english.onlinekhabar.com/gold-price-up-by-rs-2000.html",
-      "source": "Onlinekhabar English",
-      "section": "Nepal",
-      "language": "en",
-      "publishedAt": "2026-12-31T05:52:09+00:00"
     },
     {
       "id": "82bcaf503a423e37a76f258c",
@@ -2139,8 +2328,8 @@
       "id": "ca8471ef906928b7e30b72c5",
       "title": "Google says cutting-edge AI code stolen in Christmas hack",
       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
+      "source": "BBC Business",
+      "section": "Business",
       "language": "en",
       "publishedAt": "2026-12-30T10:47:35+00:00"
     },
@@ -2289,42 +2478,6 @@
       "publishedAt": "2026-12-30T07:09:20+00:00"
     },
     {
-      "id": "f05c61ae47569f319f520204",
-      "title": "Yen’s sudden spike puts traders on alert for intervention",
-      "url": "https://www.japantimes.co.jp/business/2026/12/30/markets/yen-sudden-spike/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-30T06:59:00+00:00"
-    },
-    {
-      "id": "287e107e95bd2402f6c0514f",
-      "title": "Land boundaries shift in quake-induced liquefaction in Ishikawa, delaying reconstruction",
-      "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/society/noto-quake-liquefaction-reconstruction/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-30T06:56:00+00:00"
-    },
-    {
-      "id": "b99bbbdcaecd336c3ed9edac",
-      "title": "The climate news that made a bad year worse",
-      "url": "https://www.japantimes.co.jp/commentary/2026/12/30/world/bad-2026-climate-news/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-30T06:50:00+00:00"
-    },
-    {
-      "id": "8b9243b0b41f66c07ecf0a23",
-      "title": "Can Onosato reach a number few rikishi ever have?",
-      "url": "https://www.japantimes.co.jp/sports/2026/12/30/sumo/onosato-80-wins/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-30T06:47:00+00:00"
-    },
-    {
       "id": "988e54263f8329d1598ef8ee",
       "title": "Young people have 'important part' in politics",
       "url": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss",
@@ -2332,15 +2485,6 @@
       "section": "Business",
       "language": "en",
       "publishedAt": "2026-12-30T06:38:21+00:00"
-    },
-    {
-      "id": "b5a635eb84e7f4ef0dadd85b",
-      "title": "Alcaraz and Rybakina eye more success as tennis season begins in Australia",
-      "url": "https://www.japantimes.co.jp/sports/2026/12/30/tennis/australian-tennis-season/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-30T06:37:00+00:00"
     },
     {
       "id": "679ad0282bbca6f0164ab0dd",
@@ -2361,24 +2505,6 @@
       "publishedAt": "2026-12-30T06:05:25+00:00"
     },
     {
-      "id": "145827fc9d1a207becbb096e",
-      "title": "Miyazaki governor-elect considers monitoring foreign residents’ activity",
-      "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/politics/miyazaki-higashikokubaru-foreigners-minitoring/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-30T05:38:00+00:00"
-    },
-    {
-      "id": "6b9e1b1ba742d6fe3cb5cbd5",
-      "title": "North Korea’s Kim calls Japan ‘most serious’ regional threat and offers Trump olive branch",
-      "url": "https://www.japantimes.co.jp/news/2026/12/30/japan/north-korea-kim-speech-japan/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-30T05:28:00+00:00"
-    },
-    {
       "id": "8b48bd79a109057e2c7c7690",
       "title": "सुनको भाउ तोलामा ३८ सय रुपैयाँ घट्यो",
       "url": "https://www.onlinekhabar.com/2026/12/2087310/gold-price-drops-by-rs-3800-per-tola-2",
@@ -2386,15 +2512,6 @@
       "section": "Business",
       "language": "ne",
       "publishedAt": "2026-12-30T05:26:19+00:00"
-    },
-    {
-      "id": "9b8709a1bd188ab1f3ef3c7a",
-      "title": "Japan served on the Golan. It should speak up for Nepal’s dead",
-      "url": "https://www.japantimes.co.jp/commentary/2026/12/30/japan/nepalese-peacekeeper-deaths/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-30T05:23:00+00:00"
     },
     {
       "id": "6f29d70550c840a5ab0e2cbe",
@@ -2730,42 +2847,6 @@
       "publishedAt": "2026-12-29T02:49:28+00:00"
     },
     {
-      "id": "a247bfb63603bdb325225d92",
-      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-29T01:41:10+00:00"
-    },
-    {
-      "id": "a12f5c64690e9bb7f46182a5",
-      "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-      "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-29T01:01:47+00:00"
-    },
-    {
-      "id": "6bb899dae7ab6626e08383cf",
-      "title": "How Canada is turning its cultural hits into a soft power play",
-      "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-29T00:08:40+00:00"
-    },
-    {
-      "id": "80787b264e9098e953053574",
-      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-29T00:02:30+00:00"
-    },
-    {
       "id": "6ce5fa800c4de8e5ddb78f5f",
       "title": "गैरजिम्मेवार सूचीकृत कम्पनी : समयमै साधारणसभा न लेखापरीक्षण",
       "url": "https://www.onlinekhabar.com/2026/12/2086084/irresponsible-listed-companies-no-timely-general-meetings-or-audits",
@@ -2773,15 +2854,6 @@
       "section": "Business",
       "language": "ne",
       "publishedAt": "2026-12-28T16:04:49+00:00"
-    },
-    {
-      "id": "edb55db3b3bdd1c1099f2383",
-      "title": "किसान आन्दोलित भएपछि सरकारले उखुको न्युनमत मूल्य बढायो",
-      "url": "https://www.onlinekhabar.com/2026/12/2086472/government-increases-minimum-sugarcane-price-after-farmers-protest",
-      "source": "Onlinekhabar अर्थ",
-      "section": "Business",
-      "language": "ne",
-      "publishedAt": "2026-12-28T15:35:21+00:00"
     },
     {
       "id": "685e3d160f100d5427f2eb81",
@@ -3098,7 +3170,7 @@
       "name": "BBC World",
       "section": "World",
       "status": "ok",
-      "count": 34
+      "count": 37
     },
     {
       "name": "BBC Business",
@@ -3115,7 +3187,7 @@
   ],
   "calendar": {
     "nepalDay": "2027-01-01",
-    "calculatedAt": "2026-12-31T20:57:00+00:00",
+    "calculatedAt": "2027-01-01T01:50:38+00:00",
     "bs": "२०८३ पुस १७ गते",
     "tithi": "कृष्ण नवमी"
   }
