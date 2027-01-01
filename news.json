@@ -1,24 +1,294 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T17:14:43+00:00",
+  "updatedAt": "2027-01-01T22:46:23+00:00",
   "articles": [
     {
-      "id": "8b578f75cf3c4ecdcace55bf",
-      "title": "Powerful storm threatens second tornado near Los Angeles",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2027-01-01T16:37:30+00:00"
-    },
-    {
       "id": "0f1d1b94c6bded7bab470053",
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
       "source": "BBC World",
       "section": "World",
       "language": "en",
-      "publishedAt": "2027-01-01T16:22:45+00:00"
+      "publishedAt": "2027-01-01T22:20:53+00:00"
+    },
+    {
+      "id": "8b578f75cf3c4ecdcace55bf",
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2027-01-01T21:48:47+00:00"
+    },
+    {
+      "id": "157a93b234be8f32d60ef508",
+      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:52:08+00:00"
+    },
+    {
+      "id": "1c6aef68e69882fb1b9d4629",
+      "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+      "url": "https://japantoday.com/category/world/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:48:59+00:00"
+    },
+    {
+      "id": "b6aafb1d7b6ac349f7cdd261",
+      "title": "72-year-old man arrested after calling police to report 'I killed my wife’",
+      "url": "https://japantoday.com/category/crime/72-year-old-man-arrested-after-calling-police-to-report-%27i-killed-my-wife%E2%80%99",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:46:23+00:00"
+    },
+    {
+      "id": "a99604f106d75c90d6936d40",
+      "title": "Takaichi's leadership style could complicate path to long-term rule",
+      "url": "https://japantoday.com/category/politics/PM-leadership-style-could-complicate-path-to-rule",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:44:18+00:00"
+    },
+    {
+      "id": "86d5409340abec7007947001",
+      "title": "Woman arrested for alleged murder of 2-year-old daughter",
+      "url": "https://japantoday.com/category/crime/woman-arrested-for-alleged-murder-of-2-year-old-daughter",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:40:58+00:00"
+    },
+    {
+      "id": "1b79526f818d31bda06c7710",
+      "title": "5 people hurt after tree falls at Tokyo's Meiji Jingu shrine",
+      "url": "https://japantoday.com/category/national/Five-people-hurt-after-tree-falls-at-Tokyo%27s-Meiji-Jingu-shrine",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:38:54+00:00"
+    },
+    {
+      "id": "4af59a20ddcbb37e9951d7a1",
+      "title": "Truck explosion in New York City injures eight people",
+      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:38:39+00:00"
+    },
+    {
+      "id": "50f70c8d521c90f8e6ba72ad",
+      "title": "Takaichi renews pledge to fight inflation in 2027 with consumption tax cut",
+      "url": "https://japantoday.com/category/politics/update2-japan-pm-renews-pledge-to-fight-inflation-in-2027-with-consumption-tax-cut",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:38:33+00:00"
+    },
+    {
+      "id": "e6dfc76b141ddf20e42be9ab",
+      "title": "Japan marks 3 years since powerful Noto quake as rebuilding efforts continue",
+      "url": "https://japantoday.com/category/national/japan-marks-3-yrs-since-powerful-noto-quake-as-rebuilding-efforts-continue",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:38:03+00:00"
+    },
+    {
+      "id": "64cdcac41c5920cb707ec217",
+      "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+      "url": "https://japantoday.com/category/business/trump-boosts-tariff-on-autos-imported-from-canada-to-35-from-25-in-latest-protectionist-move",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:37:05+00:00"
+    },
+    {
+      "id": "6d910936d3d9186a221d831b",
+      "title": "Los Lobos co-founder Louie Pérez dies at 73 after a stroke",
+      "url": "https://japantoday.com/category/entertainment/los-lobos-co-founder-louie-perez-dies-at-73-after-a-stroke",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:36:39+00:00"
+    },
+    {
+      "id": "f0d334f446a3fcacd11d31f6",
+      "title": "Third time's the charm: Alicia Keys to return to host Grammys",
+      "url": "https://japantoday.com/category/entertainment/third-time%27s-the-charm-alicia-keys-to-return-to-host-grammys",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:36:28+00:00"
+    },
+    {
+      "id": "0147e25e3d02aa99a91a8c0e",
+      "title": "China calls for strict controls on AI to curb 'extreme risks' in new draft law",
+      "url": "https://japantoday.com/category/tech/china-calls-for-strict-controls-on-ai-to-curb-%27extreme-risks%27-in-new-draft-law",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:35:48+00:00"
+    },
+    {
+      "id": "d156ffcb496b9230cf6a24f2",
+      "title": "NBA enters 2027 with Wembanyama dominating, the Lakers and Celtics rolling, and maybe some surprises",
+      "url": "https://japantoday.com/category/sports/nba-enters-2027-with-wembanyama-dominating-the-lakers-and-celtics-rolling-and-maybe-some-surprises",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:35:16+00:00"
+    },
+    {
+      "id": "8298725ca2e4807058394740",
+      "title": "England to host Ireland, France ahead of Rugby World Cup",
+      "url": "https://japantoday.com/category/sports/england-to-host-ireland-france-ahead-of-rugby-world-cup",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:34:45+00:00"
+    },
+    {
+      "id": "b3aec6937026f3fa4bf0323c",
+      "title": "Rose Bowl is postponed until Saturday due to major rainstorm in Southern California",
+      "url": "https://japantoday.com/category/sports/rose-bowl-is-postponed-until-saturday-due-to-major-rainstorm-in-southern-california",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:34:29+00:00"
+    },
+    {
+      "id": "0ab87d6dba3e07500c302b8f",
+      "title": "Gauff confident off-season tweaks to game 'will pay off' at Slams",
+      "url": "https://japantoday.com/category/sports/gauff-confident-off-season-tweaks-to-game-%27will-pay-off%27-at-slams",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:34:16+00:00"
+    },
+    {
+      "id": "c9fd5fb240c982c398f927b2",
+      "title": "Man Utd face stiff Brighton test as Liverpool eye second spot",
+      "url": "https://japantoday.com/category/sports/man-utd-face-stiff-brighton-test-as-liverpool-eye-second-spot",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:33:57+00:00"
+    },
+    {
+      "id": "a9cb377acea1168a06ead888",
+      "title": "Multiple people killed, injured by gunfire during New Year's celebrations across U.S.",
+      "url": "https://japantoday.com/category/world/1-killed-others-injured-in-new-year%27s-shooting-at-maryland-shopping-plaza",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:33:41+00:00"
+    },
+    {
+      "id": "e0777fc72389cc5a1a9f85e4",
+      "title": "The number of migrants arriving in UK after crossing English Channel fell to 6-year low in 2026",
+      "url": "https://japantoday.com/category/world/number-of-migrants-arriving-in-uk-after-crossing-english-channel-fell-to-6-year-low-in-2026",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:33:32+00:00"
+    },
+    {
+      "id": "df2b445fe0cbd05a3c44edae",
+      "title": "Mike Waltz becomes White House press secretary as Trump weighs escalation in Cuba, Iran",
+      "url": "https://japantoday.com/category/world/mike-waltz-becomes-white-house-press-secretary-as-trump-weighs-escalation-in-cuba-iran",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:33:21+00:00"
+    },
+    {
+      "id": "68f7fca2cc7decd3604ed81d",
+      "title": "Israeli strikes in Gaza kill 20 in highest daily toll under Eisenkot",
+      "url": "https://japantoday.com/category/world/israeli-strikes-in-gaza-kill-20-in-highest-daily-toll-under-eisenkot1",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:33:11+00:00"
+    },
+    {
+      "id": "f73b71e7c1e87ce11725d043",
+      "title": "Ukraine says Russian attacks killed 6 as both sides trade accusations of ceasefire violations",
+      "url": "https://japantoday.com/category/world/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:32:58+00:00"
+    },
+    {
+      "id": "1ba9c22b454b8ac79b80cd59",
+      "title": "U.S. intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
+      "url": "https://japantoday.com/category/world/intel-agencies-brief-congress-on-cuba-drone-program-but-didn%27t-assess-imminent-threat-before-strike",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:32:38+00:00"
+    },
+    {
+      "id": "4ae73b9326106657fe43a1c7",
+      "title": "China vows to retaliate after Washington bans sale of its vehicles in U.S.",
+      "url": "https://japantoday.com/category/world/beijing-vows-%27countermeasures%27-after-us-bans-chinese-car-sales",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:32:18+00:00"
+    },
+    {
+      "id": "66c57d29213298be378cc362",
+      "title": "Rise and shrine",
+      "url": "https://japantoday.com/category/picture-of-the-day/rise-and-shrine-7",
+      "source": "Japan Today",
+      "section": "Japan",
+      "language": "en",
+      "publishedAt": "2027-01-01T20:20:46+00:00"
+    },
+    {
+      "id": "f0985852d136cd9e215190a0",
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2027-01-01T19:52:32+00:00"
+    },
+    {
+      "id": "4761c0f5fb6e0cceeb96e0d1",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2027-01-01T18:18:02+00:00"
+    },
+    {
+      "id": "6dd555cc3a30172dc721b594",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2027-01-01T17:37:50+00:00"
+    },
+    {
+      "id": "0f6c73c345781c3ec0627433",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "section": "World",
+      "language": "en",
+      "publishedAt": "2027-01-01T17:12:38+00:00"
     },
     {
       "id": "8db9f2166310f42a8b87cea5",
@@ -316,15 +586,6 @@
       "section": "Nepal",
       "language": "ne",
       "publishedAt": "2027-01-01T13:14:02+00:00"
-    },
-    {
-      "id": "6dd555cc3a30172dc721b594",
-      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2027-01-01T13:10:09+00:00"
     },
     {
       "id": "11fc04d1bff3f7919178e7cd",
@@ -1056,15 +1317,6 @@
       "publishedAt": "2027-01-01T07:31:05+00:00"
     },
     {
-      "id": "b6aafb1d7b6ac349f7cdd261",
-      "title": "72-year-old man arrested after calling police to report 'I killed my wife’",
-      "url": "https://japantoday.com/category/crime/72-year-old-man-arrested-after-calling-police-to-report-%27i-killed-my-wife%E2%80%99",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2027-01-01T07:29:14+00:00"
-    },
-    {
       "id": "f9e6e86e6864f3df5a143f7d",
       "title": "Japanese man arrested in Hong Kong for allegedly faking explosive scare at subway station",
       "url": "https://japantoday.com/category/crime/japanese-man-arrested-in-hong-kong-for-allegedly-faking-explosive-scare-at-subway-station",
@@ -1101,15 +1353,6 @@
       "publishedAt": "2027-01-01T07:27:45+00:00"
     },
     {
-      "id": "50f70c8d521c90f8e6ba72ad",
-      "title": "Takaichi renews pledge to fight inflation in 2027 with consumption tax cut",
-      "url": "https://japantoday.com/category/politics/update2-japan-pm-renews-pledge-to-fight-inflation-in-2027-with-consumption-tax-cut",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2027-01-01T07:27:43+00:00"
-    },
-    {
       "id": "de7e2ec07a455f38e722fe51",
       "title": "Xi calls on more people in Taiwan to join the 'reunification' cause in New Year message",
       "url": "https://japantoday.com/category/world/xi-calls-on-more-people-in-taiwan-to-join-the-%27reunification%27-cause-in-new-year-message",
@@ -1135,15 +1378,6 @@
       "section": "Business",
       "language": "en",
       "publishedAt": "2027-01-01T06:41:47+00:00"
-    },
-    {
-      "id": "1c6aef68e69882fb1b9d4629",
-      "title": "Britain enacts groundbreaking law to create a smoke-free generation",
-      "url": "https://japantoday.com/category/world/britain-enacts-groundbreaking-law-to-create-a-smoke-free-generation",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2027-01-01T06:39:31+00:00"
     },
     {
       "id": "faa118500d48c4ce6597b1f3",
@@ -2289,15 +2523,6 @@
       "publishedAt": "2026-12-31T02:20:00+00:00"
     },
     {
-      "id": "991c522439c4989dc199c957",
-      "title": "Los Angeles evacuates hundreds as El Nino-fed storm roars inland",
-      "url": "https://www.japantimes.co.jp/news/2026/12/31/world/los-angeles-el-nino-storm/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-31T02:17:00+00:00"
-    },
-    {
       "id": "dfee1994b816959fd526f5d5",
       "title": "संख्याभन्दा पर पर्यटन भविष्य अब कस्तो ?",
       "url": "https://www.onlinekhabar.com/2026/12/2087592/beyond-numbers-what-is-the-future-of-tourism",
@@ -2316,51 +2541,6 @@
       "publishedAt": "2026-12-31T01:52:39+00:00"
     },
     {
-      "id": "37d57677c964295d2e7cab0d",
-      "title": "Liberal democracy is working",
-      "url": "https://www.japantimes.co.jp/commentary/2026/12/31/world/liberal-democracy-working/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-31T01:51:00+00:00"
-    },
-    {
-      "id": "bb6cbb90e4d3f6140cf8baeb",
-      "title": "AI warnings trigger a push to replace world’s cryptography",
-      "url": "https://www.japantimes.co.jp/business/2026/12/31/tech/ai-warnings-world-cryptography/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-31T01:33:00+00:00"
-    },
-    {
-      "id": "7710541cd2d6fb9a57eee7e3",
-      "title": "New Year ceasefire between Russia and Ukraine begins after deadly strikes",
-      "url": "https://www.japantimes.co.jp/news/2026/12/31/world/politics/new-year-ceasefire-russia-ukraine/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-31T01:26:00+00:00"
-    },
-    {
-      "id": "626a62b8e89288db8b0a491b",
-      "title": "Cuba vows never to ‘kneel’ before U.S. in wake of airstrike",
-      "url": "https://www.japantimes.co.jp/news/2026/12/31/world/cuba-us-airstrike/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-31T01:21:00+00:00"
-    },
-    {
-      "id": "a75746d3017fb123146e304a",
-      "title": "The real good news on climate you missed in 2026",
-      "url": "https://www.japantimes.co.jp/commentary/2026/12/31/world/good-climate-news/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-31T01:19:00+00:00"
-    },
-    {
       "id": "2ab9f93400bc54ef332b10cf",
       "title": "Bishop says more than 30 Christians beheaded in Mozambique",
       "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
@@ -2368,60 +2548,6 @@
       "section": "World",
       "language": "en",
       "publishedAt": "2026-12-31T01:16:09+00:00"
-    },
-    {
-      "id": "de8fa7ddf49be0fda645addd",
-      "title": "Xi has reasons to wait on Taiwan despite Trump invasion warning",
-      "url": "https://www.japantimes.co.jp/news/2026/12/31/asia-pacific/politics/xi-taiwan-trump-invasion-warning/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-31T01:08:00+00:00"
-    },
-    {
-      "id": "0e7653c4f8b8d03ca526b2b9",
-      "title": "U.S. strike hit Cuban army ‘enterprise facility,’ envoy says",
-      "url": "https://www.japantimes.co.jp/news/2026/12/31/world/us-cuban-army-enterprise-facility/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-31T01:00:00+00:00"
-    },
-    {
-      "id": "8c539a61cb5dd0a7bf833372",
-      "title": "Alcaraz, Rybakina eye more success as new tennis season begins in Australia",
-      "url": "https://japantoday.com/category/sports/alcaraz-rybakina-eye-more-success-as-new-tennis-season-begins-in-australia",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-31T00:42:18+00:00"
-    },
-    {
-      "id": "39e9dade1591ee7cd03c75d9",
-      "title": "Man United wins again, Arsenal extends lead at top of the Premier League, Liverpool victorious",
-      "url": "https://japantoday.com/category/sports/man-united-moves-further-away-from-premier-league-relegation-zone-arsenal-extends-lead-at-top",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-31T00:42:09+00:00"
-    },
-    {
-      "id": "d72798614eb08310544901cc",
-      "title": "China set to start with measured retaliation over U.S. chip curbs",
-      "url": "https://www.japantimes.co.jp/business/2026/12/31/tech/china-retaliation-us-chip-curbs/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-31T00:34:00+00:00"
-    },
-    {
-      "id": "37cdf70cd015a13d42957b2c",
-      "title": "Arsenal rallies past Fulham to move six points clear atop Premier League",
-      "url": "https://www.japantimes.co.jp/sports/2026/12/31/soccer/arsenal-fulham-premier-league-lead/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-31T00:28:00+00:00"
     },
     {
       "id": "0579597d382d6fc4014100f8",
@@ -2440,87 +2566,6 @@
       "section": "World",
       "language": "en",
       "publishedAt": "2026-12-30T23:17:53+00:00"
-    },
-    {
-      "id": "261c1f705c3d1a57eb489cad",
-      "title": "New Mexico Epstein report exposes missed chances to investigate abuse",
-      "url": "https://www.japantimes.co.jp/news/2026/12/31/world/crime-legal/new-mexico-epstein-report-abuse/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-30T22:16:00+00:00"
-    },
-    {
-      "id": "fe5d60403f18217fc19685ad",
-      "title": "If NBA Leans Into AI, the League Risks Losing the Best Part of Sports",
-      "url": "https://www.japantimes.co.jp/sports/2026/12/31/basketball/nba/nba-adam-silver-ai/",
-      "source": "The Japan Times",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-30T21:56:00+00:00"
-    },
-    {
-      "id": "e8e760b18fb68cd14fd3882a",
-      "title": "20-year-old man arrested for role in gang robbery of elderly woman in Aichi",
-      "url": "https://japantoday.com/category/crime/20-year-old-man-arrested-for-role-in-gang-robbery-of-elderly-woman-in-Aichi",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-30T20:43:38+00:00"
-    },
-    {
-      "id": "03b3d0cf738a0c8e3f11bc90",
-      "title": "Authorities urge elderly people to be careful when eating mochi",
-      "url": "https://japantoday.com/category/national/authorities-urge-elderly-people-to-be-careful-when-eating-mochi-3",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-30T20:39:29+00:00"
-    },
-    {
-      "id": "7be2abffe5b5f6d04b24bd40",
-      "title": "Three robberies occur in succession at adult-service establishments in Osaka and Kobe",
-      "url": "https://japantoday.com/category/crime/three-robberies-occur-in-succession-at-adult-service-establishments-in-osaka-and-kobe",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-30T20:38:39+00:00"
-    },
-    {
-      "id": "daacae729379768dec311a58",
-      "title": "Gucci faces backlash after executives say customers were ‘ripped off’ and milked 'like cows'",
-      "url": "https://japantoday.com/category/business/gucci-faces-backlash-after-executives-say-customers-were-%E2%80%98ripped-off%E2%80%99-and-milked-%27like-cows%27",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-30T20:35:56+00:00"
-    },
-    {
-      "id": "def261f7af2260f4aa8741e0",
-      "title": "Most Fed policymakers see progress on U.S. inflation as 'stalled'",
-      "url": "https://japantoday.com/category/business/most-fed-policymakers-see-progress-on-us-inflation-as-%27stalled%27",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-30T20:35:41+00:00"
-    },
-    {
-      "id": "29471a0d6ff86f3b0b5f6d37",
-      "title": "'Dune' to show in China after Dalai Lama spat spoils premiere",
-      "url": "https://japantoday.com/category/entertainment/%27dune%27-to-show-in-china-after-dalai-lama-spat-spoils-premiere",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-30T20:34:21+00:00"
-    },
-    {
-      "id": "5640643734dae37bb15a604a",
-      "title": "Snap settles with dozens of states as social media faces growing pushback from parents and lawmakers",
-      "url": "https://japantoday.com/category/tech/snap-to-pay-states-350-million-and-strengthen-teen-safety-measures-on-snapchat",
-      "source": "Japan Today",
-      "section": "Japan",
-      "language": "en",
-      "publishedAt": "2026-12-30T20:33:16+00:00"
     },
     {
       "id": "211fcc62cc83e8a2d95b95c5",
@@ -2625,8 +2670,8 @@
       "id": "22fd0c9c006e0e74e018e246",
       "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
       "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
+      "source": "BBC Business",
+      "section": "Business",
       "language": "en",
       "publishedAt": "2026-12-30T15:32:19+00:00"
     },
@@ -2881,33 +2926,6 @@
       "section": "Business",
       "language": "en",
       "publishedAt": "2026-12-30T01:03:49+00:00"
-    },
-    {
-      "id": "a3cc4686b234d38edbfc41a5",
-      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-29T21:34:32+00:00"
-    },
-    {
-      "id": "42f59d8a087cbf27408f7599",
-      "title": "Why US strike on Cuba won't play out like its attack on Venezuela",
-      "url": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-29T18:35:25+00:00"
-    },
-    {
-      "id": "31a0fa3d3e88bd6110b54786",
-      "title": "Hawaii volcano breaks record with 59th eruption since 2024",
-      "url": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "section": "World",
-      "language": "en",
-      "publishedAt": "2026-12-29T17:48:33+00:00"
     },
     {
       "id": "696ad47df451b270c123af88",
@@ -3231,9 +3249,9 @@
     }
   ],
   "calendar": {
-    "nepalDay": "2027-01-01",
-    "calculatedAt": "2027-01-01T17:14:43+00:00",
-    "bs": "२०८३ पुस १७ गते",
-    "tithi": "कृष्ण नवमी"
+    "nepalDay": "2027-01-02",
+    "calculatedAt": "2027-01-01T22:46:23+00:00",
+    "bs": "२०८३ पुस १८ गते",
+    "tithi": "कृष्ण दशमी"
   }
 }
